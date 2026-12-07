@@ -1,7 +1,7 @@
 {
   "provider": "Börskollen riktkurser",
   "source": "https://www.borskollen.se",
-  "generatedAt": "2026-12-04T06:01:47.624661+00:00",
+  "generatedAt": "2026-12-07T17:12:23.871951+00:00",
   "universe": "OMXS30",
   "companies": [
     {
@@ -79,7 +79,10 @@
         }
       ],
       "dataUpdatedAt": "2026-12-04T06:01:19.936460+00:00",
-      "errors": []
+      "errors": [
+        "abb: The read operation timed out",
+        "abb-ltd: HTTP 404"
+      ]
     },
     {
       "id": "addt-b-st",
@@ -101,8 +104,8 @@
           "rating": "Buy",
           "previousTargetPrice": 417.0,
           "targetPrice": 421.0,
-          "upsidePercent": 23.6,
-          "raw": "11 nov Goldman Sachs höjer Addtech köp 417 → 421 kronor 23.6%"
+          "upsidePercent": 24.1,
+          "raw": "11 nov Goldman Sachs höjer Addtech köp 417 → 421 kronor 24.1%"
         },
         {
           "date": "Oct 23",
@@ -111,8 +114,8 @@
           "rating": "Buy",
           "previousTargetPrice": 378.0,
           "targetPrice": 380.0,
-          "upsidePercent": 11.6,
-          "raw": "23 okt Nordea höjer Addtech köp 378 → 380 kronor 11.6%"
+          "upsidePercent": 12.0,
+          "raw": "23 okt Nordea höjer Addtech köp 378 → 380 kronor 12.0%"
         },
         {
           "date": "Oct 6",
@@ -121,8 +124,8 @@
           "rating": "Buy",
           "previousTargetPrice": 410.0,
           "targetPrice": 395.0,
-          "upsidePercent": 16.0,
-          "raw": "06 okt DNB Carnegie sänker Addtech köp 410 → 395 kronor 16.0%"
+          "upsidePercent": 16.5,
+          "raw": "06 okt DNB Carnegie sänker Addtech köp 410 → 395 kronor 16.5%"
         },
         {
           "date": "Sep 30",
@@ -131,8 +134,8 @@
           "rating": "Buy",
           "previousTargetPrice": 410.0,
           "targetPrice": 420.0,
-          "upsidePercent": 23.3,
-          "raw": "30 sep Handelsbanken höjer Addtech köp 410 → 420 kronor 23.3%"
+          "upsidePercent": 23.8,
+          "raw": "30 sep Handelsbanken höjer Addtech köp 410 → 420 kronor 23.8%"
         },
         {
           "date": "Jul 15",
@@ -141,8 +144,8 @@
           "rating": "Hold",
           "previousTargetPrice": 330.0,
           "targetPrice": 340.0,
-          "upsidePercent": -0.2,
-          "raw": "15 jul Danske Bank höjer Addtech behåll 330 → 340 kronor -0.2%"
+          "upsidePercent": 0.2,
+          "raw": "15 jul Danske Bank höjer Addtech behåll 330 → 340 kronor 0.2%"
         },
         {
           "date": "Jul 14",
@@ -151,8 +154,8 @@
           "rating": "Hold",
           "previousTargetPrice": 328.0,
           "targetPrice": 340.0,
-          "upsidePercent": -0.2,
-          "raw": "14 jul SEB höjer Addtech behåll 328 → 340 kronor -0.2%"
+          "upsidePercent": 0.2,
+          "raw": "14 jul SEB höjer Addtech behåll 328 → 340 kronor 0.2%"
         },
         {
           "date": "Apr 15",
@@ -161,11 +164,11 @@
           "rating": "Buy",
           "previousTargetPrice": 390.0,
           "targetPrice": 380.0,
-          "upsidePercent": 11.6,
-          "raw": "15 apr Pareto Securities sänker Addtech köp 390 → 380 kronor 11.6%"
+          "upsidePercent": 12.0,
+          "raw": "15 apr Pareto Securities sänker Addtech köp 390 → 380 kronor 12.0%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:21.080655+00:00",
+      "dataUpdatedAt": "2026-12-07T17:10:26.520262+00:00",
       "errors": []
     },
     {
@@ -176,23 +179,193 @@
       "source": "Börskollen",
       "sourceUrl": "https://www.borskollen.se/aktie/alfa-laval/riktkurs",
       "slug": "alfa-laval",
-      "targetPrice": 582.6,
+      "targetPrice": 580.6,
       "upsidePercent": 4.0,
       "consensus": "Neutral",
       "targetCount": 19,
       "latest": [
         {
-          "date": "Yesterday",
+          "date": "Dec 4",
+          "analyst": "BNP Paribas",
+          "action": "Decreasing",
+          "rating": "Neutral",
+          "previousTargetPrice": 580.0,
+          "targetPrice": 560.0,
+          "upsidePercent": 0.5,
+          "raw": "04 dec BNP Paribas sänker Alfa Laval neutral 580 → 560 kronor 0.5%"
+        },
+        {
+          "date": "Dec 3",
           "analyst": "JP Morgan",
           "action": "Decreasing",
           "rating": "Neutral",
           "previousTargetPrice": 610.0,
           "targetPrice": 552.0,
-          "upsidePercent": -1.8,
-          "raw": "Igår JP Morgan sänker Alfa Laval neutral 610 → 552 kronor -1.8%"
+          "upsidePercent": -0.9,
+          "raw": "03 dec JP Morgan sänker Alfa Laval neutral 610 → 552 kronor -0.9%"
+        },
+        {
+          "date": "Dec 2",
+          "analyst": "Bank of America",
+          "action": "Increasing",
+          "rating": "Underperform",
+          "previousTargetPrice": 437.0,
+          "targetPrice": 462.0,
+          "upsidePercent": -17.1,
+          "raw": "02 dec Bank of America höjer Alfa Laval underperform 437 → 462 kronor -17.1%"
+        },
+        {
+          "date": "Nov 30",
+          "analyst": "Jefferies",
+          "action": "Initiates",
+          "rating": "Buy",
+          "previousTargetPrice": null,
+          "targetPrice": 644.0,
+          "upsidePercent": 15.6,
+          "raw": "30 nov Jefferies inleder Alfa Laval köp 644 kronor 15.6%"
+        },
+        {
+          "date": "Nov 2",
+          "analyst": "Morgan Stanley",
+          "action": "Decreasing",
+          "rating": "Equal Weight",
+          "previousTargetPrice": 540.0,
+          "targetPrice": 525.0,
+          "upsidePercent": -5.8,
+          "raw": "02 nov Morgan Stanley sänker Alfa Laval jämvikt 540 → 525 kronor -5.8%"
+        },
+        {
+          "date": "Oct 28",
+          "analyst": "Nordea",
+          "action": "Decreasing",
+          "rating": "Hold",
+          "previousTargetPrice": 610.0,
+          "targetPrice": 560.0,
+          "upsidePercent": 0.5,
+          "raw": "28 okt Nordea sänker Alfa Laval behåll 610 → 560 kronor 0.5%"
+        },
+        {
+          "date": "Oct 28",
+          "analyst": "Deutsche Bank",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 620.0,
+          "targetPrice": 630.0,
+          "upsidePercent": 13.1,
+          "raw": "28 okt Deutsche Bank höjer Alfa Laval köp 620 → 630 kronor 13.1%"
+        },
+        {
+          "date": "Oct 13",
+          "analyst": "Citigroup",
+          "action": "Increasing",
+          "rating": "Neutral",
+          "previousTargetPrice": 575.0,
+          "targetPrice": 588.0,
+          "upsidePercent": 5.5,
+          "raw": "13 okt Citigroup höjer Alfa Laval neutral 575 → 588 kronor 5.5%"
+        },
+        {
+          "date": "Oct 9",
+          "analyst": "Pareto Securities",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 650.0,
+          "targetPrice": 675.0,
+          "upsidePercent": 21.1,
+          "raw": "09 okt Pareto Securities höjer Alfa Laval köp 650 → 675 kronor 21.1%"
+        },
+        {
+          "date": "Sep 29",
+          "analyst": "Danske Bank",
+          "action": "Decreasing",
+          "rating": "Hold",
+          "previousTargetPrice": null,
+          "targetPrice": 610.0,
+          "upsidePercent": 9.5,
+          "raw": "29 sep Danske Bank sänker Alfa Laval köp → behåll 610 kronor 9.5%"
+        },
+        {
+          "date": "Jul 30",
+          "analyst": "RBC",
+          "action": "Increasing",
+          "rating": "Outperform",
+          "previousTargetPrice": 620.0,
+          "targetPrice": 630.0,
+          "upsidePercent": 13.1,
+          "raw": "30 jul RBC höjer Alfa Laval outperform 620 → 630 kronor 13.1%"
+        },
+        {
+          "date": "Jul 30",
+          "analyst": "Goldman Sachs",
+          "action": "Increasing",
+          "rating": "Neutral",
+          "previousTargetPrice": 601.0,
+          "targetPrice": 631.0,
+          "upsidePercent": 13.2,
+          "raw": "30 jul Goldman Sachs höjer Alfa Laval neutral 601 → 631 kronor 13.2%"
+        },
+        {
+          "date": "Jul 22",
+          "analyst": "Handelsbanken",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 630.0,
+          "targetPrice": 650.0,
+          "upsidePercent": 16.7,
+          "raw": "22 jul Handelsbanken höjer Alfa Laval köp 630 → 650 kronor 16.7%"
+        },
+        {
+          "date": "Jul 22",
+          "analyst": "SB1 Markets",
+          "action": "Increasing",
+          "rating": "Neutral",
+          "previousTargetPrice": 565.0,
+          "targetPrice": 600.0,
+          "upsidePercent": 7.7,
+          "raw": "22 jul SB1 Markets höjer Alfa Laval neutral 565 → 600 kronor 7.7%"
+        },
+        {
+          "date": "Jul 22",
+          "analyst": "SEB",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 615.0,
+          "targetPrice": 635.0,
+          "upsidePercent": 14.0,
+          "raw": "22 jul SEB höjer Alfa Laval köp 615 → 635 kronor 14.0%"
+        },
+        {
+          "date": "Jul 21",
+          "analyst": "DNB Carnegie",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 640.0,
+          "targetPrice": 650.0,
+          "upsidePercent": 16.7,
+          "raw": "21 jul DNB Carnegie höjer Alfa Laval köp 640 → 650 kronor 16.7%"
+        },
+        {
+          "date": "Jul 7",
+          "analyst": "Barclays",
+          "action": "Increasing",
+          "rating": "Overweight",
+          "previousTargetPrice": 580.0,
+          "targetPrice": 620.0,
+          "upsidePercent": 11.3,
+          "raw": "07 jul Barclays höjer Alfa Laval övervikt 580 → 620 kronor 11.3%"
+        },
+        {
+          "date": "Apr 23",
+          "analyst": "UBS",
+          "action": "Increasing",
+          "rating": "Neutral",
+          "previousTargetPrice": 450.0,
+          "targetPrice": 570.0,
+          "upsidePercent": 2.3,
+          "raw": "23 apr UBS höjer Alfa Laval neutral 450 → 570 kronor 2.3%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:22.017630+00:00",
+      "dataUpdatedAt": "2026-12-07T17:10:27.796566+00:00",
       "errors": []
     },
     {
@@ -203,33 +376,203 @@
       "source": "Börskollen",
       "sourceUrl": "https://www.borskollen.se/aktie/assa-abloy/riktkurs",
       "slug": "assa-abloy",
-      "targetPrice": 417.08,
-      "upsidePercent": 3.0,
+      "targetPrice": 419.79,
+      "upsidePercent": 2.0,
       "consensus": "Neutral",
       "targetCount": 21,
       "latest": [
         {
-          "date": "Yesterday",
+          "date": "Dec 4",
+          "analyst": "BNP Paribas",
+          "action": "Increasing",
+          "rating": "Outperform",
+          "previousTargetPrice": 420.0,
+          "targetPrice": 455.0,
+          "upsidePercent": 10.8,
+          "raw": "04 dec BNP Paribas höjer Assa Abloy outperform 420 → 455 kronor 10.8%"
+        },
+        {
+          "date": "Dec 3",
           "analyst": "Morgan Stanley",
           "action": "Increasing",
           "rating": "Equal Weight",
           "previousTargetPrice": 365.0,
           "targetPrice": 396.0,
-          "upsidePercent": -2.6,
-          "raw": "Igår Morgan Stanley höjer Assa Abloy jämvikt 365 → 396 kronor -2.6%"
+          "upsidePercent": -3.5,
+          "raw": "03 dec Morgan Stanley höjer Assa Abloy jämvikt 365 → 396 kronor -3.5%"
         },
         {
-          "date": "Yesterday",
+          "date": "Dec 3",
           "analyst": "JP Morgan",
           "action": "Increasing",
           "rating": "Overweight",
           "previousTargetPrice": 440.0,
           "targetPrice": 455.0,
-          "upsidePercent": 12.0,
-          "raw": "Igår JP Morgan höjer Assa Abloy övervikt 440 → 455 kronor 12.0%"
+          "upsidePercent": 10.8,
+          "raw": "03 dec JP Morgan höjer Assa Abloy övervikt 440 → 455 kronor 10.8%"
+        },
+        {
+          "date": "Dec 2",
+          "analyst": "Bank of America",
+          "action": "Increasing",
+          "rating": "Neutral",
+          "previousTargetPrice": 420.0,
+          "targetPrice": 426.0,
+          "upsidePercent": 3.8,
+          "raw": "02 dec Bank of America höjer Assa Abloy neutral 420 → 426 kronor 3.8%"
+        },
+        {
+          "date": "Nov 9",
+          "analyst": "Goldman Sachs",
+          "action": "Increasing",
+          "rating": "Neutral",
+          "previousTargetPrice": 392.0,
+          "targetPrice": 420.0,
+          "upsidePercent": 2.3,
+          "raw": "09 nov Goldman Sachs höjer Assa Abloy neutral 392 → 420 kronor 2.3%"
+        },
+        {
+          "date": "Nov 3",
+          "analyst": "DNB Carnegie",
+          "action": "Decreasing",
+          "rating": "Hold",
+          "previousTargetPrice": 440.0,
+          "targetPrice": 435.0,
+          "upsidePercent": 6.0,
+          "raw": "03 nov DNB Carnegie sänker Assa Abloy köp → behåll 440 → 435 kronor 6.0%"
+        },
+        {
+          "date": "Oct 28",
+          "analyst": "Evercore ISI",
+          "action": "Decreasing",
+          "rating": "In-line",
+          "previousTargetPrice": 395.0,
+          "targetPrice": 380.0,
+          "upsidePercent": -7.4,
+          "raw": "28 okt Evercore ISI sänker Assa Abloy in-line 395 → 380 kronor -7.4%"
+        },
+        {
+          "date": "Oct 28",
+          "analyst": "Handelsbanken",
+          "action": "Increasing",
+          "rating": "Hold",
+          "previousTargetPrice": 370.0,
+          "targetPrice": 380.0,
+          "upsidePercent": -7.4,
+          "raw": "28 okt Handelsbanken höjer Assa Abloy behåll 370 → 380 kronor -7.4%"
+        },
+        {
+          "date": "Oct 28",
+          "analyst": "Oddo",
+          "action": "Increasing",
+          "rating": "Outperform",
+          "previousTargetPrice": 405.0,
+          "targetPrice": 429.0,
+          "upsidePercent": 4.5,
+          "raw": "28 okt Oddo höjer Assa Abloy outperform 405 → 429 kronor 4.5%"
+        },
+        {
+          "date": "Oct 28",
+          "analyst": "Pareto Securities",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 410.0,
+          "targetPrice": 420.0,
+          "upsidePercent": 2.3,
+          "raw": "28 okt Pareto Securities höjer Assa Abloy köp 410 → 420 kronor 2.3%"
+        },
+        {
+          "date": "Oct 28",
+          "analyst": "Barclays",
+          "action": "Increasing",
+          "rating": "Overweight",
+          "previousTargetPrice": 467.0,
+          "targetPrice": 471.0,
+          "upsidePercent": 14.7,
+          "raw": "28 okt Barclays höjer Assa Abloy övervikt 467 → 471 kronor 14.7%"
+        },
+        {
+          "date": "Oct 28",
+          "analyst": "Citigroup",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 425.0,
+          "targetPrice": 435.0,
+          "upsidePercent": 6.0,
+          "raw": "28 okt Citigroup höjer Assa Abloy köp 425 → 435 kronor 6.0%"
+        },
+        {
+          "date": "Oct 21",
+          "analyst": "Kepler Cheuvreux",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 410.0,
+          "targetPrice": 415.0,
+          "upsidePercent": 1.1,
+          "raw": "21 okt Kepler Cheuvreux höjer Assa Abloy köp 410 → 415 kronor 1.1%"
+        },
+        {
+          "date": "Sep 16",
+          "analyst": "Deutsche Bank",
+          "action": "Increasing",
+          "rating": "Hold",
+          "previousTargetPrice": 350.0,
+          "targetPrice": 360.0,
+          "upsidePercent": -12.3,
+          "raw": "16 sep Deutsche Bank höjer Assa Abloy behåll 350 → 360 kronor -12.3%"
+        },
+        {
+          "date": "Jul 1",
+          "analyst": "SEB",
+          "action": "Decreasing",
+          "rating": "Hold",
+          "previousTargetPrice": 387.0,
+          "targetPrice": 378.0,
+          "upsidePercent": -7.9,
+          "raw": "01 jul SEB sänker Assa Abloy behåll 387 → 378 kronor -7.9%"
+        },
+        {
+          "date": "Jun 16",
+          "analyst": "RBC",
+          "action": "Initiates",
+          "rating": "Outperform",
+          "previousTargetPrice": null,
+          "targetPrice": 400.0,
+          "upsidePercent": -2.6,
+          "raw": "16 jun RBC inleder Assa Abloy outperform 400 kronor -2.6%"
+        },
+        {
+          "date": "Apr 29",
+          "analyst": "Danske Bank",
+          "action": "Decreasing",
+          "rating": "Buy",
+          "previousTargetPrice": 430.0,
+          "targetPrice": 420.0,
+          "upsidePercent": 2.3,
+          "raw": "29 apr Danske Bank sänker Assa Abloy köp 430 → 420 kronor 2.3%"
+        },
+        {
+          "date": "Apr 29",
+          "analyst": "UBS",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 440.0,
+          "targetPrice": 450.0,
+          "upsidePercent": 9.6,
+          "raw": "29 apr UBS höjer Assa Abloy köp 440 → 450 kronor 9.6%"
+        },
+        {
+          "date": "Mar 2",
+          "analyst": "ABG Sundal Collier",
+          "action": "Increasing",
+          "rating": "Hold",
+          "previousTargetPrice": 375.0,
+          "targetPrice": 440.0,
+          "upsidePercent": 7.2,
+          "raw": "02 mar ABG Sundal Collier höjer Assa Abloy behåll → köp 375 → 440 kronor 7.2%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:22.971811+00:00",
+      "dataUpdatedAt": "2026-12-07T17:10:31.375657+00:00",
       "errors": []
     },
     {
@@ -241,19 +584,19 @@
       "sourceUrl": "https://www.borskollen.se/aktie/astrazeneca/riktkurs",
       "slug": "astrazeneca",
       "targetPrice": 2050.0,
-      "upsidePercent": 6.2,
+      "upsidePercent": 4.2,
       "consensus": "Buy",
       "targetCount": 18,
       "latest": [
         {
-          "date": "Dec 1",
-          "analyst": "Bank of America",
+          "date": "Dec 3",
+          "analyst": "JP Morgan",
           "action": "Increasing",
           "rating": "Outperform",
           "previousTargetPrice": 2025.0,
           "targetPrice": 2050.0,
-          "upsidePercent": 6.2,
-          "raw": "01 dec Bank of America höjer AstraZeneca köp 165 → 172 pund 09 nov Deutsche Bank höjer AstraZeneca behåll 117 → 120 pund 03 nov Bernstein höjer AstraZeneca outperform 198 → 205 pund 02 nov SB1 Markets höjer AstraZeneca köp 2025 → 2050 kronor 6.2%"
+          "upsidePercent": 4.2,
+          "raw": "03 dec JP Morgan höjer AstraZeneca övervikt 160 → 170 pund 01 dec Bank of America höjer AstraZeneca köp 165 → 172 pund 09 nov Deutsche Bank höjer AstraZeneca behåll 117 → 120 pund 03 nov Bernstein höjer AstraZeneca outperform 198 → 205 pund 02 nov SB1 Markets höjer AstraZeneca köp 2025 → 2050 kronor 4.2%"
         },
         {
           "date": "Nov 2",
@@ -262,11 +605,11 @@
           "rating": "Buy",
           "previousTargetPrice": 1900.0,
           "targetPrice": 2050.0,
-          "upsidePercent": 6.2,
-          "raw": "02 nov UBS höjer AstraZeneca köp 152 → 160 pund 02 nov Nordea höjer AstraZeneca köp 1900 → 2050 kronor 6.2%"
+          "upsidePercent": 4.2,
+          "raw": "02 nov UBS höjer AstraZeneca köp 152 → 160 pund 02 nov Nordea höjer AstraZeneca köp 1900 → 2050 kronor 4.2%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:24.114730+00:00",
+      "dataUpdatedAt": "2026-12-07T17:10:34.799627+00:00",
       "errors": []
     },
     {
@@ -277,11 +620,31 @@
       "source": "Börskollen",
       "sourceUrl": "https://www.borskollen.se/aktie/atlas-copco/riktkurs",
       "slug": "atlas-copco",
-      "targetPrice": 235.56,
-      "upsidePercent": 18.0,
+      "targetPrice": 235.0,
+      "upsidePercent": 21.0,
       "consensus": "Buy",
       "targetCount": 22,
       "latest": [
+        {
+          "date": "Dec 4",
+          "analyst": "BNP Paribas",
+          "action": "Decreasing",
+          "rating": "Outperform",
+          "previousTargetPrice": 225.0,
+          "targetPrice": 220.0,
+          "upsidePercent": 13.2,
+          "raw": "04 dec BNP Paribas sänker Atlas Copco outperform 225 → 220 kronor 13.2%"
+        },
+        {
+          "date": "Dec 2",
+          "analyst": "Bank of America",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 250.0,
+          "targetPrice": 260.0,
+          "upsidePercent": 33.7,
+          "raw": "02 dec Bank of America höjer Atlas Copco köp 250 → 260 kronor 33.7%"
+        },
         {
           "date": "Nov 30",
           "analyst": "SB1 Markets",
@@ -289,8 +652,8 @@
           "rating": "Buy",
           "previousTargetPrice": 225.0,
           "targetPrice": 220.0,
-          "upsidePercent": 10.6,
-          "raw": "30 nov SB1 Markets sänker Atlas Copco köp 225 → 220 kronor 10.6%"
+          "upsidePercent": 13.2,
+          "raw": "30 nov SB1 Markets sänker Atlas Copco köp 225 → 220 kronor 13.2%"
         },
         {
           "date": "Oct 29",
@@ -299,8 +662,8 @@
           "rating": "Overweight",
           "previousTargetPrice": 250.0,
           "targetPrice": 245.0,
-          "upsidePercent": 23.1,
-          "raw": "29 okt JP Morgan sänker Atlas Copco övervikt 250 → 245 kronor 23.1%"
+          "upsidePercent": 26.0,
+          "raw": "29 okt JP Morgan sänker Atlas Copco övervikt 250 → 245 kronor 26.0%"
         },
         {
           "date": "Oct 26",
@@ -309,8 +672,8 @@
           "rating": "Overweight",
           "previousTargetPrice": 230.0,
           "targetPrice": 220.0,
-          "upsidePercent": 10.6,
-          "raw": "26 okt Morgan Stanley sänker Atlas Copco övervikt 230 → 220 kronor 10.6%"
+          "upsidePercent": 13.2,
+          "raw": "26 okt Morgan Stanley sänker Atlas Copco övervikt 230 → 220 kronor 13.2%"
         },
         {
           "date": "Oct 23",
@@ -319,8 +682,8 @@
           "rating": "Buy",
           "previousTargetPrice": 235.0,
           "targetPrice": 215.0,
-          "upsidePercent": 8.0,
-          "raw": "23 okt ABG Sundal Collier sänker Atlas Copco köp 235 → 215 kronor 8.0%"
+          "upsidePercent": 10.6,
+          "raw": "23 okt ABG Sundal Collier sänker Atlas Copco köp 235 → 215 kronor 10.6%"
         },
         {
           "date": "Oct 21",
@@ -329,8 +692,8 @@
           "rating": "Hold",
           "previousTargetPrice": 190.0,
           "targetPrice": 210.0,
-          "upsidePercent": 5.5,
-          "raw": "21 okt Deutsche Bank höjer Atlas Copco behåll 190 → 210 kronor 5.5%"
+          "upsidePercent": 8.0,
+          "raw": "21 okt Deutsche Bank höjer Atlas Copco behåll 190 → 210 kronor 8.0%"
         },
         {
           "date": "Oct 19",
@@ -339,8 +702,8 @@
           "rating": "Buy",
           "previousTargetPrice": 225.0,
           "targetPrice": 235.0,
-          "upsidePercent": 18.1,
-          "raw": "19 okt Nordea höjer Atlas Copco köp 225 → 235 kronor 18.1%"
+          "upsidePercent": 20.9,
+          "raw": "19 okt Nordea höjer Atlas Copco köp 225 → 235 kronor 20.9%"
         },
         {
           "date": "Oct 15",
@@ -349,8 +712,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 195.0,
           "targetPrice": 215.0,
-          "upsidePercent": 8.0,
-          "raw": "15 okt UBS höjer Atlas Copco neutral 195 → 215 kronor 8.0%"
+          "upsidePercent": 10.6,
+          "raw": "15 okt UBS höjer Atlas Copco neutral 195 → 215 kronor 10.6%"
         },
         {
           "date": "Oct 13",
@@ -359,8 +722,8 @@
           "rating": "Buy",
           "previousTargetPrice": 256.0,
           "targetPrice": 259.0,
-          "upsidePercent": 30.2,
-          "raw": "13 okt Citigroup höjer Atlas Copco köp 256 → 259 kronor 30.2%"
+          "upsidePercent": 33.2,
+          "raw": "13 okt Citigroup höjer Atlas Copco köp 256 → 259 kronor 33.2%"
         },
         {
           "date": "Oct 13",
@@ -369,8 +732,8 @@
           "rating": "Buy",
           "previousTargetPrice": 220.0,
           "targetPrice": 235.0,
-          "upsidePercent": 18.1,
-          "raw": "13 okt DNB Carnegie höjer Atlas Copco köp 220 → 235 kronor 18.1%"
+          "upsidePercent": 20.9,
+          "raw": "13 okt DNB Carnegie höjer Atlas Copco köp 220 → 235 kronor 20.9%"
         },
         {
           "date": "Oct 13",
@@ -379,8 +742,8 @@
           "rating": "Buy",
           "previousTargetPrice": 230.0,
           "targetPrice": 240.0,
-          "upsidePercent": 20.6,
-          "raw": "13 okt SEB höjer Atlas Copco köp 230 → 240 kronor 20.6%"
+          "upsidePercent": 23.5,
+          "raw": "13 okt SEB höjer Atlas Copco köp 230 → 240 kronor 23.5%"
         },
         {
           "date": "Oct 9",
@@ -389,8 +752,8 @@
           "rating": "Buy",
           "previousTargetPrice": 240.0,
           "targetPrice": 250.0,
-          "upsidePercent": 25.6,
-          "raw": "09 okt Pareto Securities höjer Atlas Copco köp 240 → 250 kronor 25.6%"
+          "upsidePercent": 28.6,
+          "raw": "09 okt Pareto Securities höjer Atlas Copco köp 240 → 250 kronor 28.6%"
         },
         {
           "date": "Oct 7",
@@ -399,18 +762,8 @@
           "rating": "Buy",
           "previousTargetPrice": 230.0,
           "targetPrice": 240.0,
-          "upsidePercent": 20.6,
-          "raw": "07 okt Handelsbanken höjer Atlas Copco köp 230 → 240 kronor 20.6%"
-        },
-        {
-          "date": "Oct 6",
-          "analyst": "BNP Paribas",
-          "action": "Increasing",
-          "rating": "Outperform",
-          "previousTargetPrice": 220.0,
-          "targetPrice": 230.0,
-          "upsidePercent": 15.6,
-          "raw": "06 okt BNP Paribas höjer Atlas Copco outperform 220 → 230 kronor 15.6%"
+          "upsidePercent": 23.5,
+          "raw": "07 okt Handelsbanken höjer Atlas Copco köp 230 → 240 kronor 23.5%"
         },
         {
           "date": "Sep 30",
@@ -419,8 +772,8 @@
           "rating": "Overweight",
           "previousTargetPrice": 220.0,
           "targetPrice": 230.0,
-          "upsidePercent": 15.6,
-          "raw": "30 sep Barclays höjer Atlas Copco övervikt 220 → 230 kronor 15.6%"
+          "upsidePercent": 18.3,
+          "raw": "30 sep Barclays höjer Atlas Copco övervikt 220 → 230 kronor 18.3%"
         },
         {
           "date": "Sep 29",
@@ -429,8 +782,8 @@
           "rating": "Buy",
           "previousTargetPrice": 225.0,
           "targetPrice": 260.0,
-          "upsidePercent": 30.7,
-          "raw": "29 sep Danske Bank höjer Atlas Copco köp 225 → 260 kronor 30.7%"
+          "upsidePercent": 33.7,
+          "raw": "29 sep Danske Bank höjer Atlas Copco köp 225 → 260 kronor 33.7%"
         },
         {
           "date": "Sep 22",
@@ -439,8 +792,8 @@
           "rating": "Buy",
           "previousTargetPrice": 229.0,
           "targetPrice": 236.0,
-          "upsidePercent": 18.6,
-          "raw": "22 sep Goldman Sachs höjer Atlas Copco köp 229 → 236 kronor 18.6%"
+          "upsidePercent": 21.4,
+          "raw": "22 sep Goldman Sachs höjer Atlas Copco köp 229 → 236 kronor 21.4%"
         },
         {
           "date": "Aug 13",
@@ -449,8 +802,8 @@
           "rating": "Outperform",
           "previousTargetPrice": 230.0,
           "targetPrice": 240.0,
-          "upsidePercent": 20.6,
-          "raw": "13 aug Bernstein höjer Atlas Copco outperform 230 → 240 kronor 20.6%"
+          "upsidePercent": 23.5,
+          "raw": "13 aug Bernstein höjer Atlas Copco outperform 230 → 240 kronor 23.5%"
         },
         {
           "date": "Jul 17",
@@ -459,8 +812,8 @@
           "rating": "Buy",
           "previousTargetPrice": 215.0,
           "targetPrice": 225.0,
-          "upsidePercent": 13.1,
-          "raw": "17 jul Kepler Cheuvreux höjer Atlas Copco köp 215 → 225 kronor 13.1%"
+          "upsidePercent": 15.7,
+          "raw": "17 jul Kepler Cheuvreux höjer Atlas Copco köp 215 → 225 kronor 15.7%"
         },
         {
           "date": "Jul 17",
@@ -469,21 +822,11 @@
           "rating": "Outperform",
           "previousTargetPrice": 212.0,
           "targetPrice": 227.0,
-          "upsidePercent": 14.1,
-          "raw": "17 jul Oddo höjer Atlas Copco outperform 212 → 227 kronor 14.1%"
-        },
-        {
-          "date": "Apr 20",
-          "analyst": "Rothschild & Co Redburn",
-          "action": "Increasing",
-          "rating": "Neutral",
-          "previousTargetPrice": null,
-          "targetPrice": 220.0,
-          "upsidePercent": 10.6,
-          "raw": "20 apr Rothschild & Co Redburn höjer Atlas Copco neutral → köp 220 kronor 10.6%"
+          "upsidePercent": 16.8,
+          "raw": "17 jul Oddo höjer Atlas Copco outperform 212 → 227 kronor 16.8%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:25.061946+00:00",
+      "dataUpdatedAt": "2026-12-07T17:10:36.143397+00:00",
       "errors": []
     },
     {
@@ -495,10 +838,20 @@
       "sourceUrl": "https://www.borskollen.se/aktie/boliden/riktkurs",
       "slug": "boliden",
       "targetPrice": 600.6,
-      "upsidePercent": 19.0,
+      "upsidePercent": 20.0,
       "consensus": "Buy",
-      "targetCount": 24,
+      "targetCount": 23,
       "latest": [
+        {
+          "date": "Dec 2",
+          "analyst": "Pareto Securities",
+          "action": "Increasing",
+          "rating": "Hold",
+          "previousTargetPrice": null,
+          "targetPrice": 607.0,
+          "upsidePercent": 21.5,
+          "raw": "02 dec Pareto Securities höjer Boliden behåll → köp 607 kronor 21.5%"
+        },
         {
           "date": "Nov 30",
           "analyst": "UBS",
@@ -506,8 +859,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 500.0,
           "targetPrice": 600.0,
-          "upsidePercent": 19.3,
-          "raw": "30 nov UBS höjer Boliden neutral → köp 500 → 600 kronor 19.3%"
+          "upsidePercent": 20.1,
+          "raw": "30 nov UBS höjer Boliden neutral → köp 500 → 600 kronor 20.1%"
         },
         {
           "date": "Nov 24",
@@ -516,8 +869,8 @@
           "rating": "Hold",
           "previousTargetPrice": null,
           "targetPrice": 540.0,
-          "upsidePercent": 7.4,
-          "raw": "24 nov ABG Sundal Collier höjer Boliden behåll → köp 540 kronor 7.4%"
+          "upsidePercent": 8.1,
+          "raw": "24 nov ABG Sundal Collier höjer Boliden behåll → köp 540 kronor 8.1%"
         },
         {
           "date": "Nov 24",
@@ -526,8 +879,8 @@
           "rating": "Hold",
           "previousTargetPrice": 640.0,
           "targetPrice": 590.0,
-          "upsidePercent": 17.3,
-          "raw": "24 nov Deutsche Bank sänker Boliden behåll 640 → 590 kronor 17.3%"
+          "upsidePercent": 18.1,
+          "raw": "24 nov Deutsche Bank sänker Boliden behåll 640 → 590 kronor 18.1%"
         },
         {
           "date": "Oct 30",
@@ -536,8 +889,8 @@
           "rating": "Buy",
           "previousTargetPrice": 629.0,
           "targetPrice": 638.0,
-          "upsidePercent": 26.8,
-          "raw": "30 okt Handelsbanken höjer Boliden köp 629 → 638 kronor 26.8%"
+          "upsidePercent": 27.7,
+          "raw": "30 okt Handelsbanken höjer Boliden köp 629 → 638 kronor 27.7%"
         },
         {
           "date": "Oct 30",
@@ -546,8 +899,8 @@
           "rating": "Buy",
           "previousTargetPrice": 720.0,
           "targetPrice": 780.0,
-          "upsidePercent": 55.1,
-          "raw": "30 okt SB1 Markets höjer Boliden köp 720 → 780 kronor 55.1%"
+          "upsidePercent": 56.1,
+          "raw": "30 okt SB1 Markets höjer Boliden köp 720 → 780 kronor 56.1%"
         },
         {
           "date": "Oct 30",
@@ -556,8 +909,8 @@
           "rating": "Hold",
           "previousTargetPrice": 580.0,
           "targetPrice": 550.0,
-          "upsidePercent": 9.3,
-          "raw": "30 okt DNB Carnegie sänker Boliden köp → behåll 580 → 550 kronor 9.3%"
+          "upsidePercent": 10.1,
+          "raw": "30 okt DNB Carnegie sänker Boliden köp → behåll 580 → 550 kronor 10.1%"
         },
         {
           "date": "Oct 30",
@@ -566,8 +919,8 @@
           "rating": "Overweight",
           "previousTargetPrice": 720.0,
           "targetPrice": 740.0,
-          "upsidePercent": 47.1,
-          "raw": "30 okt Barclays höjer Boliden övervikt 720 → 740 kronor 47.1%"
+          "upsidePercent": 48.1,
+          "raw": "30 okt Barclays höjer Boliden övervikt 720 → 740 kronor 48.1%"
         },
         {
           "date": "Oct 26",
@@ -576,8 +929,8 @@
           "rating": "Buy",
           "previousTargetPrice": null,
           "targetPrice": 560.0,
-          "upsidePercent": 11.3,
-          "raw": "26 okt Fearnley inleder Boliden köp 560 kronor 11.3%"
+          "upsidePercent": 12.1,
+          "raw": "26 okt Fearnley inleder Boliden köp 560 kronor 12.1%"
         },
         {
           "date": "Oct 16",
@@ -586,8 +939,8 @@
           "rating": "Market Perform",
           "previousTargetPrice": 475.0,
           "targetPrice": 540.0,
-          "upsidePercent": 7.4,
-          "raw": "16 okt Bernstein höjer Boliden market perform 475 → 540 kronor 7.4%"
+          "upsidePercent": 8.1,
+          "raw": "16 okt Bernstein höjer Boliden market perform 475 → 540 kronor 8.1%"
         },
         {
           "date": "Oct 12",
@@ -596,8 +949,8 @@
           "rating": "Buy",
           "previousTargetPrice": null,
           "targetPrice": 650.0,
-          "upsidePercent": 29.2,
-          "raw": "12 okt Nordea inleder Boliden köp 650 kronor 29.2%"
+          "upsidePercent": 30.1,
+          "raw": "12 okt Nordea inleder Boliden köp 650 kronor 30.1%"
         },
         {
           "date": "Oct 12",
@@ -606,8 +959,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 500.0,
           "targetPrice": 510.0,
-          "upsidePercent": 1.4,
-          "raw": "12 okt BNP Paribas höjer Boliden neutral 500 → 510 kronor 1.4%"
+          "upsidePercent": 2.1,
+          "raw": "12 okt BNP Paribas höjer Boliden neutral 500 → 510 kronor 2.1%"
         },
         {
           "date": "Oct 7",
@@ -616,8 +969,8 @@
           "rating": "Equal Weight",
           "previousTargetPrice": 473.0,
           "targetPrice": 544.0,
-          "upsidePercent": 8.2,
-          "raw": "07 okt Morgan Stanley höjer Boliden jämvikt 473 → 544 kronor 8.2%"
+          "upsidePercent": 8.9,
+          "raw": "07 okt Morgan Stanley höjer Boliden jämvikt 473 → 544 kronor 8.9%"
         },
         {
           "date": "Sep 28",
@@ -626,8 +979,8 @@
           "rating": "Market Perform",
           "previousTargetPrice": 575.0,
           "targetPrice": 600.0,
-          "upsidePercent": 19.3,
-          "raw": "28 sep BMO höjer Boliden market perform - LSEG 575 → 600 kronor 19.3%"
+          "upsidePercent": 20.1,
+          "raw": "28 sep BMO höjer Boliden market perform - LSEG 575 → 600 kronor 20.1%"
         },
         {
           "date": "Sep 10",
@@ -636,8 +989,8 @@
           "rating": "Hold",
           "previousTargetPrice": 530.0,
           "targetPrice": 560.0,
-          "upsidePercent": 11.3,
-          "raw": "10 sep Berenberg höjer Boliden behåll 530 → 560 kronor 11.3%"
+          "upsidePercent": 12.1,
+          "raw": "10 sep Berenberg höjer Boliden behåll 530 → 560 kronor 12.1%"
         },
         {
           "date": "Jul 22",
@@ -646,8 +999,8 @@
           "rating": "Hold",
           "previousTargetPrice": 603.0,
           "targetPrice": 533.0,
-          "upsidePercent": 6.0,
-          "raw": "22 jul Kepler Cheuvreux sänker Boliden behåll 603 → 533 kronor 6.0%"
+          "upsidePercent": 6.7,
+          "raw": "22 jul Kepler Cheuvreux sänker Boliden behåll 603 → 533 kronor 6.7%"
         },
         {
           "date": "Jul 22",
@@ -656,8 +1009,8 @@
           "rating": "Hold",
           "previousTargetPrice": 540.0,
           "targetPrice": 520.0,
-          "upsidePercent": 3.4,
-          "raw": "22 jul Danske Bank sänker Boliden behåll 540 → 520 kronor 3.4%"
+          "upsidePercent": 4.1,
+          "raw": "22 jul Danske Bank sänker Boliden behåll 540 → 520 kronor 4.1%"
         },
         {
           "date": "Jul 22",
@@ -666,8 +1019,8 @@
           "rating": "Hold",
           "previousTargetPrice": 550.0,
           "targetPrice": 524.0,
-          "upsidePercent": 4.2,
-          "raw": "22 jul SEB sänker Boliden behåll 550 → 524 kronor 4.2%"
+          "upsidePercent": 4.9,
+          "raw": "22 jul SEB sänker Boliden behåll 550 → 524 kronor 4.9%"
         },
         {
           "date": "Jul 22",
@@ -676,8 +1029,8 @@
           "rating": "Buy",
           "previousTargetPrice": 660.0,
           "targetPrice": 640.0,
-          "upsidePercent": 27.2,
-          "raw": "22 jul Arctic sänker Boliden köp 660 → 640 kronor 27.2%"
+          "upsidePercent": 28.1,
+          "raw": "22 jul Arctic sänker Boliden köp 660 → 640 kronor 28.1%"
         },
         {
           "date": "Jul 22",
@@ -686,21 +1039,11 @@
           "rating": "Sell",
           "previousTargetPrice": 486.0,
           "targetPrice": 448.0,
-          "upsidePercent": -10.9,
-          "raw": "22 jul Goldman Sachs sänker Boliden sälj 486 → 448 kronor -10.9%"
-        },
-        {
-          "date": "Jul 22",
-          "analyst": "JP Morgan",
-          "action": "Decreasing",
-          "rating": "Neutral",
-          "previousTargetPrice": 640.0,
-          "targetPrice": 630.0,
-          "upsidePercent": 25.2,
-          "raw": "22 jul JP Morgan sänker Boliden neutral 640 → 630 kronor 25.2%"
+          "upsidePercent": -10.3,
+          "raw": "22 jul Goldman Sachs sänker Boliden sälj 486 → 448 kronor -10.3%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:26.009579+00:00",
+      "dataUpdatedAt": "2026-12-07T17:10:39.423544+00:00",
       "errors": []
     },
     {
@@ -728,7 +1071,10 @@
         }
       ],
       "dataUpdatedAt": "2026-12-04T06:01:26.967559+00:00",
-      "errors": []
+      "errors": [
+        "epiroc: The read operation timed out",
+        "epi: HTTP 404"
+      ]
     },
     {
       "id": "eqt-st",
@@ -738,8 +1084,8 @@
       "source": "Börskollen",
       "sourceUrl": "https://www.borskollen.se/aktie/eqt/riktkurs",
       "slug": "eqt",
-      "targetPrice": 380.0,
-      "upsidePercent": 24.0,
+      "targetPrice": 379.29,
+      "upsidePercent": 23.0,
       "consensus": "Buy",
       "targetCount": 15,
       "latest": [
@@ -750,8 +1096,8 @@
           "rating": "Overweight",
           "previousTargetPrice": null,
           "targetPrice": 330.0,
-          "upsidePercent": 7.3,
-          "raw": "25 nov Morgan Stanley sänker EQT övervikt → jämvikt 330 kronor 7.3%"
+          "upsidePercent": 7.2,
+          "raw": "25 nov Morgan Stanley sänker EQT övervikt → jämvikt 330 kronor 7.2%"
         },
         {
           "date": "Nov 19",
@@ -760,8 +1106,8 @@
           "rating": "Market Perform",
           "previousTargetPrice": null,
           "targetPrice": 330.0,
-          "upsidePercent": 7.3,
-          "raw": "19 nov Keefe, Bruyette & Woods inleder EQT market perform 330 kronor 7.3%"
+          "upsidePercent": 7.2,
+          "raw": "19 nov Keefe, Bruyette & Woods inleder EQT market perform 330 kronor 7.2%"
         },
         {
           "date": "Oct 20",
@@ -770,8 +1116,8 @@
           "rating": "Outperform",
           "previousTargetPrice": 388.0,
           "targetPrice": 370.0,
-          "upsidePercent": 20.3,
-          "raw": "20 okt Oddo sänker EQT outperform 388 → 370 kronor 20.3%"
+          "upsidePercent": 20.2,
+          "raw": "20 okt Oddo sänker EQT outperform 388 → 370 kronor 20.2%"
         },
         {
           "date": "Oct 16",
@@ -780,8 +1126,8 @@
           "rating": "Buy",
           "previousTargetPrice": 385.0,
           "targetPrice": 405.0,
-          "upsidePercent": 31.7,
-          "raw": "16 okt Bank of America höjer EQT köp 385 → 405 kronor 31.7%"
+          "upsidePercent": 31.6,
+          "raw": "16 okt Bank of America höjer EQT köp 385 → 405 kronor 31.6%"
         },
         {
           "date": "Oct 16",
@@ -790,8 +1136,8 @@
           "rating": "Buy",
           "previousTargetPrice": 365.0,
           "targetPrice": 370.0,
-          "upsidePercent": 20.3,
-          "raw": "16 okt DNB Carnegie höjer EQT köp 365 → 370 kronor 20.3%"
+          "upsidePercent": 20.2,
+          "raw": "16 okt DNB Carnegie höjer EQT köp 365 → 370 kronor 20.2%"
         },
         {
           "date": "Oct 16",
@@ -810,8 +1156,8 @@
           "rating": "Buy",
           "previousTargetPrice": 445.0,
           "targetPrice": 430.0,
-          "upsidePercent": 39.8,
-          "raw": "01 okt Goldman Sachs sänker EQT köp 445 → 430 kronor 39.8%"
+          "upsidePercent": 39.7,
+          "raw": "01 okt Goldman Sachs sänker EQT köp 445 → 430 kronor 39.7%"
         },
         {
           "date": "Aug 5",
@@ -820,8 +1166,8 @@
           "rating": "Neutral",
           "previousTargetPrice": null,
           "targetPrice": 385.0,
-          "upsidePercent": 25.2,
-          "raw": "05 aug Citigroup höjer EQT neutral → köp 385 kronor 25.2%"
+          "upsidePercent": 25.1,
+          "raw": "05 aug Citigroup höjer EQT neutral → köp 385 kronor 25.1%"
         },
         {
           "date": "Jul 23",
@@ -840,8 +1186,8 @@
           "rating": "Buy",
           "previousTargetPrice": 410.0,
           "targetPrice": 370.0,
-          "upsidePercent": 20.3,
-          "raw": "18 maj Jefferies sänker EQT köp 410 → 370 kronor 20.3%"
+          "upsidePercent": 20.2,
+          "raw": "18 maj Jefferies sänker EQT köp 410 → 370 kronor 20.2%"
         },
         {
           "date": "Apr 23",
@@ -870,8 +1216,8 @@
           "rating": "Buy",
           "previousTargetPrice": 423.0,
           "targetPrice": 369.0,
-          "upsidePercent": 20.0,
-          "raw": "09 apr SEB sänker EQT köp 423 → 369 kronor 20.0%"
+          "upsidePercent": 19.9,
+          "raw": "09 apr SEB sänker EQT köp 423 → 369 kronor 19.9%"
         },
         {
           "date": "Jan 23",
@@ -880,11 +1226,11 @@
           "rating": "Outperform",
           "previousTargetPrice": 430.0,
           "targetPrice": 480.0,
-          "upsidePercent": 56.0,
-          "raw": "23 jan BNP Paribas Exane höjer EQT outperform 430 → 480 kronor 56.0%"
+          "upsidePercent": 55.9,
+          "raw": "23 jan BNP Paribas Exane höjer EQT outperform 430 → 480 kronor 55.9%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:27.932137+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:09.317015+00:00",
       "errors": []
     },
     {
@@ -907,8 +1253,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 95.0,
           "targetPrice": 100.0,
-          "upsidePercent": -7.3,
-          "raw": "01 dec BNP Paribas höjer Ericsson underperform 95 → 100 kronor -7.3%"
+          "upsidePercent": -6.8,
+          "raw": "01 dec BNP Paribas höjer Ericsson underperform 95 → 100 kronor -6.8%"
         },
         {
           "date": "Nov 19",
@@ -917,8 +1263,8 @@
           "rating": "Neutral",
           "previousTargetPrice": null,
           "targetPrice": 110.0,
-          "upsidePercent": 2.0,
-          "raw": "19 nov SB1 Markets inleder Ericsson neutral 110 kronor 2.0%"
+          "upsidePercent": 2.5,
+          "raw": "19 nov SB1 Markets inleder Ericsson neutral 110 kronor 2.5%"
         },
         {
           "date": "Oct 16",
@@ -927,8 +1273,8 @@
           "rating": "Hold",
           "previousTargetPrice": null,
           "targetPrice": 110.0,
-          "upsidePercent": 2.0,
-          "raw": "16 okt Danske Bank sänker Ericsson köp → behåll 110 kronor 2.0%"
+          "upsidePercent": 2.5,
+          "raw": "16 okt Danske Bank sänker Ericsson köp → behåll 110 kronor 2.5%"
         },
         {
           "date": "Oct 16",
@@ -937,8 +1283,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 85.0,
           "targetPrice": 90.0,
-          "upsidePercent": -16.6,
-          "raw": "16 okt Oddo höjer Ericsson underperform 85 → 90 kronor -16.6%"
+          "upsidePercent": -16.2,
+          "raw": "16 okt Oddo höjer Ericsson underperform 85 → 90 kronor -16.2%"
         },
         {
           "date": "Oct 16",
@@ -947,8 +1293,8 @@
           "rating": "Buy",
           "previousTargetPrice": 123.0,
           "targetPrice": 126.0,
-          "upsidePercent": 16.8,
-          "raw": "16 okt Nordea höjer Ericsson köp 123 → 126 kronor 16.8%"
+          "upsidePercent": 17.4,
+          "raw": "16 okt Nordea höjer Ericsson köp 123 → 126 kronor 17.4%"
         },
         {
           "date": "Oct 16",
@@ -957,8 +1303,8 @@
           "rating": "Buy",
           "previousTargetPrice": 120.0,
           "targetPrice": 127.0,
-          "upsidePercent": 17.8,
-          "raw": "16 okt SEB höjer Ericsson köp 120 → 127 kronor 17.8%"
+          "upsidePercent": 18.3,
+          "raw": "16 okt SEB höjer Ericsson köp 120 → 127 kronor 18.3%"
         },
         {
           "date": "Oct 16",
@@ -967,8 +1313,8 @@
           "rating": "Hold",
           "previousTargetPrice": 98.0,
           "targetPrice": 105.0,
-          "upsidePercent": -2.6,
-          "raw": "16 okt Jefferies höjer Ericsson behåll 98 → 105 kronor -2.6%"
+          "upsidePercent": -2.2,
+          "raw": "16 okt Jefferies höjer Ericsson behåll 98 → 105 kronor -2.2%"
         },
         {
           "date": "Oct 16",
@@ -977,8 +1323,8 @@
           "rating": "Sell",
           "previousTargetPrice": 68.0,
           "targetPrice": 73.0,
-          "upsidePercent": -32.3,
-          "raw": "16 okt UBS höjer Ericsson sälj 68 → 73 kronor -32.3%"
+          "upsidePercent": -32.0,
+          "raw": "16 okt UBS höjer Ericsson sälj 68 → 73 kronor -32.0%"
         },
         {
           "date": "Oct 16",
@@ -987,8 +1333,8 @@
           "rating": "Buy",
           "previousTargetPrice": 133.0,
           "targetPrice": 135.0,
-          "upsidePercent": 25.2,
-          "raw": "16 okt DNB Carnegie höjer Ericsson köp 133 → 135 kronor 25.2%"
+          "upsidePercent": 25.8,
+          "raw": "16 okt DNB Carnegie höjer Ericsson köp 133 → 135 kronor 25.8%"
         },
         {
           "date": "Oct 15",
@@ -997,8 +1343,8 @@
           "rating": "Hold",
           "previousTargetPrice": 95.0,
           "targetPrice": 105.0,
-          "upsidePercent": -2.6,
-          "raw": "15 okt ABG Sundal Collier höjer Ericsson behåll 95 → 105 kronor -2.6%"
+          "upsidePercent": -2.2,
+          "raw": "15 okt ABG Sundal Collier höjer Ericsson behåll 95 → 105 kronor -2.2%"
         },
         {
           "date": "Oct 14",
@@ -1007,8 +1353,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 111.0,
           "targetPrice": 110.0,
-          "upsidePercent": 2.0,
-          "raw": "14 okt Santander sänker Ericsson neutral 111 → 110 kronor 2.0%"
+          "upsidePercent": 2.5,
+          "raw": "14 okt Santander sänker Ericsson neutral 111 → 110 kronor 2.5%"
         },
         {
           "date": "Oct 5",
@@ -1017,8 +1363,8 @@
           "rating": "Buy",
           "previousTargetPrice": 125.0,
           "targetPrice": 129.0,
-          "upsidePercent": 19.6,
-          "raw": "05 okt Handelsbanken höjer Ericsson köp 125 → 129 kronor 19.6%"
+          "upsidePercent": 20.2,
+          "raw": "05 okt Handelsbanken höjer Ericsson köp 125 → 129 kronor 20.2%"
         },
         {
           "date": "Sep 25",
@@ -1027,8 +1373,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 73.0,
           "targetPrice": 85.0,
-          "upsidePercent": -21.2,
-          "raw": "25 sep Bernstein höjer Ericsson underperform 73 → 85 kronor -21.2%"
+          "upsidePercent": -20.8,
+          "raw": "25 sep Bernstein höjer Ericsson underperform 73 → 85 kronor -20.8%"
         },
         {
           "date": "Sep 22",
@@ -1037,8 +1383,8 @@
           "rating": "Underweight",
           "previousTargetPrice": null,
           "targetPrice": 90.0,
-          "upsidePercent": -16.6,
-          "raw": "22 sep Morgan Stanley sänker Ericsson jämvikt → undervikt 90 kronor -16.6%"
+          "upsidePercent": -16.2,
+          "raw": "22 sep Morgan Stanley sänker Ericsson jämvikt → undervikt 90 kronor -16.2%"
         },
         {
           "date": "Jul 15",
@@ -1047,8 +1393,8 @@
           "rating": "Underweight",
           "previousTargetPrice": 90.0,
           "targetPrice": 80.0,
-          "upsidePercent": -25.8,
-          "raw": "15 jul Barclays sänker Ericsson undervikt 90 → 80 kronor -25.8%"
+          "upsidePercent": -25.5,
+          "raw": "15 jul Barclays sänker Ericsson undervikt 90 → 80 kronor -25.5%"
         },
         {
           "date": "Jul 15",
@@ -1057,8 +1403,8 @@
           "rating": "Sell",
           "previousTargetPrice": 92.0,
           "targetPrice": 87.0,
-          "upsidePercent": -19.3,
-          "raw": "15 jul Goldman Sachs sänker Ericsson sälj 92 → 87 kronor -19.3%"
+          "upsidePercent": -19.0,
+          "raw": "15 jul Goldman Sachs sänker Ericsson sälj 92 → 87 kronor -19.0%"
         },
         {
           "date": "Jul 15",
@@ -1067,8 +1413,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 110.0,
           "targetPrice": 105.0,
-          "upsidePercent": -2.6,
-          "raw": "15 jul Citigroup sänker Ericsson neutral 110 → 105 kronor -2.6%"
+          "upsidePercent": -2.2,
+          "raw": "15 jul Citigroup sänker Ericsson neutral 110 → 105 kronor -2.2%"
         },
         {
           "date": "Apr 23",
@@ -1077,8 +1423,8 @@
           "rating": "Reduce",
           "previousTargetPrice": null,
           "targetPrice": 105.0,
-          "upsidePercent": -2.6,
-          "raw": "23 apr OP Corporate Bank sänker Ericsson öka → minska 105 kronor -2.6%"
+          "upsidePercent": -2.2,
+          "raw": "23 apr OP Corporate Bank sänker Ericsson öka → minska 105 kronor -2.2%"
         },
         {
           "date": "Apr 22",
@@ -1087,8 +1433,8 @@
           "rating": "Hold",
           "previousTargetPrice": 96.0,
           "targetPrice": 100.0,
-          "upsidePercent": -7.3,
-          "raw": "22 apr Deutsche Bank höjer Ericsson behåll 96 → 100 kronor -7.3%"
+          "upsidePercent": -6.8,
+          "raw": "22 apr Deutsche Bank höjer Ericsson behåll 96 → 100 kronor -6.8%"
         },
         {
           "date": "Jan 28",
@@ -1097,11 +1443,11 @@
           "rating": "Hold",
           "previousTargetPrice": 90.0,
           "targetPrice": 95.0,
-          "upsidePercent": -11.9,
-          "raw": "28 jan Landesbank Baden-Württemberg höjer Ericsson behåll 90 → 95 kronor -11.9%"
+          "upsidePercent": -11.5,
+          "raw": "28 jan Landesbank Baden-Württemberg höjer Ericsson behåll 90 → 95 kronor -11.5%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:28.884995+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:10.377947+00:00",
       "errors": []
     },
     {
@@ -1113,7 +1459,7 @@
       "sourceUrl": "https://www.borskollen.se/aktie/essity/riktkurs",
       "slug": "essity",
       "targetPrice": 274.99,
-      "upsidePercent": -5.0,
+      "upsidePercent": -6.0,
       "consensus": "Sell",
       "targetCount": 15,
       "latest": [
@@ -1124,8 +1470,8 @@
           "rating": "Sell",
           "previousTargetPrice": 245.0,
           "targetPrice": 255.0,
-          "upsidePercent": -12.3,
-          "raw": "27 nov Goldman Sachs höjer Essity sälj 245 → 255 kronor -12.3%"
+          "upsidePercent": -12.9,
+          "raw": "27 nov Goldman Sachs höjer Essity sälj 245 → 255 kronor -12.9%"
         },
         {
           "date": "Nov 27",
@@ -1134,8 +1480,8 @@
           "rating": "Hold",
           "previousTargetPrice": 285.0,
           "targetPrice": 325.0,
-          "upsidePercent": 11.8,
-          "raw": "27 nov DNB Carnegie höjer Essity behåll → köp 285 → 325 kronor 11.8%"
+          "upsidePercent": 11.0,
+          "raw": "27 nov DNB Carnegie höjer Essity behåll → köp 285 → 325 kronor 11.0%"
         },
         {
           "date": "Nov 27",
@@ -1144,8 +1490,8 @@
           "rating": "Hold",
           "previousTargetPrice": 247.0,
           "targetPrice": 274.9,
-          "upsidePercent": -5.4,
-          "raw": "27 nov Jefferies höjer Essity behåll 247 → 274.9 kronor -5.4%"
+          "upsidePercent": -6.1,
+          "raw": "27 nov Jefferies höjer Essity behåll 247 → 274.9 kronor -6.1%"
         },
         {
           "date": "Nov 25",
@@ -1154,8 +1500,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 260.0,
           "targetPrice": 290.0,
-          "upsidePercent": -0.2,
-          "raw": "25 nov BNP Paribas höjer Essity neutral 260 → 290 kronor -0.2%"
+          "upsidePercent": -0.9,
+          "raw": "25 nov BNP Paribas höjer Essity neutral 260 → 290 kronor -0.9%"
         },
         {
           "date": "Nov 17",
@@ -1164,8 +1510,8 @@
           "rating": "Buy",
           "previousTargetPrice": 300.0,
           "targetPrice": 320.0,
-          "upsidePercent": 10.1,
-          "raw": "17 nov Danske Bank höjer Essity köp 300 → 320 kronor 10.1%"
+          "upsidePercent": 9.3,
+          "raw": "17 nov Danske Bank höjer Essity köp 300 → 320 kronor 9.3%"
         },
         {
           "date": "Oct 23",
@@ -1174,8 +1520,8 @@
           "rating": "Buy",
           "previousTargetPrice": 300.0,
           "targetPrice": 305.0,
-          "upsidePercent": 4.9,
-          "raw": "23 okt Handelsbanken höjer Essity köp 300 → 305 kronor 4.9%"
+          "upsidePercent": 4.2,
+          "raw": "23 okt Handelsbanken höjer Essity köp 300 → 305 kronor 4.2%"
         },
         {
           "date": "Oct 23",
@@ -1184,8 +1530,8 @@
           "rating": "Hold",
           "previousTargetPrice": 271.0,
           "targetPrice": 270.0,
-          "upsidePercent": -7.1,
-          "raw": "23 okt Pareto Securities sänker Essity behåll 271 → 270 kronor -7.1%"
+          "upsidePercent": -7.8,
+          "raw": "23 okt Pareto Securities sänker Essity behåll 271 → 270 kronor -7.8%"
         },
         {
           "date": "Oct 15",
@@ -1194,8 +1540,8 @@
           "rating": "Buy",
           "previousTargetPrice": 300.0,
           "targetPrice": 315.0,
-          "upsidePercent": 8.4,
-          "raw": "15 okt Nordea höjer Essity köp 300 → 315 kronor 8.4%"
+          "upsidePercent": 7.6,
+          "raw": "15 okt Nordea höjer Essity köp 300 → 315 kronor 7.6%"
         },
         {
           "date": "Oct 1",
@@ -1204,8 +1550,8 @@
           "rating": "Sell",
           "previousTargetPrice": 260.0,
           "targetPrice": 250.0,
-          "upsidePercent": -14.0,
-          "raw": "01 okt SB1 Markets sänker Essity sälj 260 → 250 kronor -14.0%"
+          "upsidePercent": -14.6,
+          "raw": "01 okt SB1 Markets sänker Essity sälj 260 → 250 kronor -14.6%"
         },
         {
           "date": "Sep 28",
@@ -1214,8 +1560,8 @@
           "rating": "Underweight",
           "previousTargetPrice": 240.0,
           "targetPrice": 230.0,
-          "upsidePercent": -20.9,
-          "raw": "28 sep Barclays sänker Essity undervikt 240 → 230 kronor -20.9%"
+          "upsidePercent": -21.4,
+          "raw": "28 sep Barclays sänker Essity undervikt 240 → 230 kronor -21.4%"
         },
         {
           "date": "Sep 3",
@@ -1224,8 +1570,8 @@
           "rating": "Sell",
           "previousTargetPrice": 280.0,
           "targetPrice": 235.0,
-          "upsidePercent": -19.2,
-          "raw": "03 sep UBS sänker Essity köp → sälj 280 → 235 kronor -19.2%"
+          "upsidePercent": -19.7,
+          "raw": "03 sep UBS sänker Essity köp → sälj 280 → 235 kronor -19.7%"
         },
         {
           "date": "Aug 26",
@@ -1234,8 +1580,8 @@
           "rating": "Sell",
           "previousTargetPrice": 225.0,
           "targetPrice": 230.0,
-          "upsidePercent": -20.9,
-          "raw": "26 aug Deutsche Bank höjer Essity sälj 225 → 230 kronor -20.9%"
+          "upsidePercent": -21.4,
+          "raw": "26 aug Deutsche Bank höjer Essity sälj 225 → 230 kronor -21.4%"
         },
         {
           "date": "Apr 20",
@@ -1244,8 +1590,8 @@
           "rating": "Underweight",
           "previousTargetPrice": null,
           "targetPrice": 215.0,
-          "upsidePercent": -26.0,
-          "raw": "20 apr JP Morgan sänker Essity neutral → undervikt 215 kronor -26.0%"
+          "upsidePercent": -26.5,
+          "raw": "20 apr JP Morgan sänker Essity neutral → undervikt 215 kronor -26.5%"
         },
         {
           "date": "Apr 13",
@@ -1254,8 +1600,8 @@
           "rating": "Buy",
           "previousTargetPrice": 310.0,
           "targetPrice": 301.0,
-          "upsidePercent": 3.5,
-          "raw": "13 apr SEB sänker Essity köp 310 → 301 kronor 3.5%"
+          "upsidePercent": 2.8,
+          "raw": "13 apr SEB sänker Essity köp 310 → 301 kronor 2.8%"
         },
         {
           "date": "Jan 23",
@@ -1264,11 +1610,11 @@
           "rating": "Neutral",
           "previousTargetPrice": 290.0,
           "targetPrice": 275.0,
-          "upsidePercent": -5.4,
-          "raw": "23 jan BNP Paribas Exane sänker Essity neutral 290 → 275 kronor -5.4%"
+          "upsidePercent": -6.0,
+          "raw": "23 jan BNP Paribas Exane sänker Essity neutral 290 → 275 kronor -6.0%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:29.813429+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:16.051547+00:00",
       "errors": []
     },
     {
@@ -1280,10 +1626,20 @@
       "sourceUrl": "https://www.borskollen.se/aktie/evolution-gaming-gr/riktkurs",
       "slug": "evolution-gaming-gr",
       "targetPrice": 822.92,
-      "upsidePercent": -4.0,
+      "upsidePercent": -6.0,
       "consensus": "Neutral",
       "targetCount": 14,
       "latest": [
+        {
+          "date": "Dec 2",
+          "analyst": "JP Morgan",
+          "action": "Increasing",
+          "rating": "Underweight",
+          "previousTargetPrice": 645.0,
+          "targetPrice": 710.0,
+          "upsidePercent": -19.1,
+          "raw": "02 dec JP Morgan höjer Evolution undervikt 645 → 710 kronor -19.1%"
+        },
         {
           "date": "Nov 25",
           "analyst": "BNP Paribas",
@@ -1291,8 +1647,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 890.0,
           "targetPrice": 895.0,
-          "upsidePercent": 4.6,
-          "raw": "25 nov BNP Paribas höjer Evolution neutral 890 → 895 kronor 4.6%"
+          "upsidePercent": 2.0,
+          "raw": "25 nov BNP Paribas höjer Evolution neutral 890 → 895 kronor 2.0%"
         },
         {
           "date": "Nov 9",
@@ -1301,8 +1657,8 @@
           "rating": "Hold",
           "previousTargetPrice": 630.0,
           "targetPrice": 780.0,
-          "upsidePercent": -8.9,
-          "raw": "09 nov Jefferies höjer Evolution behåll 630 → 780 kronor -8.9%"
+          "upsidePercent": -11.1,
+          "raw": "09 nov Jefferies höjer Evolution behåll 630 → 780 kronor -11.1%"
         },
         {
           "date": "Nov 2",
@@ -1311,8 +1667,8 @@
           "rating": "Buy",
           "previousTargetPrice": 880.0,
           "targetPrice": 925.0,
-          "upsidePercent": 8.1,
-          "raw": "02 nov Kepler Cheuvreux höjer Evolution köp 880 → 925 kronor 8.1%"
+          "upsidePercent": 5.4,
+          "raw": "02 nov Kepler Cheuvreux höjer Evolution köp 880 → 925 kronor 5.4%"
         },
         {
           "date": "Oct 27",
@@ -1321,8 +1677,8 @@
           "rating": "Hold",
           "previousTargetPrice": 600.0,
           "targetPrice": 700.0,
-          "upsidePercent": -18.2,
-          "raw": "27 okt Berenberg höjer Evolution behåll 600 → 700 kronor -18.2%"
+          "upsidePercent": -20.2,
+          "raw": "27 okt Berenberg höjer Evolution behåll 600 → 700 kronor -20.2%"
         },
         {
           "date": "Oct 27",
@@ -1331,8 +1687,8 @@
           "rating": "Equal Weight",
           "previousTargetPrice": 740.0,
           "targetPrice": 780.0,
-          "upsidePercent": -8.9,
-          "raw": "27 okt Morgan Stanley höjer Evolution jämvikt 740 → 780 kronor -8.9%"
+          "upsidePercent": -11.1,
+          "raw": "27 okt Morgan Stanley höjer Evolution jämvikt 740 → 780 kronor -11.1%"
         },
         {
           "date": "Oct 26",
@@ -1341,8 +1697,8 @@
           "rating": "Hold",
           "previousTargetPrice": 800.0,
           "targetPrice": 820.0,
-          "upsidePercent": -4.2,
-          "raw": "26 okt Pareto Securities höjer Evolution behåll 800 → 820 kronor -4.2%"
+          "upsidePercent": -6.6,
+          "raw": "26 okt Pareto Securities höjer Evolution behåll 800 → 820 kronor -6.6%"
         },
         {
           "date": "Oct 16",
@@ -1351,8 +1707,8 @@
           "rating": "Buy",
           "previousTargetPrice": 955.0,
           "targetPrice": 1000.0,
-          "upsidePercent": 16.8,
-          "raw": "16 okt DNB Carnegie höjer Evolution köp 955 → 1000 kronor 16.8%"
+          "upsidePercent": 13.9,
+          "raw": "16 okt DNB Carnegie höjer Evolution köp 955 → 1000 kronor 13.9%"
         },
         {
           "date": "Oct 13",
@@ -1361,8 +1717,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 725.0,
           "targetPrice": 820.0,
-          "upsidePercent": -4.2,
-          "raw": "13 okt Citigroup höjer Evolution neutral 725 → 820 kronor -4.2%"
+          "upsidePercent": -6.6,
+          "raw": "13 okt Citigroup höjer Evolution neutral 725 → 820 kronor -6.6%"
         },
         {
           "date": "Oct 7",
@@ -1371,8 +1727,8 @@
           "rating": "Buy",
           "previousTargetPrice": 1000.0,
           "targetPrice": 950.0,
-          "upsidePercent": 11.0,
-          "raw": "07 okt ABG Sundal Collier sänker Evolution köp 1000 → 950 kronor 11.0%"
+          "upsidePercent": 8.2,
+          "raw": "07 okt ABG Sundal Collier sänker Evolution köp 1000 → 950 kronor 8.2%"
         },
         {
           "date": "Oct 2",
@@ -1381,8 +1737,8 @@
           "rating": "Underweight",
           "previousTargetPrice": 575.0,
           "targetPrice": 685.0,
-          "upsidePercent": -20.0,
-          "raw": "02 okt Barclays höjer Evolution undervikt 575 → 685 kronor -20.0%"
+          "upsidePercent": -21.9,
+          "raw": "02 okt Barclays höjer Evolution undervikt 575 → 685 kronor -21.9%"
         },
         {
           "date": "Oct 2",
@@ -1391,8 +1747,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 750.0,
           "targetPrice": 810.0,
-          "upsidePercent": -5.4,
-          "raw": "02 okt UBS höjer Evolution neutral 750 → 810 kronor -5.4%"
+          "upsidePercent": -7.7,
+          "raw": "02 okt UBS höjer Evolution neutral 750 → 810 kronor -7.7%"
         },
         {
           "date": "Jul 27",
@@ -1401,8 +1757,8 @@
           "rating": "Sell",
           "previousTargetPrice": 550.0,
           "targetPrice": 610.0,
-          "upsidePercent": -28.7,
-          "raw": "27 jul Goldman Sachs höjer Evolution sälj 550 → 610 kronor -28.7%"
+          "upsidePercent": -30.5,
+          "raw": "27 jul Goldman Sachs höjer Evolution sälj 550 → 610 kronor -30.5%"
         },
         {
           "date": "Jul 17",
@@ -1411,11 +1767,11 @@
           "rating": "Hold",
           "previousTargetPrice": 693.0,
           "targetPrice": 682.0,
-          "upsidePercent": -20.3,
-          "raw": "17 jul Deutsche Bank sänker Evolution behåll 693 → 682 kronor -20.3%"
+          "upsidePercent": -22.3,
+          "raw": "17 jul Deutsche Bank sänker Evolution behåll 693 → 682 kronor -22.3%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:30.754216+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:17.070694+00:00",
       "errors": []
     },
     {
@@ -1426,11 +1782,41 @@
       "source": "Börskollen",
       "sourceUrl": "https://www.borskollen.se/aktie/svenska-handelsbanken/riktkurs",
       "slug": "svenska-handelsbanken",
-      "targetPrice": 144.53,
-      "upsidePercent": -9.0,
+      "targetPrice": 144.74,
+      "upsidePercent": -10.0,
       "consensus": "Sell",
       "targetCount": 22,
       "latest": [
+        {
+          "date": "Dec 4",
+          "analyst": "Barclays",
+          "action": "Increasing",
+          "rating": "Equal Weight",
+          "previousTargetPrice": 146.0,
+          "targetPrice": 150.0,
+          "upsidePercent": -6.3,
+          "raw": "04 dec Barclays höjer Handelsbanken jämvikt 146 → 150 kronor -6.3%"
+        },
+        {
+          "date": "Dec 2",
+          "analyst": "Goldman Sachs",
+          "action": "Increasing",
+          "rating": "Sell",
+          "previousTargetPrice": 141.0,
+          "targetPrice": 151.0,
+          "upsidePercent": -5.7,
+          "raw": "02 dec Goldman Sachs höjer Handelsbanken sälj 141 → 151 kronor -5.7%"
+        },
+        {
+          "date": "Dec 2",
+          "analyst": "JP Morgan",
+          "action": "Increasing",
+          "rating": "Neutral",
+          "previousTargetPrice": 159.0,
+          "targetPrice": 161.0,
+          "upsidePercent": 0.5,
+          "raw": "02 dec JP Morgan höjer Handelsbanken neutral 159 → 161 kronor 0.5%"
+        },
         {
           "date": "Nov 24",
           "analyst": "ABG Sundal Collier",
@@ -1438,8 +1824,8 @@
           "rating": "Hold",
           "previousTargetPrice": 158.0,
           "targetPrice": 160.0,
-          "upsidePercent": 0.4,
-          "raw": "24 nov ABG Sundal Collier höjer Handelsbanken behåll 158 → 160 kronor 0.4%"
+          "upsidePercent": -0.1,
+          "raw": "24 nov ABG Sundal Collier höjer Handelsbanken behåll 158 → 160 kronor -0.1%"
         },
         {
           "date": "Nov 23",
@@ -1448,8 +1834,8 @@
           "rating": "Underweight",
           "previousTargetPrice": 147.0,
           "targetPrice": 151.0,
-          "upsidePercent": -5.3,
-          "raw": "23 nov Morgan Stanley höjer Handelsbanken undervikt 147 → 151 kronor -5.3%"
+          "upsidePercent": -5.7,
+          "raw": "23 nov Morgan Stanley höjer Handelsbanken undervikt 147 → 151 kronor -5.7%"
         },
         {
           "date": "Nov 10",
@@ -1458,8 +1844,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 140.0,
           "targetPrice": 138.0,
-          "upsidePercent": -13.4,
-          "raw": "10 nov Bank of America sänker Handelsbanken underperform 140 → 138 kronor -13.4%"
+          "upsidePercent": -13.8,
+          "raw": "10 nov Bank of America sänker Handelsbanken underperform 140 → 138 kronor -13.8%"
         },
         {
           "date": "Oct 28",
@@ -1468,8 +1854,8 @@
           "rating": "Sell",
           "previousTargetPrice": 127.0,
           "targetPrice": 128.0,
-          "upsidePercent": -19.7,
-          "raw": "28 okt Citigroup höjer Handelsbanken sälj 127 → 128 kronor -19.7%"
+          "upsidePercent": -20.1,
+          "raw": "28 okt Citigroup höjer Handelsbanken sälj 127 → 128 kronor -20.1%"
         },
         {
           "date": "Oct 26",
@@ -1478,8 +1864,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 149.0,
           "targetPrice": 150.0,
-          "upsidePercent": -5.9,
-          "raw": "26 okt Mediobanca höjer Handelsbanken underperform 149 → 150 kronor -5.9%"
+          "upsidePercent": -6.3,
+          "raw": "26 okt Mediobanca höjer Handelsbanken underperform 149 → 150 kronor -6.3%"
         },
         {
           "date": "Oct 22",
@@ -1488,8 +1874,8 @@
           "rating": "Sell",
           "previousTargetPrice": 140.0,
           "targetPrice": 135.0,
-          "upsidePercent": -15.3,
-          "raw": "22 okt UBS sänker Handelsbanken sälj 140 → 135 kronor -15.3%"
+          "upsidePercent": -15.7,
+          "raw": "22 okt UBS sänker Handelsbanken sälj 140 → 135 kronor -15.7%"
         },
         {
           "date": "Oct 21",
@@ -1498,8 +1884,8 @@
           "rating": "Sell",
           "previousTargetPrice": 131.0,
           "targetPrice": 133.0,
-          "upsidePercent": -16.6,
-          "raw": "21 okt SEB höjer Handelsbanken sälj 131 → 133 kronor -16.6%"
+          "upsidePercent": -17.0,
+          "raw": "21 okt SEB höjer Handelsbanken sälj 131 → 133 kronor -17.0%"
         },
         {
           "date": "Oct 13",
@@ -1508,8 +1894,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 135.0,
           "targetPrice": 145.0,
-          "upsidePercent": -9.0,
-          "raw": "13 okt Keefe, Bruyette & Woods höjer Handelsbanken underperform 135 → 145 kronor -9.0%"
+          "upsidePercent": -9.5,
+          "raw": "13 okt Keefe, Bruyette & Woods höjer Handelsbanken underperform 135 → 145 kronor -9.5%"
         },
         {
           "date": "Oct 12",
@@ -1518,18 +1904,8 @@
           "rating": "Hold",
           "previousTargetPrice": null,
           "targetPrice": 134.0,
-          "upsidePercent": -15.9,
-          "raw": "12 okt Arctic sänker Handelsbanken behåll → sälj 134 kronor -15.9%"
-        },
-        {
-          "date": "Oct 9",
-          "analyst": "Barclays",
-          "action": "Increasing",
-          "rating": "Underweight",
-          "previousTargetPrice": 127.0,
-          "targetPrice": 146.0,
-          "upsidePercent": -8.4,
-          "raw": "09 okt Barclays höjer Handelsbanken undervikt → jämvikt 127 → 146 kronor -8.4%"
+          "upsidePercent": -16.3,
+          "raw": "12 okt Arctic sänker Handelsbanken behåll → sälj 134 kronor -16.3%"
         },
         {
           "date": "Oct 8",
@@ -1538,8 +1914,8 @@
           "rating": "Hold",
           "previousTargetPrice": 140.0,
           "targetPrice": 146.0,
-          "upsidePercent": -8.4,
-          "raw": "08 okt Deutsche Bank höjer Handelsbanken behåll 140 → 146 kronor -8.4%"
+          "upsidePercent": -8.8,
+          "raw": "08 okt Deutsche Bank höjer Handelsbanken behåll 140 → 146 kronor -8.8%"
         },
         {
           "date": "Oct 7",
@@ -1548,8 +1924,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 121.0,
           "targetPrice": 125.0,
-          "upsidePercent": -21.6,
-          "raw": "07 okt Jefferies höjer Handelsbanken underperform 121 → 125 kronor -21.6%"
+          "upsidePercent": -21.9,
+          "raw": "07 okt Jefferies höjer Handelsbanken underperform 121 → 125 kronor -21.9%"
         },
         {
           "date": "Oct 7",
@@ -1558,8 +1934,8 @@
           "rating": "Buy",
           "previousTargetPrice": 170.0,
           "targetPrice": 173.0,
-          "upsidePercent": 8.5,
-          "raw": "07 okt DNB Carnegie höjer Handelsbanken köp 170 → 173 kronor 8.5%"
+          "upsidePercent": 8.0,
+          "raw": "07 okt DNB Carnegie höjer Handelsbanken köp 170 → 173 kronor 8.0%"
         },
         {
           "date": "Oct 6",
@@ -1568,8 +1944,8 @@
           "rating": "Neutral",
           "previousTargetPrice": null,
           "targetPrice": 135.0,
-          "upsidePercent": -15.3,
-          "raw": "06 okt SB1 Markets sänker Handelsbanken neutral → sälj 135 kronor -15.3%"
+          "upsidePercent": -15.7,
+          "raw": "06 okt SB1 Markets sänker Handelsbanken neutral → sälj 135 kronor -15.7%"
         },
         {
           "date": "Oct 2",
@@ -1578,8 +1954,8 @@
           "rating": "Reduce",
           "previousTargetPrice": 136.0,
           "targetPrice": 145.0,
-          "upsidePercent": -9.0,
-          "raw": "02 okt Kepler Cheuvreux höjer Handelsbanken minska 136 → 145 kronor -9.0%"
+          "upsidePercent": -9.5,
+          "raw": "02 okt Kepler Cheuvreux höjer Handelsbanken minska 136 → 145 kronor -9.5%"
         },
         {
           "date": "Sep 24",
@@ -1588,8 +1964,8 @@
           "rating": "Sell",
           "previousTargetPrice": 130.0,
           "targetPrice": 140.0,
-          "upsidePercent": -12.2,
-          "raw": "24 sep Nordea höjer Handelsbanken sälj 130 → 140 kronor -12.2%"
+          "upsidePercent": -12.6,
+          "raw": "24 sep Nordea höjer Handelsbanken sälj 130 → 140 kronor -12.6%"
         },
         {
           "date": "Sep 21",
@@ -1598,8 +1974,8 @@
           "rating": "Underperform",
           "previousTargetPrice": null,
           "targetPrice": 150.0,
-          "upsidePercent": -5.9,
-          "raw": "21 sep BNP Paribas återupptar Handelsbanken underperform 150 kronor -5.9%"
+          "upsidePercent": -6.3,
+          "raw": "21 sep BNP Paribas återupptar Handelsbanken underperform 150 kronor -6.3%"
         },
         {
           "date": "Jul 3",
@@ -1608,31 +1984,11 @@
           "rating": "Hold",
           "previousTargetPrice": 130.0,
           "targetPrice": 135.0,
-          "upsidePercent": -15.3,
-          "raw": "03 jul Danske Bank höjer Handelsbanken behåll 130 → 135 kronor -15.3%"
-        },
-        {
-          "date": "Jan 29",
-          "analyst": "BNP Paribas Exane",
-          "action": "Increasing",
-          "rating": "Underperform",
-          "previousTargetPrice": 128.0,
-          "targetPrice": 133.0,
-          "upsidePercent": -16.6,
-          "raw": "29 jan BNP Paribas Exane höjer Handelsbanken underperform 128 → 133 kronor -16.6%"
-        },
-        {
-          "date": "Jan 23",
-          "analyst": "KBW",
-          "action": "Increasing",
-          "rating": "Underperform",
-          "previousTargetPrice": 125.0,
-          "targetPrice": 135.0,
-          "upsidePercent": -15.3,
-          "raw": "23 jan KBW höjer Handelsbanken underperform 125 → 135 kronor -15.3%"
+          "upsidePercent": -15.7,
+          "raw": "03 jul Danske Bank höjer Handelsbanken behåll 130 → 135 kronor -15.7%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:31.714161+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:18.350767+00:00",
       "errors": []
     },
     {
@@ -1643,11 +1999,21 @@
       "source": "Börskollen",
       "sourceUrl": "https://www.borskollen.se/aktie/hennes-mauritz/riktkurs",
       "slug": "hennes-mauritz",
-      "targetPrice": 157.45,
-      "upsidePercent": -14.0,
-      "consensus": "Neutral",
+      "targetPrice": 156.79,
+      "upsidePercent": -13.0,
+      "consensus": "Sell",
       "targetCount": 24,
       "latest": [
+        {
+          "date": "Dec 4",
+          "analyst": "Deutsche Bank",
+          "action": "Decreasing",
+          "rating": "Hold",
+          "previousTargetPrice": 160.0,
+          "targetPrice": 150.0,
+          "upsidePercent": -16.8,
+          "raw": "04 dec Deutsche Bank sänker Hennes & Mauritz behåll → sälj 160 → 150 kronor -16.8%"
+        },
         {
           "date": "Dec 1",
           "analyst": "Danske Bank",
@@ -1655,8 +2021,8 @@
           "rating": "Hold",
           "previousTargetPrice": null,
           "targetPrice": 210.0,
-          "upsidePercent": 14.3,
-          "raw": "01 dec Danske Bank höjer Hennes & Mauritz behåll → köp 210 kronor 14.3%"
+          "upsidePercent": 16.5,
+          "raw": "01 dec Danske Bank höjer Hennes & Mauritz behåll → köp 210 kronor 16.5%"
         },
         {
           "date": "Nov 30",
@@ -1665,8 +2031,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 187.1,
           "targetPrice": 184.8,
-          "upsidePercent": 0.6,
-          "raw": "30 nov Santander sänker Hennes & Mauritz neutral 187.1 → 184.8 kronor 0.6%"
+          "upsidePercent": 2.6,
+          "raw": "30 nov Santander sänker Hennes & Mauritz neutral 187.1 → 184.8 kronor 2.6%"
         },
         {
           "date": "Nov 30",
@@ -1675,8 +2041,8 @@
           "rating": "Sector Perform",
           "previousTargetPrice": 170.0,
           "targetPrice": 185.0,
-          "upsidePercent": 0.7,
-          "raw": "30 nov RBC höjer Hennes & Mauritz sector perform 170 → 185 kronor 0.7%"
+          "upsidePercent": 2.7,
+          "raw": "30 nov RBC höjer Hennes & Mauritz sector perform 170 → 185 kronor 2.7%"
         },
         {
           "date": "Nov 26",
@@ -1685,8 +2051,8 @@
           "rating": "Hold",
           "previousTargetPrice": 160.0,
           "targetPrice": 165.0,
-          "upsidePercent": -10.2,
-          "raw": "26 nov Jefferies höjer Hennes & Mauritz behåll 160 → 165 kronor -10.2%"
+          "upsidePercent": -8.4,
+          "raw": "26 nov Jefferies höjer Hennes & Mauritz behåll 160 → 165 kronor -8.4%"
         },
         {
           "date": "Nov 25",
@@ -1695,8 +2061,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 130.0,
           "targetPrice": 120.0,
-          "upsidePercent": -34.7,
-          "raw": "25 nov Bernstein sänker Hennes & Mauritz underperform 130 → 120 kronor -34.7%"
+          "upsidePercent": -33.4,
+          "raw": "25 nov Bernstein sänker Hennes & Mauritz underperform 130 → 120 kronor -33.4%"
         },
         {
           "date": "Nov 25",
@@ -1705,8 +2071,8 @@
           "rating": "Underweight",
           "previousTargetPrice": 120.0,
           "targetPrice": 123.0,
-          "upsidePercent": -33.0,
-          "raw": "25 nov Morgan Stanley höjer Hennes & Mauritz undervikt 120 → 123 kronor -33.0%"
+          "upsidePercent": -31.7,
+          "raw": "25 nov Morgan Stanley höjer Hennes & Mauritz undervikt 120 → 123 kronor -31.7%"
         },
         {
           "date": "Sep 29",
@@ -1715,8 +2081,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 168.0,
           "targetPrice": 163.0,
-          "upsidePercent": -11.3,
-          "raw": "29 sep UBS sänker Hennes & Mauritz neutral 168 → 163 kronor -11.3%"
+          "upsidePercent": -9.5,
+          "raw": "29 sep UBS sänker Hennes & Mauritz neutral 168 → 163 kronor -9.5%"
         },
         {
           "date": "Sep 25",
@@ -1725,8 +2091,8 @@
           "rating": "Sell",
           "previousTargetPrice": 136.0,
           "targetPrice": 130.0,
-          "upsidePercent": -29.2,
-          "raw": "25 sep Nordea sänker Hennes & Mauritz sälj 136 → 130 kronor -29.2%"
+          "upsidePercent": -27.9,
+          "raw": "25 sep Nordea sänker Hennes & Mauritz sälj 136 → 130 kronor -27.9%"
         },
         {
           "date": "Sep 25",
@@ -1735,8 +2101,8 @@
           "rating": "Hold",
           "previousTargetPrice": 190.0,
           "targetPrice": 180.0,
-          "upsidePercent": -2.0,
-          "raw": "25 sep Handelsbanken sänker Hennes & Mauritz behåll 190 → 180 kronor -2.0%"
+          "upsidePercent": -0.1,
+          "raw": "25 sep Handelsbanken sänker Hennes & Mauritz behåll 190 → 180 kronor -0.1%"
         },
         {
           "date": "Sep 25",
@@ -1745,8 +2111,8 @@
           "rating": "Underweight",
           "previousTargetPrice": 157.0,
           "targetPrice": 150.0,
-          "upsidePercent": -18.3,
-          "raw": "25 sep Barclays sänker Hennes & Mauritz undervikt 157 → 150 kronor -18.3%"
+          "upsidePercent": -16.8,
+          "raw": "25 sep Barclays sänker Hennes & Mauritz undervikt 157 → 150 kronor -16.8%"
         },
         {
           "date": "Sep 25",
@@ -1755,8 +2121,8 @@
           "rating": "Sell",
           "previousTargetPrice": 140.0,
           "targetPrice": 135.0,
-          "upsidePercent": -26.5,
-          "raw": "25 sep Pareto Securities sänker Hennes & Mauritz sälj 140 → 135 kronor -26.5%"
+          "upsidePercent": -25.1,
+          "raw": "25 sep Pareto Securities sänker Hennes & Mauritz sälj 140 → 135 kronor -25.1%"
         },
         {
           "date": "Sep 7",
@@ -1765,8 +2131,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 135.0,
           "targetPrice": 140.0,
-          "upsidePercent": -23.8,
-          "raw": "07 sep BNP Paribas höjer Hennes & Mauritz underperform 135 → 140 kronor -23.8%"
+          "upsidePercent": -22.3,
+          "raw": "07 sep BNP Paribas höjer Hennes & Mauritz underperform 135 → 140 kronor -22.3%"
         },
         {
           "date": "Aug 27",
@@ -1775,18 +2141,8 @@
           "rating": "Sell",
           "previousTargetPrice": 150.0,
           "targetPrice": 145.0,
-          "upsidePercent": -21.1,
-          "raw": "27 aug Goldman Sachs sänker Hennes & Mauritz sälj 150 → 145 kronor -21.1%"
-        },
-        {
-          "date": "Aug 24",
-          "analyst": "Deutsche Bank",
-          "action": "Increasing",
-          "rating": "Hold",
-          "previousTargetPrice": 155.0,
-          "targetPrice": 160.0,
-          "upsidePercent": -12.9,
-          "raw": "24 aug Deutsche Bank höjer Hennes & Mauritz behåll 155 → 160 kronor -12.9%"
+          "upsidePercent": -19.5,
+          "raw": "27 aug Goldman Sachs sänker Hennes & Mauritz sälj 150 → 145 kronor -19.5%"
         },
         {
           "date": "Aug 18",
@@ -1795,8 +2151,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 158.0,
           "targetPrice": 171.0,
-          "upsidePercent": -6.9,
-          "raw": "18 aug Citigroup höjer Hennes & Mauritz neutral 158 → 171 kronor -6.9%"
+          "upsidePercent": -5.1,
+          "raw": "18 aug Citigroup höjer Hennes & Mauritz neutral 158 → 171 kronor -5.1%"
         },
         {
           "date": "Jul 9",
@@ -1805,8 +2161,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 150.0,
           "targetPrice": 145.0,
-          "upsidePercent": -21.1,
-          "raw": "09 jul Bank of America sänker Hennes & Mauritz underperform 150 → 145 kronor -21.1%"
+          "upsidePercent": -19.5,
+          "raw": "09 jul Bank of America sänker Hennes & Mauritz underperform 150 → 145 kronor -19.5%"
         },
         {
           "date": "Jun 17",
@@ -1815,8 +2171,8 @@
           "rating": "Hold",
           "previousTargetPrice": 195.0,
           "targetPrice": 180.0,
-          "upsidePercent": -2.0,
-          "raw": "17 jun ABG Sundal Collier sänker Hennes & Mauritz köp → behåll 195 → 180 kronor -2.0%"
+          "upsidePercent": -0.1,
+          "raw": "17 jun ABG Sundal Collier sänker Hennes & Mauritz köp → behåll 195 → 180 kronor -0.1%"
         },
         {
           "date": "Jun 17",
@@ -1825,8 +2181,8 @@
           "rating": "Sell",
           "previousTargetPrice": 155.0,
           "targetPrice": 150.0,
-          "upsidePercent": -18.3,
-          "raw": "17 jun Inderes sänker Hennes & Mauritz sälj 155 → 150 kronor -18.3%"
+          "upsidePercent": -16.8,
+          "raw": "17 jun Inderes sänker Hennes & Mauritz sälj 155 → 150 kronor -16.8%"
         },
         {
           "date": "May 22",
@@ -1835,8 +2191,8 @@
           "rating": "Sell",
           "previousTargetPrice": 160.0,
           "targetPrice": 145.0,
-          "upsidePercent": -21.1,
-          "raw": "22 maj DNB Carnegie sänker Hennes & Mauritz sälj 160 → 145 kronor -21.1%"
+          "upsidePercent": -19.5,
+          "raw": "22 maj DNB Carnegie sänker Hennes & Mauritz sälj 160 → 145 kronor -19.5%"
         },
         {
           "date": "May 20",
@@ -1845,11 +2201,11 @@
           "rating": "Underweight",
           "previousTargetPrice": 123.0,
           "targetPrice": 114.0,
-          "upsidePercent": -37.9,
-          "raw": "20 maj JP Morgan sänker Hennes & Mauritz undervikt 123 → 114 kronor -37.9%"
+          "upsidePercent": -36.7,
+          "raw": "20 maj JP Morgan sänker Hennes & Mauritz undervikt 123 → 114 kronor -36.7%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:32.662188+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:19.706656+00:00",
       "errors": []
     },
     {
@@ -1866,14 +2222,24 @@
       "targetCount": 18,
       "latest": [
         {
+          "date": "Dec 2",
+          "analyst": "Bank of America",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 112.0,
+          "targetPrice": 130.0,
+          "upsidePercent": 17.4,
+          "raw": "02 dec Bank of America höjer Hexagon köp 112 → 130 kronor 17.4%"
+        },
+        {
           "date": "Nov 25",
           "analyst": "BNP Paribas",
           "action": "Increasing",
           "rating": "Neutral",
           "previousTargetPrice": 100.0,
           "targetPrice": 110.0,
-          "upsidePercent": -1.2,
-          "raw": "25 nov BNP Paribas höjer Hexagon neutral 100 → 110 kronor -1.2%"
+          "upsidePercent": -0.7,
+          "raw": "25 nov BNP Paribas höjer Hexagon neutral 100 → 110 kronor -0.7%"
         },
         {
           "date": "Nov 9",
@@ -1882,8 +2248,8 @@
           "rating": "Hold",
           "previousTargetPrice": 108.0,
           "targetPrice": 110.0,
-          "upsidePercent": -1.2,
-          "raw": "09 nov Handelsbanken höjer Hexagon behåll 108 → 110 kronor -1.2%"
+          "upsidePercent": -0.7,
+          "raw": "09 nov Handelsbanken höjer Hexagon behåll 108 → 110 kronor -0.7%"
         },
         {
           "date": "Oct 28",
@@ -1892,8 +2258,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 100.0,
           "targetPrice": 113.0,
-          "upsidePercent": 1.5,
-          "raw": "28 okt Goldman Sachs höjer Hexagon neutral 100 → 113 kronor 1.5%"
+          "upsidePercent": 2.0,
+          "raw": "28 okt Goldman Sachs höjer Hexagon neutral 100 → 113 kronor 2.0%"
         },
         {
           "date": "Oct 26",
@@ -1902,8 +2268,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 95.0,
           "targetPrice": 105.0,
-          "upsidePercent": -5.7,
-          "raw": "26 okt Citigroup höjer Hexagon neutral 95 → 105 kronor -5.7%"
+          "upsidePercent": -5.2,
+          "raw": "26 okt Citigroup höjer Hexagon neutral 95 → 105 kronor -5.2%"
         },
         {
           "date": "Oct 26",
@@ -1912,8 +2278,8 @@
           "rating": "Buy",
           "previousTargetPrice": 130.0,
           "targetPrice": 135.0,
-          "upsidePercent": 21.3,
-          "raw": "26 okt Danske Bank höjer Hexagon köp 130 → 135 kronor 21.3%"
+          "upsidePercent": 21.9,
+          "raw": "26 okt Danske Bank höjer Hexagon köp 130 → 135 kronor 21.9%"
         },
         {
           "date": "Oct 26",
@@ -1922,8 +2288,8 @@
           "rating": "Buy",
           "previousTargetPrice": 110.0,
           "targetPrice": 118.0,
-          "upsidePercent": 6.0,
-          "raw": "26 okt DNB Carnegie höjer Hexagon köp 110 → 118 kronor 6.0%"
+          "upsidePercent": 6.5,
+          "raw": "26 okt DNB Carnegie höjer Hexagon köp 110 → 118 kronor 6.5%"
         },
         {
           "date": "Oct 26",
@@ -1932,8 +2298,8 @@
           "rating": "Underweight",
           "previousTargetPrice": 80.0,
           "targetPrice": 85.0,
-          "upsidePercent": -23.6,
-          "raw": "26 okt Barclays höjer Hexagon undervikt 80 → 85 kronor -23.6%"
+          "upsidePercent": -23.3,
+          "raw": "26 okt Barclays höjer Hexagon undervikt 80 → 85 kronor -23.3%"
         },
         {
           "date": "Oct 26",
@@ -1942,8 +2308,8 @@
           "rating": "Buy",
           "previousTargetPrice": 125.0,
           "targetPrice": 130.0,
-          "upsidePercent": 16.8,
-          "raw": "26 okt Nordea höjer Hexagon köp 125 → 130 kronor 16.8%"
+          "upsidePercent": 17.4,
+          "raw": "26 okt Nordea höjer Hexagon köp 125 → 130 kronor 17.4%"
         },
         {
           "date": "Oct 26",
@@ -1952,8 +2318,8 @@
           "rating": "Buy",
           "previousTargetPrice": 116.0,
           "targetPrice": 121.0,
-          "upsidePercent": 8.7,
-          "raw": "26 okt Pareto Securities höjer Hexagon köp 116 → 121 kronor 8.7%"
+          "upsidePercent": 9.3,
+          "raw": "26 okt Pareto Securities höjer Hexagon köp 116 → 121 kronor 9.3%"
         },
         {
           "date": "Oct 16",
@@ -1962,8 +2328,8 @@
           "rating": "Hold",
           "previousTargetPrice": 100.0,
           "targetPrice": 110.0,
-          "upsidePercent": -1.2,
-          "raw": "16 okt SEB höjer Hexagon behåll 100 → 110 kronor -1.2%"
+          "upsidePercent": -0.7,
+          "raw": "16 okt SEB höjer Hexagon behåll 100 → 110 kronor -0.7%"
         },
         {
           "date": "Oct 9",
@@ -1972,8 +2338,8 @@
           "rating": "Overweight",
           "previousTargetPrice": 90.0,
           "targetPrice": 125.0,
-          "upsidePercent": 12.3,
-          "raw": "09 okt JP Morgan höjer Hexagon neutral → övervikt 90 → 125 kronor 12.3%"
+          "upsidePercent": 12.9,
+          "raw": "09 okt JP Morgan höjer Hexagon neutral → övervikt 90 → 125 kronor 12.9%"
         },
         {
           "date": "Aug 31",
@@ -1982,8 +2348,8 @@
           "rating": "Hold",
           "previousTargetPrice": 85.0,
           "targetPrice": 95.0,
-          "upsidePercent": -14.6,
-          "raw": "31 aug Deutsche Bank höjer Hexagon behåll 85 → 95 kronor -14.6%"
+          "upsidePercent": -14.2,
+          "raw": "31 aug Deutsche Bank höjer Hexagon behåll 85 → 95 kronor -14.2%"
         },
         {
           "date": "Jul 30",
@@ -1992,8 +2358,8 @@
           "rating": "Hold",
           "previousTargetPrice": 83.0,
           "targetPrice": 87.0,
-          "upsidePercent": -21.8,
-          "raw": "30 jul Stifel höjer Hexagon behåll 83 → 87 kronor -21.8%"
+          "upsidePercent": -21.4,
+          "raw": "30 jul Stifel höjer Hexagon behåll 83 → 87 kronor -21.4%"
         },
         {
           "date": "Jul 30",
@@ -2002,8 +2368,8 @@
           "rating": "Buy",
           "previousTargetPrice": 100.0,
           "targetPrice": 110.0,
-          "upsidePercent": -1.2,
-          "raw": "30 jul SB1 Markets höjer Hexagon köp 100 → 110 kronor -1.2%"
+          "upsidePercent": -0.7,
+          "raw": "30 jul SB1 Markets höjer Hexagon köp 100 → 110 kronor -0.7%"
         },
         {
           "date": "Feb 3",
@@ -2012,8 +2378,8 @@
           "rating": "Outperform",
           "previousTargetPrice": 130.0,
           "targetPrice": 120.0,
-          "upsidePercent": 7.8,
-          "raw": "03 feb BNP Paribas Exane sänker Hexagon outperform 130 → 120 kronor 7.8%"
+          "upsidePercent": 8.4,
+          "raw": "03 feb BNP Paribas Exane sänker Hexagon outperform 130 → 120 kronor 8.4%"
         },
         {
           "date": "Feb 2",
@@ -2022,8 +2388,8 @@
           "rating": "Hold",
           "previousTargetPrice": 110.0,
           "targetPrice": 105.0,
-          "upsidePercent": -5.7,
-          "raw": "02 feb Berenberg sänker Hexagon behåll 110 → 105 kronor -5.7%"
+          "upsidePercent": -5.2,
+          "raw": "02 feb Berenberg sänker Hexagon behåll 110 → 105 kronor -5.2%"
         },
         {
           "date": "Jan 5",
@@ -2032,11 +2398,11 @@
           "rating": "Buy",
           "previousTargetPrice": 135.0,
           "targetPrice": 130.0,
-          "upsidePercent": 16.8,
-          "raw": "05 jan DNB sänker Hexagon köp 135 → 130 kronor 16.8%"
+          "upsidePercent": 17.4,
+          "raw": "05 jan DNB sänker Hexagon köp 135 → 130 kronor 17.4%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:33.617187+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:22.285026+00:00",
       "errors": []
     },
     {
@@ -2059,8 +2425,8 @@
           "rating": "Hold",
           "previousTargetPrice": 500.0,
           "targetPrice": 506.0,
-          "upsidePercent": -4.7,
-          "raw": "08 okt Pareto Securities höjer Industrivärden behåll 500 → 506 kronor -4.7%"
+          "upsidePercent": -5.0,
+          "raw": "08 okt Pareto Securities höjer Industrivärden behåll 500 → 506 kronor -5.0%"
         },
         {
           "date": "Oct 8",
@@ -2069,8 +2435,8 @@
           "rating": "Hold",
           "previousTargetPrice": 520.0,
           "targetPrice": 530.0,
-          "upsidePercent": -0.2,
-          "raw": "08 okt DNB Carnegie höjer Industrivärden behåll 520 → 530 kronor -0.2%"
+          "upsidePercent": -0.5,
+          "raw": "08 okt DNB Carnegie höjer Industrivärden behåll 520 → 530 kronor -0.5%"
         },
         {
           "date": "Oct 7",
@@ -2079,8 +2445,8 @@
           "rating": "Sell",
           "previousTargetPrice": 496.0,
           "targetPrice": 482.0,
-          "upsidePercent": -9.2,
-          "raw": "07 okt SEB sänker Industrivärden sälj 496 → 482 kronor -9.2%"
+          "upsidePercent": -9.5,
+          "raw": "07 okt SEB sänker Industrivärden sälj 496 → 482 kronor -9.5%"
         },
         {
           "date": "Jul 10",
@@ -2089,8 +2455,8 @@
           "rating": "Hold",
           "previousTargetPrice": 545.0,
           "targetPrice": 570.0,
-          "upsidePercent": 7.4,
-          "raw": "10 jul Handelsbanken sänker Industrivärden köp → behåll 545 → 570 kronor 7.4%"
+          "upsidePercent": 7.0,
+          "raw": "10 jul Handelsbanken sänker Industrivärden köp → behåll 545 → 570 kronor 7.0%"
         },
         {
           "date": "Jul 9",
@@ -2099,11 +2465,11 @@
           "rating": "Hold",
           "previousTargetPrice": null,
           "targetPrice": 464.0,
-          "upsidePercent": -12.6,
-          "raw": "09 jul Nordea sänker Industrivärden behåll → sälj 464 kronor -12.6%"
+          "upsidePercent": -12.9,
+          "raw": "09 jul Nordea sänker Industrivärden behåll → sälj 464 kronor -12.9%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:34.537534+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:23.320606+00:00",
       "errors": []
     },
     {
@@ -2126,8 +2492,8 @@
           "rating": "Hold",
           "previousTargetPrice": 403.0,
           "targetPrice": 443.0,
-          "upsidePercent": 5.9,
-          "raw": "21 okt Kepler Cheuvreux höjer Investor behåll 403 → 443 kronor 5.9%"
+          "upsidePercent": 6.0,
+          "raw": "21 okt Kepler Cheuvreux höjer Investor behåll 403 → 443 kronor 6.0%"
         },
         {
           "date": "Oct 19",
@@ -2136,8 +2502,8 @@
           "rating": "Hold",
           "previousTargetPrice": 382.0,
           "targetPrice": 425.0,
-          "upsidePercent": 1.6,
-          "raw": "19 okt Pareto Securities höjer Investor behåll 382 → 425 kronor 1.6%"
+          "upsidePercent": 1.7,
+          "raw": "19 okt Pareto Securities höjer Investor behåll 382 → 425 kronor 1.7%"
         },
         {
           "date": "Oct 19",
@@ -2146,8 +2512,8 @@
           "rating": "Hold",
           "previousTargetPrice": 405.0,
           "targetPrice": 430.0,
-          "upsidePercent": 2.8,
-          "raw": "19 okt Handelsbanken höjer Investor behåll 405 → 430 kronor 2.8%"
+          "upsidePercent": 2.9,
+          "raw": "19 okt Handelsbanken höjer Investor behåll 405 → 430 kronor 2.9%"
         },
         {
           "date": "Oct 19",
@@ -2166,8 +2532,8 @@
           "rating": "Hold",
           "previousTargetPrice": 417.0,
           "targetPrice": 425.0,
-          "upsidePercent": 1.6,
-          "raw": "19 okt SEB höjer Investor behåll 417 → 425 kronor 1.6%"
+          "upsidePercent": 1.7,
+          "raw": "19 okt SEB höjer Investor behåll 417 → 425 kronor 1.7%"
         },
         {
           "date": "Jul 17",
@@ -2196,11 +2562,11 @@
           "rating": "Buy",
           "previousTargetPrice": 355.0,
           "targetPrice": 380.0,
-          "upsidePercent": -9.2,
-          "raw": "23 jan ABG Sundal Collier höjer Investor köp 355 → 380 kronor -9.2%"
+          "upsidePercent": -9.1,
+          "raw": "23 jan ABG Sundal Collier höjer Investor köp 355 → 380 kronor -9.1%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:35.460012+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:28.693285+00:00",
       "errors": []
     },
     {
@@ -2212,7 +2578,7 @@
       "sourceUrl": "https://www.borskollen.se/aktie/lifco/riktkurs",
       "slug": "lifco",
       "targetPrice": 332.22,
-      "upsidePercent": 15.0,
+      "upsidePercent": 13.0,
       "consensus": "Neutral",
       "targetCount": 10,
       "latest": [
@@ -2223,8 +2589,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 348.0,
           "targetPrice": 312.0,
-          "upsidePercent": 8.0,
-          "raw": "11 nov Goldman Sachs sänker Lifco neutral 348 → 312 kronor 8.0%"
+          "upsidePercent": 6.1,
+          "raw": "11 nov Goldman Sachs sänker Lifco neutral 348 → 312 kronor 6.1%"
         },
         {
           "date": "Oct 28",
@@ -2233,8 +2599,8 @@
           "rating": "Hold",
           "previousTargetPrice": 345.0,
           "targetPrice": 300.0,
-          "upsidePercent": 3.9,
-          "raw": "28 okt Pareto Securities sänker Lifco behåll 345 → 300 kronor 3.9%"
+          "upsidePercent": 2.0,
+          "raw": "28 okt Pareto Securities sänker Lifco behåll 345 → 300 kronor 2.0%"
         },
         {
           "date": "Oct 27",
@@ -2243,8 +2609,8 @@
           "rating": "Hold",
           "previousTargetPrice": 350.0,
           "targetPrice": 345.0,
-          "upsidePercent": 19.5,
-          "raw": "27 okt Kepler Cheuvreux höjer Lifco behåll → köp 350 → 345 kronor 19.5%"
+          "upsidePercent": 17.3,
+          "raw": "27 okt Kepler Cheuvreux höjer Lifco behåll → köp 350 → 345 kronor 17.3%"
         },
         {
           "date": "Oct 26",
@@ -2253,8 +2619,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 380.0,
           "targetPrice": 300.0,
-          "upsidePercent": 3.9,
-          "raw": "26 okt SB1 Markets sänker Lifco köp → neutral 380 → 300 kronor 3.9%"
+          "upsidePercent": 2.0,
+          "raw": "26 okt SB1 Markets sänker Lifco köp → neutral 380 → 300 kronor 2.0%"
         },
         {
           "date": "Oct 26",
@@ -2263,8 +2629,8 @@
           "rating": "Buy",
           "previousTargetPrice": 373.0,
           "targetPrice": 338.0,
-          "upsidePercent": 17.0,
-          "raw": "26 okt DNB Carnegie sänker Lifco köp 373 → 338 kronor 17.0%"
+          "upsidePercent": 14.9,
+          "raw": "26 okt DNB Carnegie sänker Lifco köp 373 → 338 kronor 14.9%"
         },
         {
           "date": "Oct 26",
@@ -2273,8 +2639,8 @@
           "rating": "Hold",
           "previousTargetPrice": 334.0,
           "targetPrice": 300.0,
-          "upsidePercent": 3.9,
-          "raw": "26 okt Nordea sänker Lifco behåll 334 → 300 kronor 3.9%"
+          "upsidePercent": 2.0,
+          "raw": "26 okt Nordea sänker Lifco behåll 334 → 300 kronor 2.0%"
         },
         {
           "date": "Oct 26",
@@ -2283,8 +2649,8 @@
           "rating": "Hold",
           "previousTargetPrice": 360.0,
           "targetPrice": 300.0,
-          "upsidePercent": 3.9,
-          "raw": "26 okt SEB sänker Lifco köp → behåll 360 → 300 kronor 3.9%"
+          "upsidePercent": 2.0,
+          "raw": "26 okt SEB sänker Lifco köp → behåll 360 → 300 kronor 2.0%"
         },
         {
           "date": "Oct 26",
@@ -2293,8 +2659,8 @@
           "rating": "Buy",
           "previousTargetPrice": 370.0,
           "targetPrice": 350.0,
-          "upsidePercent": 21.2,
-          "raw": "26 okt ABG Sundal Collier sänker Lifco köp 370 → 350 kronor 21.2%"
+          "upsidePercent": 19.0,
+          "raw": "26 okt ABG Sundal Collier sänker Lifco köp 370 → 350 kronor 19.0%"
         },
         {
           "date": "Sep 30",
@@ -2303,8 +2669,8 @@
           "rating": "Buy",
           "previousTargetPrice": 435.0,
           "targetPrice": 445.0,
-          "upsidePercent": 54.1,
-          "raw": "30 sep Handelsbanken höjer Lifco köp 435 → 445 kronor 54.1%"
+          "upsidePercent": 51.3,
+          "raw": "30 sep Handelsbanken höjer Lifco köp 435 → 445 kronor 51.3%"
         },
         {
           "date": "Jul 21",
@@ -2313,11 +2679,11 @@
           "rating": "Hold",
           "previousTargetPrice": null,
           "targetPrice": 354.0,
-          "upsidePercent": 22.6,
-          "raw": "21 jul Danske Bank sänker Lifco köp → behåll 354 kronor 22.6%"
+          "upsidePercent": 20.3,
+          "raw": "21 jul Danske Bank sänker Lifco köp → behåll 354 kronor 20.3%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:36.405104+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:31.972436+00:00",
       "errors": []
     },
     {
@@ -2329,10 +2695,30 @@
       "sourceUrl": "https://www.borskollen.se/aktie/nibe-industrier/riktkurs",
       "slug": "nibe-industrier",
       "targetPrice": 48.21,
-      "upsidePercent": 8.0,
+      "upsidePercent": 9.0,
       "consensus": "Buy",
       "targetCount": 15,
       "latest": [
+        {
+          "date": "Dec 2",
+          "analyst": "Bank of America",
+          "action": "Increasing",
+          "rating": "Buy",
+          "previousTargetPrice": 49.0,
+          "targetPrice": 60.0,
+          "upsidePercent": 35.3,
+          "raw": "02 dec Bank of America höjer NIBE Industrier köp 49 → 60 kronor 35.3%"
+        },
+        {
+          "date": "Dec 2",
+          "analyst": "Morgan Stanley",
+          "action": "Decreasing",
+          "rating": "Underweight",
+          "previousTargetPrice": null,
+          "targetPrice": 44.0,
+          "upsidePercent": -0.7,
+          "raw": "02 dec Morgan Stanley sänker NIBE Industrier jämvikt → undervikt 44 kronor -0.7%"
+        },
         {
           "date": "Nov 25",
           "analyst": "BNP Paribas",
@@ -2340,8 +2726,8 @@
           "rating": "Outperform",
           "previousTargetPrice": 50.0,
           "targetPrice": 55.0,
-          "upsidePercent": 23.3,
-          "raw": "25 nov BNP Paribas höjer NIBE Industrier outperform 50 → 55 kronor 23.3%"
+          "upsidePercent": 24.1,
+          "raw": "25 nov BNP Paribas höjer NIBE Industrier outperform 50 → 55 kronor 24.1%"
         },
         {
           "date": "Nov 18",
@@ -2350,8 +2736,8 @@
           "rating": "Buy",
           "previousTargetPrice": 52.0,
           "targetPrice": 50.0,
-          "upsidePercent": 12.1,
-          "raw": "18 nov Kepler Cheuvreux sänker NIBE Industrier köp 52 → 50 kronor 12.1%"
+          "upsidePercent": 12.8,
+          "raw": "18 nov Kepler Cheuvreux sänker NIBE Industrier köp 52 → 50 kronor 12.8%"
         },
         {
           "date": "Nov 18",
@@ -2360,8 +2746,8 @@
           "rating": "Hold",
           "previousTargetPrice": 43.0,
           "targetPrice": 46.0,
-          "upsidePercent": 3.1,
-          "raw": "18 nov ABG Sundal Collier höjer NIBE Industrier behåll 43 → 46 kronor 3.1%"
+          "upsidePercent": 3.8,
+          "raw": "18 nov ABG Sundal Collier höjer NIBE Industrier behåll 43 → 46 kronor 3.8%"
         },
         {
           "date": "Nov 18",
@@ -2370,8 +2756,8 @@
           "rating": "Accumulate",
           "previousTargetPrice": 47.0,
           "targetPrice": 49.0,
-          "upsidePercent": 9.9,
-          "raw": "18 nov Inderes höjer NIBE Industrier öka 47 → 49 kronor 9.9%"
+          "upsidePercent": 10.5,
+          "raw": "18 nov Inderes höjer NIBE Industrier öka 47 → 49 kronor 10.5%"
         },
         {
           "date": "Nov 18",
@@ -2380,8 +2766,8 @@
           "rating": "Underweight",
           "previousTargetPrice": 29.0,
           "targetPrice": 30.0,
-          "upsidePercent": -32.7,
-          "raw": "18 nov Barclays höjer NIBE Industrier undervikt 29 → 30 kronor -32.7%"
+          "upsidePercent": -32.3,
+          "raw": "18 nov Barclays höjer NIBE Industrier undervikt 29 → 30 kronor -32.3%"
         },
         {
           "date": "Nov 13",
@@ -2390,8 +2776,8 @@
           "rating": "Hold",
           "previousTargetPrice": 43.0,
           "targetPrice": 52.0,
-          "upsidePercent": 16.6,
-          "raw": "13 nov SEB höjer NIBE Industrier behåll → köp 43 → 52 kronor 16.6%"
+          "upsidePercent": 17.3,
+          "raw": "13 nov SEB höjer NIBE Industrier behåll → köp 43 → 52 kronor 17.3%"
         },
         {
           "date": "Nov 12",
@@ -2400,8 +2786,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 43.0,
           "targetPrice": 44.0,
-          "upsidePercent": -1.3,
-          "raw": "12 nov SB1 Markets höjer NIBE Industrier neutral 43 → 44 kronor -1.3%"
+          "upsidePercent": -0.7,
+          "raw": "12 nov SB1 Markets höjer NIBE Industrier neutral 43 → 44 kronor -0.7%"
         },
         {
           "date": "Nov 11",
@@ -2410,8 +2796,8 @@
           "rating": "Hold",
           "previousTargetPrice": 50.0,
           "targetPrice": 43.0,
-          "upsidePercent": -3.6,
-          "raw": "11 nov Nordea sänker NIBE Industrier köp → behåll 50 → 43 kronor -3.6%"
+          "upsidePercent": -3.0,
+          "raw": "11 nov Nordea sänker NIBE Industrier köp → behåll 50 → 43 kronor -3.0%"
         },
         {
           "date": "Oct 28",
@@ -2420,8 +2806,8 @@
           "rating": "Buy",
           "previousTargetPrice": 55.0,
           "targetPrice": 57.0,
-          "upsidePercent": 27.8,
-          "raw": "28 okt Pareto Securities höjer NIBE Industrier köp 55 → 57 kronor 27.8%"
+          "upsidePercent": 28.6,
+          "raw": "28 okt Pareto Securities höjer NIBE Industrier köp 55 → 57 kronor 28.6%"
         },
         {
           "date": "Oct 7",
@@ -2430,8 +2816,8 @@
           "rating": "Buy",
           "previousTargetPrice": 48.0,
           "targetPrice": 54.0,
-          "upsidePercent": 21.1,
-          "raw": "07 okt DNB Carnegie höjer NIBE Industrier köp 48 → 54 kronor 21.1%"
+          "upsidePercent": 21.8,
+          "raw": "07 okt DNB Carnegie höjer NIBE Industrier köp 48 → 54 kronor 21.8%"
         },
         {
           "date": "Aug 25",
@@ -2440,8 +2826,8 @@
           "rating": "Hold",
           "previousTargetPrice": 42.0,
           "targetPrice": 45.0,
-          "upsidePercent": 0.9,
-          "raw": "25 aug Handelsbanken höjer NIBE Industrier behåll 42 → 45 kronor 0.9%"
+          "upsidePercent": 1.5,
+          "raw": "25 aug Handelsbanken höjer NIBE Industrier behåll 42 → 45 kronor 1.5%"
         },
         {
           "date": "Aug 25",
@@ -2450,8 +2836,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 44.0,
           "targetPrice": 46.0,
-          "upsidePercent": 3.1,
-          "raw": "25 aug Citigroup höjer NIBE Industrier neutral 44 → 46 kronor 3.1%"
+          "upsidePercent": 3.8,
+          "raw": "25 aug Citigroup höjer NIBE Industrier neutral 44 → 46 kronor 3.8%"
         },
         {
           "date": "May 20",
@@ -2460,11 +2846,11 @@
           "rating": "Sell",
           "previousTargetPrice": 32.5,
           "targetPrice": 34.0,
-          "upsidePercent": -23.8,
-          "raw": "20 maj Goldman Sachs höjer NIBE Industrier sälj 32.5 → 34 kronor -23.8%"
+          "upsidePercent": -23.3,
+          "raw": "20 maj Goldman Sachs höjer NIBE Industrier sälj 32.5 → 34 kronor -23.3%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:37.330375+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:34.476279+00:00",
       "errors": []
     },
     {
@@ -2476,7 +2862,7 @@
       "sourceUrl": "https://www.borskollen.se/aktie/nordea/riktkurs",
       "slug": "nordea",
       "targetPrice": 202.0,
-      "upsidePercent": 11.1,
+      "upsidePercent": 12.2,
       "consensus": "Buy",
       "targetCount": 16,
       "latest": [
@@ -2487,11 +2873,11 @@
           "rating": "Hold",
           "previousTargetPrice": 225.0,
           "targetPrice": 202.0,
-          "upsidePercent": 11.1,
-          "raw": "25 nov Handelsbanken sänker Nordea köp → behåll 225 → 202 kronor 11.1%"
+          "upsidePercent": 12.2,
+          "raw": "25 nov Handelsbanken sänker Nordea köp → behåll 225 → 202 kronor 12.2%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:38.247026+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:35.559245+00:00",
       "errors": []
     },
     {
@@ -2503,7 +2889,7 @@
       "sourceUrl": "https://www.borskollen.se/aktie/saab/riktkurs",
       "slug": "saab",
       "targetPrice": 680.67,
-      "upsidePercent": 1.0,
+      "upsidePercent": -1.0,
       "consensus": "Neutral",
       "targetCount": 18,
       "latest": [
@@ -2514,8 +2900,8 @@
           "rating": "Hold",
           "previousTargetPrice": 570.0,
           "targetPrice": 615.0,
-          "upsidePercent": -9.1,
-          "raw": "23 nov Kepler Cheuvreux höjer Saab behåll 570 → 615 kronor -9.1%"
+          "upsidePercent": -10.8,
+          "raw": "23 nov Kepler Cheuvreux höjer Saab behåll 570 → 615 kronor -10.8%"
         },
         {
           "date": "Nov 2",
@@ -2524,8 +2910,8 @@
           "rating": "Neutral",
           "previousTargetPrice": null,
           "targetPrice": 690.0,
-          "upsidePercent": 2.0,
-          "raw": "02 nov JP Morgan inleder Saab neutral 690 kronor 2.0%"
+          "upsidePercent": 0.0,
+          "raw": "02 nov JP Morgan inleder Saab neutral 690 kronor 0.0%"
         },
         {
           "date": "Oct 29",
@@ -2534,8 +2920,8 @@
           "rating": "Buy",
           "previousTargetPrice": 760.0,
           "targetPrice": 790.0,
-          "upsidePercent": 16.8,
-          "raw": "29 okt UBS höjer Saab köp 760 → 790 kronor 16.8%"
+          "upsidePercent": 14.5,
+          "raw": "29 okt UBS höjer Saab köp 760 → 790 kronor 14.5%"
         },
         {
           "date": "Oct 27",
@@ -2544,8 +2930,8 @@
           "rating": "Buy",
           "previousTargetPrice": 720.0,
           "targetPrice": 725.0,
-          "upsidePercent": 7.2,
-          "raw": "27 okt Bank of America höjer Saab köp 720 → 725 kronor 7.2%"
+          "upsidePercent": 5.1,
+          "raw": "27 okt Bank of America höjer Saab köp 720 → 725 kronor 5.1%"
         },
         {
           "date": "Oct 27",
@@ -2554,8 +2940,8 @@
           "rating": "Hold",
           "previousTargetPrice": 619.0,
           "targetPrice": 650.0,
-          "upsidePercent": -3.9,
-          "raw": "27 okt SEB höjer Saab behåll 619 → 650 kronor -3.9%"
+          "upsidePercent": -5.8,
+          "raw": "27 okt SEB höjer Saab behåll 619 → 650 kronor -5.8%"
         },
         {
           "date": "Oct 26",
@@ -2564,8 +2950,8 @@
           "rating": "Hold",
           "previousTargetPrice": 610.0,
           "targetPrice": 680.0,
-          "upsidePercent": 0.5,
-          "raw": "26 okt Danske Bank höjer Saab behåll 610 → 680 kronor 0.5%"
+          "upsidePercent": -1.4,
+          "raw": "26 okt Danske Bank höjer Saab behåll 610 → 680 kronor -1.4%"
         },
         {
           "date": "Oct 26",
@@ -2574,8 +2960,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 650.0,
           "targetPrice": 660.0,
-          "upsidePercent": -2.4,
-          "raw": "26 okt SB1 Markets höjer Saab neutral 650 → 660 kronor -2.4%"
+          "upsidePercent": -4.3,
+          "raw": "26 okt SB1 Markets höjer Saab neutral 650 → 660 kronor -4.3%"
         },
         {
           "date": "Oct 26",
@@ -2584,8 +2970,8 @@
           "rating": "Overweight",
           "previousTargetPrice": 755.0,
           "targetPrice": 760.0,
-          "upsidePercent": 12.4,
-          "raw": "26 okt Barclays höjer Saab övervikt 755 → 760 kronor 12.4%"
+          "upsidePercent": 10.2,
+          "raw": "26 okt Barclays höjer Saab övervikt 755 → 760 kronor 10.2%"
         },
         {
           "date": "Oct 26",
@@ -2594,8 +2980,8 @@
           "rating": "Reduce",
           "previousTargetPrice": 635.0,
           "targetPrice": 670.0,
-          "upsidePercent": -0.9,
-          "raw": "26 okt Inderes sänker Saab öka → minska 635 → 670 kronor -0.9%"
+          "upsidePercent": -2.9,
+          "raw": "26 okt Inderes sänker Saab öka → minska 635 → 670 kronor -2.9%"
         },
         {
           "date": "Oct 26",
@@ -2604,8 +2990,8 @@
           "rating": "Hold",
           "previousTargetPrice": 690.0,
           "targetPrice": 700.0,
-          "upsidePercent": 3.5,
-          "raw": "26 okt Pareto Securities sänker Saab köp → behåll 690 → 700 kronor 3.5%"
+          "upsidePercent": 1.5,
+          "raw": "26 okt Pareto Securities sänker Saab köp → behåll 690 → 700 kronor 1.5%"
         },
         {
           "date": "Sep 22",
@@ -2614,8 +3000,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 527.0,
           "targetPrice": 628.0,
-          "upsidePercent": -7.2,
-          "raw": "22 sep Citigroup höjer Saab neutral 527 → 628 kronor -7.2%"
+          "upsidePercent": -8.9,
+          "raw": "22 sep Citigroup höjer Saab neutral 527 → 628 kronor -8.9%"
         },
         {
           "date": "Aug 11",
@@ -2624,8 +3010,8 @@
           "rating": "Sector Perform",
           "previousTargetPrice": null,
           "targetPrice": 600.0,
-          "upsidePercent": -11.3,
-          "raw": "11 aug RBC inleder Saab sector perform 600 kronor -11.3%"
+          "upsidePercent": -13.0,
+          "raw": "11 aug RBC inleder Saab sector perform 600 kronor -13.0%"
         },
         {
           "date": "Jul 22",
@@ -2634,8 +3020,8 @@
           "rating": "Hold",
           "previousTargetPrice": null,
           "targetPrice": 750.0,
-          "upsidePercent": 10.9,
-          "raw": "22 jul Trigon Dom Maklerski höjer Saab behåll → köp 750 kronor 10.9%"
+          "upsidePercent": 8.7,
+          "raw": "22 jul Trigon Dom Maklerski höjer Saab behåll → köp 750 kronor 8.7%"
         },
         {
           "date": "Jul 20",
@@ -2644,8 +3030,8 @@
           "rating": "Hold",
           "previousTargetPrice": 558.0,
           "targetPrice": 600.0,
-          "upsidePercent": -11.3,
-          "raw": "20 jul Handelsbanken höjer Saab behåll 558 → 600 kronor -11.3%"
+          "upsidePercent": -13.0,
+          "raw": "20 jul Handelsbanken höjer Saab behåll 558 → 600 kronor -13.0%"
         },
         {
           "date": "Jul 20",
@@ -2654,8 +3040,8 @@
           "rating": "Hold",
           "previousTargetPrice": 550.0,
           "targetPrice": 630.0,
-          "upsidePercent": -6.9,
-          "raw": "20 jul DNB Carnegie höjer Saab behåll → köp 550 → 630 kronor -6.9%"
+          "upsidePercent": -8.7,
+          "raw": "20 jul DNB Carnegie höjer Saab behåll → köp 550 → 630 kronor -8.7%"
         },
         {
           "date": "Jul 7",
@@ -2664,8 +3050,8 @@
           "rating": "Underweight",
           "previousTargetPrice": null,
           "targetPrice": 700.0,
-          "upsidePercent": 3.5,
-          "raw": "07 jul Morgan Stanley höjer Saab undervikt → övervikt 700 kronor 3.5%"
+          "upsidePercent": 1.5,
+          "raw": "07 jul Morgan Stanley höjer Saab undervikt → övervikt 700 kronor 1.5%"
         },
         {
           "date": "Jun 29",
@@ -2674,8 +3060,8 @@
           "rating": "Overweight",
           "previousTargetPrice": null,
           "targetPrice": 755.0,
-          "upsidePercent": 11.6,
-          "raw": "29 jun Oxcap inleder Saab övervikt 755 kronor 11.6%"
+          "upsidePercent": 9.5,
+          "raw": "29 jun Oxcap inleder Saab övervikt 755 kronor 9.5%"
         },
         {
           "date": "Jan 14",
@@ -2684,11 +3070,11 @@
           "rating": "Sell",
           "previousTargetPrice": 300.0,
           "targetPrice": 310.0,
-          "upsidePercent": -54.2,
-          "raw": "14 jan ABG Sundal Collier höjer Saab sälj 300 → 310 kronor -54.2%"
+          "upsidePercent": -55.1,
+          "raw": "14 jan ABG Sundal Collier höjer Saab sälj 300 → 310 kronor -55.1%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:39.180963+00:00",
+      "dataUpdatedAt": "2026-12-07T17:11:36.846279+00:00",
       "errors": []
     },
     {
@@ -2896,7 +3282,10 @@
         }
       ],
       "dataUpdatedAt": "2026-12-04T06:01:40.120267+00:00",
-      "errors": []
+      "errors": [
+        "sandvik: The read operation timed out",
+        "sand: HTTP 404"
+      ]
     },
     {
       "id": "sca-b-st",
@@ -2907,7 +3296,7 @@
       "sourceUrl": "https://www.borskollen.se/aktie/sca/riktkurs",
       "slug": "sca",
       "targetPrice": 127.93,
-      "upsidePercent": 16.0,
+      "upsidePercent": 15.0,
       "consensus": "Neutral",
       "targetCount": 18,
       "latest": [
@@ -2918,8 +3307,8 @@
           "rating": "Underweight",
           "previousTargetPrice": 121.0,
           "targetPrice": 111.0,
-          "upsidePercent": 0.4,
-          "raw": "30 nov JP Morgan sänker SCA neutral → undervikt 121 → 111 kronor 0.4%"
+          "upsidePercent": -0.2,
+          "raw": "30 nov JP Morgan sänker SCA neutral → undervikt 121 → 111 kronor -0.2%"
         },
         {
           "date": "Nov 16",
@@ -2928,8 +3317,8 @@
           "rating": "Neutral",
           "previousTargetPrice": null,
           "targetPrice": 102.0,
-          "upsidePercent": -7.7,
-          "raw": "16 nov Goldman Sachs sänker SCA neutral → sälj 102 kronor -7.7%"
+          "upsidePercent": -8.3,
+          "raw": "16 nov Goldman Sachs sänker SCA neutral → sälj 102 kronor -8.3%"
         },
         {
           "date": "Nov 3",
@@ -2938,8 +3327,8 @@
           "rating": "Equal Weight",
           "previousTargetPrice": 100.0,
           "targetPrice": 110.0,
-          "upsidePercent": -0.5,
-          "raw": "03 nov Barclays höjer SCA jämvikt 100 → 110 kronor -0.5%"
+          "upsidePercent": -1.1,
+          "raw": "03 nov Barclays höjer SCA jämvikt 100 → 110 kronor -1.1%"
         },
         {
           "date": "Oct 30",
@@ -2948,8 +3337,8 @@
           "rating": "Underperform",
           "previousTargetPrice": null,
           "targetPrice": 111.0,
-          "upsidePercent": 0.4,
-          "raw": "30 okt Bank of America sänker SCA neutral → underperform 111 kronor 0.4%"
+          "upsidePercent": -0.2,
+          "raw": "30 okt Bank of America sänker SCA neutral → underperform 111 kronor -0.2%"
         },
         {
           "date": "Oct 28",
@@ -2958,8 +3347,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 125.0,
           "targetPrice": 130.0,
-          "upsidePercent": 17.6,
-          "raw": "28 okt Citigroup höjer SCA neutral 125 → 130 kronor 17.6%"
+          "upsidePercent": 16.9,
+          "raw": "28 okt Citigroup höjer SCA neutral 125 → 130 kronor 16.9%"
         },
         {
           "date": "Oct 26",
@@ -2968,8 +3357,8 @@
           "rating": "Buy",
           "previousTargetPrice": 146.0,
           "targetPrice": 148.0,
-          "upsidePercent": 33.9,
-          "raw": "26 okt SB1 Markets höjer SCA köp 146 → 148 kronor 33.9%"
+          "upsidePercent": 33.1,
+          "raw": "26 okt SB1 Markets höjer SCA köp 146 → 148 kronor 33.1%"
         },
         {
           "date": "Oct 26",
@@ -2978,8 +3367,8 @@
           "rating": "Hold",
           "previousTargetPrice": null,
           "targetPrice": 136.0,
-          "upsidePercent": 23.0,
-          "raw": "26 okt Jefferies sänker SCA köp → behåll 136 kronor 23.0%"
+          "upsidePercent": 22.3,
+          "raw": "26 okt Jefferies sänker SCA köp → behåll 136 kronor 22.3%"
         },
         {
           "date": "Oct 26",
@@ -2988,8 +3377,8 @@
           "rating": "Hold",
           "previousTargetPrice": 129.0,
           "targetPrice": 131.0,
-          "upsidePercent": 18.5,
-          "raw": "26 okt DNB Carnegie höjer SCA behåll 129 → 131 kronor 18.5%"
+          "upsidePercent": 17.8,
+          "raw": "26 okt DNB Carnegie höjer SCA behåll 129 → 131 kronor 17.8%"
         },
         {
           "date": "Oct 26",
@@ -2998,8 +3387,8 @@
           "rating": "Buy",
           "previousTargetPrice": 141.0,
           "targetPrice": 152.0,
-          "upsidePercent": 37.5,
-          "raw": "26 okt Nordea höjer SCA köp 141 → 152 kronor 37.5%"
+          "upsidePercent": 36.7,
+          "raw": "26 okt Nordea höjer SCA köp 141 → 152 kronor 36.7%"
         },
         {
           "date": "Oct 26",
@@ -3008,8 +3397,8 @@
           "rating": "Hold",
           "previousTargetPrice": 118.0,
           "targetPrice": 123.0,
-          "upsidePercent": 11.3,
-          "raw": "26 okt Pareto Securities sänker SCA köp → behåll 118 → 123 kronor 11.3%"
+          "upsidePercent": 10.6,
+          "raw": "26 okt Pareto Securities sänker SCA köp → behåll 118 → 123 kronor 10.6%"
         },
         {
           "date": "Oct 23",
@@ -3018,8 +3407,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 110.0,
           "targetPrice": 115.0,
-          "upsidePercent": 4.0,
-          "raw": "23 okt BNP Paribas höjer SCA neutral 110 → 115 kronor 4.0%"
+          "upsidePercent": 3.4,
+          "raw": "23 okt BNP Paribas höjer SCA neutral 110 → 115 kronor 3.4%"
         },
         {
           "date": "Oct 19",
@@ -3028,8 +3417,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 111.0,
           "targetPrice": 125.0,
-          "upsidePercent": 13.1,
-          "raw": "19 okt UBS höjer SCA neutral 111 → 125 kronor 13.1%"
+          "upsidePercent": 12.4,
+          "raw": "19 okt UBS höjer SCA neutral 111 → 125 kronor 12.4%"
         },
         {
           "date": "Oct 12",
@@ -3038,8 +3427,8 @@
           "rating": "Buy",
           "previousTargetPrice": 120.0,
           "targetPrice": 138.0,
-          "upsidePercent": 24.8,
-          "raw": "12 okt Handelsbanken höjer SCA köp 120 → 138 kronor 24.8%"
+          "upsidePercent": 24.1,
+          "raw": "12 okt Handelsbanken höjer SCA köp 120 → 138 kronor 24.1%"
         },
         {
           "date": "Sep 28",
@@ -3048,8 +3437,8 @@
           "rating": "Buy",
           "previousTargetPrice": 140.0,
           "targetPrice": 145.0,
-          "upsidePercent": 31.2,
-          "raw": "28 sep Danske Bank höjer SCA köp 140 → 145 kronor 31.2%"
+          "upsidePercent": 30.4,
+          "raw": "28 sep Danske Bank höjer SCA köp 140 → 145 kronor 30.4%"
         },
         {
           "date": "Sep 17",
@@ -3058,8 +3447,8 @@
           "rating": "Buy",
           "previousTargetPrice": 141.0,
           "targetPrice": 142.0,
-          "upsidePercent": 28.4,
-          "raw": "17 sep SEB höjer SCA köp 141 → 142 kronor 28.4%"
+          "upsidePercent": 27.7,
+          "raw": "17 sep SEB höjer SCA köp 141 → 142 kronor 27.7%"
         },
         {
           "date": "Jul 24",
@@ -3068,8 +3457,8 @@
           "rating": "Equal Weight",
           "previousTargetPrice": 110.0,
           "targetPrice": 115.0,
-          "upsidePercent": 4.0,
-          "raw": "24 jul Morgan Stanley höjer SCA jämvikt 110 → 115 kronor 4.0%"
+          "upsidePercent": 3.4,
+          "raw": "24 jul Morgan Stanley höjer SCA jämvikt 110 → 115 kronor 3.4%"
         },
         {
           "date": "Mar 2",
@@ -3078,8 +3467,8 @@
           "rating": "Hold",
           "previousTargetPrice": 130.0,
           "targetPrice": 125.0,
-          "upsidePercent": 13.1,
-          "raw": "02 mar Berenberg sänker SCA behåll 130 → 125 kronor 13.1%"
+          "upsidePercent": 12.4,
+          "raw": "02 mar Berenberg sänker SCA behåll 130 → 125 kronor 12.4%"
         },
         {
           "date": "Feb 2",
@@ -3088,11 +3477,11 @@
           "rating": "Underperform",
           "previousTargetPrice": 101.0,
           "targetPrice": 92.0,
-          "upsidePercent": -16.8,
-          "raw": "02 feb BNP Paribas Exane sänker SCA underperform 101 → 92 kronor -16.8%"
+          "upsidePercent": -17.3,
+          "raw": "02 feb BNP Paribas Exane sänker SCA underperform 101 → 92 kronor -17.3%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:41.060040+00:00",
+      "dataUpdatedAt": "2026-12-07T17:12:09.023604+00:00",
       "errors": []
     },
     {
@@ -3109,14 +3498,34 @@
       "targetCount": 21,
       "latest": [
         {
+          "date": "Dec 2",
+          "analyst": "Goldman Sachs",
+          "action": "Decreasing",
+          "rating": "Neutral",
+          "previousTargetPrice": 220.0,
+          "targetPrice": 210.0,
+          "upsidePercent": -0.1,
+          "raw": "02 dec Goldman Sachs sänker SEB neutral → sälj 220 → 210 kronor -0.1%"
+        },
+        {
+          "date": "Dec 2",
+          "analyst": "JP Morgan",
+          "action": "Increasing",
+          "rating": "Underweight",
+          "previousTargetPrice": 205.0,
+          "targetPrice": 210.0,
+          "upsidePercent": -0.1,
+          "raw": "02 dec JP Morgan höjer SEB undervikt 205 → 210 kronor -0.1%"
+        },
+        {
           "date": "Nov 30",
           "analyst": "Keefe, Bruyette & Woods",
           "action": "Decreasing",
           "rating": "Market Perform",
           "previousTargetPrice": 235.0,
           "targetPrice": 225.0,
-          "upsidePercent": 6.6,
-          "raw": "30 nov Keefe, Bruyette & Woods sänker SEB market perform 235 → 225 kronor 6.6%"
+          "upsidePercent": 7.0,
+          "raw": "30 nov Keefe, Bruyette & Woods sänker SEB market perform 235 → 225 kronor 7.0%"
         },
         {
           "date": "Nov 24",
@@ -3125,8 +3534,8 @@
           "rating": "Buy",
           "previousTargetPrice": 233.0,
           "targetPrice": 235.0,
-          "upsidePercent": 11.4,
-          "raw": "24 nov ABG Sundal Collier höjer SEB köp 233 → 235 kronor 11.4%"
+          "upsidePercent": 11.7,
+          "raw": "24 nov ABG Sundal Collier höjer SEB köp 233 → 235 kronor 11.7%"
         },
         {
           "date": "Nov 23",
@@ -3135,8 +3544,8 @@
           "rating": "Equal Weight",
           "previousTargetPrice": 211.0,
           "targetPrice": 219.0,
-          "upsidePercent": 3.8,
-          "raw": "23 nov Morgan Stanley höjer SEB jämvikt 211 → 219 kronor 3.8%"
+          "upsidePercent": 4.1,
+          "raw": "23 nov Morgan Stanley höjer SEB jämvikt 211 → 219 kronor 4.1%"
         },
         {
           "date": "Nov 10",
@@ -3145,8 +3554,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 220.0,
           "targetPrice": 225.0,
-          "upsidePercent": 6.6,
-          "raw": "10 nov Bank of America höjer SEB underperform 220 → 225 kronor 6.6%"
+          "upsidePercent": 7.0,
+          "raw": "10 nov Bank of America höjer SEB underperform 220 → 225 kronor 7.0%"
         },
         {
           "date": "Nov 4",
@@ -3155,8 +3564,8 @@
           "rating": "Hold",
           "previousTargetPrice": 206.0,
           "targetPrice": 203.0,
-          "upsidePercent": -3.8,
-          "raw": "04 nov Deutsche Bank sänker SEB behåll 206 → 203 kronor -3.8%"
+          "upsidePercent": -3.5,
+          "raw": "04 nov Deutsche Bank sänker SEB behåll 206 → 203 kronor -3.5%"
         },
         {
           "date": "Oct 28",
@@ -3165,8 +3574,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 241.0,
           "targetPrice": 230.0,
-          "upsidePercent": 9.0,
-          "raw": "28 okt Citigroup sänker SEB neutral 241 → 230 kronor 9.0%"
+          "upsidePercent": 9.4,
+          "raw": "28 okt Citigroup sänker SEB neutral 241 → 230 kronor 9.4%"
         },
         {
           "date": "Oct 28",
@@ -3175,8 +3584,8 @@
           "rating": "Outperform",
           "previousTargetPrice": null,
           "targetPrice": 235.0,
-          "upsidePercent": 11.4,
-          "raw": "28 okt BNP Paribas sänker SEB outperform → neutral 235 kronor 11.4%"
+          "upsidePercent": 11.7,
+          "raw": "28 okt BNP Paribas sänker SEB outperform → neutral 235 kronor 11.7%"
         },
         {
           "date": "Oct 23",
@@ -3185,8 +3594,8 @@
           "rating": "Outperform",
           "previousTargetPrice": 266.0,
           "targetPrice": 250.0,
-          "upsidePercent": 18.5,
-          "raw": "23 okt Mediobanca sänker SEB outperform 266 → 250 kronor 18.5%"
+          "upsidePercent": 18.9,
+          "raw": "23 okt Mediobanca sänker SEB outperform 266 → 250 kronor 18.9%"
         },
         {
           "date": "Oct 23",
@@ -3195,8 +3604,8 @@
           "rating": "Buy",
           "previousTargetPrice": 255.0,
           "targetPrice": 245.0,
-          "upsidePercent": 16.1,
-          "raw": "23 okt SB1 Markets sänker SEB köp 255 → 245 kronor 16.1%"
+          "upsidePercent": 16.5,
+          "raw": "23 okt SB1 Markets sänker SEB köp 255 → 245 kronor 16.5%"
         },
         {
           "date": "Oct 23",
@@ -3205,8 +3614,8 @@
           "rating": "Buy",
           "previousTargetPrice": 250.0,
           "targetPrice": 238.0,
-          "upsidePercent": 12.8,
-          "raw": "23 okt Nordea sänker SEB köp 250 → 238 kronor 12.8%"
+          "upsidePercent": 13.2,
+          "raw": "23 okt Nordea sänker SEB köp 250 → 238 kronor 13.2%"
         },
         {
           "date": "Oct 23",
@@ -3215,8 +3624,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 245.0,
           "targetPrice": 220.0,
-          "upsidePercent": 4.3,
-          "raw": "23 okt UBS sänker SEB neutral 245 → 220 kronor 4.3%"
+          "upsidePercent": 4.6,
+          "raw": "23 okt UBS sänker SEB neutral 245 → 220 kronor 4.6%"
         },
         {
           "date": "Oct 23",
@@ -3225,8 +3634,8 @@
           "rating": "Hold",
           "previousTargetPrice": 220.0,
           "targetPrice": 210.0,
-          "upsidePercent": -0.5,
-          "raw": "23 okt Jefferies sänker SEB behåll 220 → 210 kronor -0.5%"
+          "upsidePercent": -0.1,
+          "raw": "23 okt Jefferies sänker SEB behåll 220 → 210 kronor -0.1%"
         },
         {
           "date": "Oct 22",
@@ -3235,8 +3644,8 @@
           "rating": "Overweight",
           "previousTargetPrice": 258.0,
           "targetPrice": 254.0,
-          "upsidePercent": 20.4,
-          "raw": "22 okt Barclays sänker SEB övervikt 258 → 254 kronor 20.4%"
+          "upsidePercent": 20.8,
+          "raw": "22 okt Barclays sänker SEB övervikt 258 → 254 kronor 20.8%"
         },
         {
           "date": "Oct 15",
@@ -3245,8 +3654,8 @@
           "rating": "Buy",
           "previousTargetPrice": 266.0,
           "targetPrice": 257.0,
-          "upsidePercent": 21.8,
-          "raw": "15 okt DNB Carnegie sänker SEB köp 266 → 257 kronor 21.8%"
+          "upsidePercent": 22.2,
+          "raw": "15 okt DNB Carnegie sänker SEB köp 266 → 257 kronor 22.2%"
         },
         {
           "date": "Oct 14",
@@ -3255,8 +3664,8 @@
           "rating": "Hold",
           "previousTargetPrice": 214.0,
           "targetPrice": 262.0,
-          "upsidePercent": 24.2,
-          "raw": "14 okt Handelsbanken höjer SEB behåll → köp 214 → 262 kronor 24.2%"
+          "upsidePercent": 24.6,
+          "raw": "14 okt Handelsbanken höjer SEB behåll → köp 214 → 262 kronor 24.6%"
         },
         {
           "date": "Oct 12",
@@ -3265,8 +3674,8 @@
           "rating": "Hold",
           "previousTargetPrice": 210.0,
           "targetPrice": 220.0,
-          "upsidePercent": 4.3,
-          "raw": "12 okt Arctic höjer SEB behåll 210 → 220 kronor 4.3%"
+          "upsidePercent": 4.6,
+          "raw": "12 okt Arctic höjer SEB behåll 210 → 220 kronor 4.6%"
         },
         {
           "date": "Oct 1",
@@ -3275,8 +3684,8 @@
           "rating": "Hold",
           "previousTargetPrice": 223.0,
           "targetPrice": 248.0,
-          "upsidePercent": 17.5,
-          "raw": "01 okt Kepler Cheuvreux höjer SEB behåll 223 → 248 kronor 17.5%"
+          "upsidePercent": 17.9,
+          "raw": "01 okt Kepler Cheuvreux höjer SEB behåll 223 → 248 kronor 17.9%"
         },
         {
           "date": "Jul 16",
@@ -3285,21 +3694,11 @@
           "rating": "Buy",
           "previousTargetPrice": 220.0,
           "targetPrice": 235.0,
-          "upsidePercent": 11.4,
-          "raw": "16 jul Danske Bank höjer SEB köp 220 → 235 kronor 11.4%"
-        },
-        {
-          "date": "Jan 23",
-          "analyst": "KBW",
-          "action": "Increasing",
-          "rating": "Underperform",
-          "previousTargetPrice": 180.0,
-          "targetPrice": 190.0,
-          "upsidePercent": -10.0,
-          "raw": "23 jan KBW höjer SEB underperform 180 → 190 kronor -10.0%"
+          "upsidePercent": 11.7,
+          "raw": "16 jul Danske Bank höjer SEB köp 220 → 235 kronor 11.7%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:42.014760+00:00",
+      "dataUpdatedAt": "2026-12-07T17:12:11.773442+00:00",
       "errors": []
     },
     {
@@ -3322,8 +3721,8 @@
           "rating": "Buy",
           "previousTargetPrice": 300.0,
           "targetPrice": 350.0,
-          "upsidePercent": 9.5,
-          "raw": "30 nov SB1 Markets höjer Skanska köp 300 → 350 kronor 9.5%"
+          "upsidePercent": 9.6,
+          "raw": "30 nov SB1 Markets höjer Skanska köp 300 → 350 kronor 9.6%"
         },
         {
           "date": "Nov 10",
@@ -3332,8 +3731,8 @@
           "rating": "Buy",
           "previousTargetPrice": 300.0,
           "targetPrice": 325.0,
-          "upsidePercent": 1.7,
-          "raw": "10 nov Deutsche Bank höjer Skanska köp 300 → 325 kronor 1.7%"
+          "upsidePercent": 1.8,
+          "raw": "10 nov Deutsche Bank höjer Skanska köp 300 → 325 kronor 1.8%"
         },
         {
           "date": "Nov 6",
@@ -3342,8 +3741,8 @@
           "rating": "Buy",
           "previousTargetPrice": 305.0,
           "targetPrice": 310.0,
-          "upsidePercent": -3.0,
-          "raw": "06 nov Danske Bank höjer Skanska köp 305 → 310 kronor -3.0%"
+          "upsidePercent": -2.9,
+          "raw": "06 nov Danske Bank höjer Skanska köp 305 → 310 kronor -2.9%"
         },
         {
           "date": "Nov 6",
@@ -3352,8 +3751,8 @@
           "rating": "Hold",
           "previousTargetPrice": 260.0,
           "targetPrice": 300.0,
-          "upsidePercent": -6.1,
-          "raw": "06 nov Handelsbanken höjer Skanska behåll 260 → 300 kronor -6.1%"
+          "upsidePercent": -6.0,
+          "raw": "06 nov Handelsbanken höjer Skanska behåll 260 → 300 kronor -6.0%"
         },
         {
           "date": "Nov 6",
@@ -3362,8 +3761,8 @@
           "rating": "Buy",
           "previousTargetPrice": 300.0,
           "targetPrice": 318.0,
-          "upsidePercent": -0.5,
-          "raw": "06 nov SEB höjer Skanska köp 300 → 318 kronor -0.5%"
+          "upsidePercent": -0.4,
+          "raw": "06 nov SEB höjer Skanska köp 300 → 318 kronor -0.4%"
         },
         {
           "date": "Oct 5",
@@ -3382,8 +3781,8 @@
           "rating": "Hold",
           "previousTargetPrice": 270.0,
           "targetPrice": 330.0,
-          "upsidePercent": 3.3,
-          "raw": "22 sep DNB Carnegie höjer Skanska behåll → köp 270 → 330 kronor 3.3%"
+          "upsidePercent": 3.4,
+          "raw": "22 sep DNB Carnegie höjer Skanska behåll → köp 270 → 330 kronor 3.4%"
         },
         {
           "date": "Jun 9",
@@ -3392,11 +3791,11 @@
           "rating": "Equal Weight",
           "previousTargetPrice": 285.0,
           "targetPrice": 272.0,
-          "upsidePercent": -14.9,
-          "raw": "09 jun Morgan Stanley sänker Skanska jämvikt 285 → 272 kronor -14.9%"
+          "upsidePercent": -14.8,
+          "raw": "09 jun Morgan Stanley sänker Skanska jämvikt 285 → 272 kronor -14.8%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:42.933470+00:00",
+      "dataUpdatedAt": "2026-12-07T17:12:14.291145+00:00",
       "errors": []
     },
     {
@@ -3407,11 +3806,31 @@
       "source": "Börskollen",
       "sourceUrl": "https://www.borskollen.se/aktie/skf/riktkurs",
       "slug": "skf",
-      "targetPrice": 292.73,
-      "upsidePercent": 10.0,
+      "targetPrice": 290.73,
+      "upsidePercent": 12.0,
       "consensus": "Neutral",
       "targetCount": 21,
       "latest": [
+        {
+          "date": "Dec 4",
+          "analyst": "BNP Paribas",
+          "action": "Decreasing",
+          "rating": "Underperform",
+          "previousTargetPrice": null,
+          "targetPrice": 250.0,
+          "upsidePercent": -4.1,
+          "raw": "04 dec BNP Paribas sänker SKF neutral → underperform 250 kronor -4.1%"
+        },
+        {
+          "date": "Dec 2",
+          "analyst": "Deutsche Bank",
+          "action": "Decreasing",
+          "rating": "Buy",
+          "previousTargetPrice": 300.0,
+          "targetPrice": 290.0,
+          "upsidePercent": 11.2,
+          "raw": "02 dec Deutsche Bank sänker SKF köp 300 → 290 kronor 11.2%"
+        },
         {
           "date": "Nov 25",
           "analyst": "SB1 Markets",
@@ -3419,8 +3838,8 @@
           "rating": "Buy",
           "previousTargetPrice": null,
           "targetPrice": 350.0,
-          "upsidePercent": 31.8,
-          "raw": "25 nov SB1 Markets inleder SKF köp 350 kronor 31.8%"
+          "upsidePercent": 34.3,
+          "raw": "25 nov SB1 Markets inleder SKF köp 350 kronor 34.3%"
         },
         {
           "date": "Nov 24",
@@ -3429,8 +3848,8 @@
           "rating": "Equal Weight",
           "previousTargetPrice": null,
           "targetPrice": 270.0,
-          "upsidePercent": 1.7,
-          "raw": "24 nov Morgan Stanley återupptar SKF jämvikt 270 kronor 1.7%"
+          "upsidePercent": 3.6,
+          "raw": "24 nov Morgan Stanley återupptar SKF jämvikt 270 kronor 3.6%"
         },
         {
           "date": "Nov 19",
@@ -3439,8 +3858,8 @@
           "rating": "Buy",
           "previousTargetPrice": 315.0,
           "targetPrice": 345.0,
-          "upsidePercent": 29.9,
-          "raw": "19 nov DNB Carnegie höjer SKF köp 315 → 345 kronor 29.9%"
+          "upsidePercent": 32.3,
+          "raw": "19 nov DNB Carnegie höjer SKF köp 315 → 345 kronor 32.3%"
         },
         {
           "date": "Nov 13",
@@ -3449,8 +3868,8 @@
           "rating": "Underweight",
           "previousTargetPrice": null,
           "targetPrice": 300.0,
-          "upsidePercent": 13.0,
-          "raw": "13 nov JP Morgan höjer SKF undervikt → neutral 300 kronor 13.0%"
+          "upsidePercent": 15.1,
+          "raw": "13 nov JP Morgan höjer SKF undervikt → neutral 300 kronor 15.1%"
         },
         {
           "date": "Oct 30",
@@ -3459,8 +3878,8 @@
           "rating": "Sell",
           "previousTargetPrice": 226.0,
           "targetPrice": 236.0,
-          "upsidePercent": -11.1,
-          "raw": "30 okt Goldman Sachs höjer SKF sälj 226 → 236 kronor -11.1%"
+          "upsidePercent": -9.5,
+          "raw": "30 okt Goldman Sachs höjer SKF sälj 226 → 236 kronor -9.5%"
         },
         {
           "date": "Oct 21",
@@ -3469,8 +3888,8 @@
           "rating": "Hold",
           "previousTargetPrice": 270.0,
           "targetPrice": 275.0,
-          "upsidePercent": 3.5,
-          "raw": "21 okt ABG Sundal Collier höjer SKF behåll 270 → 275 kronor 3.5%"
+          "upsidePercent": 5.5,
+          "raw": "21 okt ABG Sundal Collier höjer SKF behåll 270 → 275 kronor 5.5%"
         },
         {
           "date": "Oct 16",
@@ -3479,8 +3898,8 @@
           "rating": "Hold",
           "previousTargetPrice": 251.0,
           "targetPrice": 285.0,
-          "upsidePercent": 7.3,
-          "raw": "16 okt SEB höjer SKF behåll 251 → 285 kronor 7.3%"
+          "upsidePercent": 9.3,
+          "raw": "16 okt SEB höjer SKF behåll 251 → 285 kronor 9.3%"
         },
         {
           "date": "Oct 15",
@@ -3489,8 +3908,8 @@
           "rating": "Buy",
           "previousTargetPrice": 290.0,
           "targetPrice": 310.0,
-          "upsidePercent": 16.7,
-          "raw": "15 okt Handelsbanken höjer SKF köp 290 → 310 kronor 16.7%"
+          "upsidePercent": 18.9,
+          "raw": "15 okt Handelsbanken höjer SKF köp 290 → 310 kronor 18.9%"
         },
         {
           "date": "Oct 14",
@@ -3499,8 +3918,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 270.0,
           "targetPrice": 280.0,
-          "upsidePercent": 5.4,
-          "raw": "14 okt Citigroup höjer SKF neutral 270 → 280 kronor 5.4%"
+          "upsidePercent": 7.4,
+          "raw": "14 okt Citigroup höjer SKF neutral 270 → 280 kronor 7.4%"
         },
         {
           "date": "Oct 14",
@@ -3509,18 +3928,8 @@
           "rating": "Buy",
           "previousTargetPrice": 315.0,
           "targetPrice": 325.0,
-          "upsidePercent": 22.4,
-          "raw": "14 okt Nordea höjer SKF köp 315 → 325 kronor 22.4%"
-        },
-        {
-          "date": "Oct 7",
-          "analyst": "BNP Paribas",
-          "action": "Increasing",
-          "rating": "Neutral",
-          "previousTargetPrice": 265.0,
-          "targetPrice": 280.0,
-          "upsidePercent": 5.4,
-          "raw": "07 okt BNP Paribas höjer SKF neutral 265 → 280 kronor 5.4%"
+          "upsidePercent": 24.7,
+          "raw": "14 okt Nordea höjer SKF köp 315 → 325 kronor 24.7%"
         },
         {
           "date": "Oct 2",
@@ -3529,8 +3938,8 @@
           "rating": "Buy",
           "previousTargetPrice": 305.0,
           "targetPrice": 315.0,
-          "upsidePercent": 18.6,
-          "raw": "02 okt Pareto Securities höjer SKF köp 305 → 315 kronor 18.6%"
+          "upsidePercent": 20.8,
+          "raw": "02 okt Pareto Securities höjer SKF köp 305 → 315 kronor 20.8%"
         },
         {
           "date": "Sep 21",
@@ -3539,8 +3948,8 @@
           "rating": "Equal Weight",
           "previousTargetPrice": 250.0,
           "targetPrice": 260.0,
-          "upsidePercent": -2.1,
-          "raw": "21 sep Barclays höjer SKF jämvikt 250 → 260 kronor -2.1%"
+          "upsidePercent": -0.3,
+          "raw": "21 sep Barclays höjer SKF jämvikt 250 → 260 kronor -0.3%"
         },
         {
           "date": "Aug 17",
@@ -3549,8 +3958,8 @@
           "rating": "Sector Perform",
           "previousTargetPrice": 250.0,
           "targetPrice": 270.0,
-          "upsidePercent": 1.7,
-          "raw": "17 aug RBC höjer SKF sector perform 250 → 270 kronor 1.7%"
+          "upsidePercent": 3.6,
+          "raw": "17 aug RBC höjer SKF sector perform 250 → 270 kronor 3.6%"
         },
         {
           "date": "Jul 9",
@@ -3559,8 +3968,8 @@
           "rating": "Hold",
           "previousTargetPrice": 245.0,
           "targetPrice": 270.0,
-          "upsidePercent": 1.7,
-          "raw": "09 jul Danske Bank höjer SKF behåll 245 → 270 kronor 1.7%"
+          "upsidePercent": 3.6,
+          "raw": "09 jul Danske Bank höjer SKF behåll 245 → 270 kronor 3.6%"
         },
         {
           "date": "Apr 10",
@@ -3569,8 +3978,8 @@
           "rating": "Buy",
           "previousTargetPrice": 300.0,
           "targetPrice": 275.0,
-          "upsidePercent": 3.5,
-          "raw": "10 apr UBS sänker SKF köp 300 → 275 kronor 3.5%"
+          "upsidePercent": 5.5,
+          "raw": "10 apr UBS sänker SKF köp 300 → 275 kronor 5.5%"
         },
         {
           "date": "Mar 27",
@@ -3579,8 +3988,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 270.0,
           "targetPrice": 220.0,
-          "upsidePercent": -17.2,
-          "raw": "27 mar Bank of America sänker SKF köp → underperform 270 → 220 kronor -17.2%"
+          "upsidePercent": -15.6,
+          "raw": "27 mar Bank of America sänker SKF köp → underperform 270 → 220 kronor -15.6%"
         },
         {
           "date": "Feb 4",
@@ -3589,8 +3998,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 260.0,
           "targetPrice": 250.0,
-          "upsidePercent": -5.9,
-          "raw": "04 feb BNP Paribas Exane sänker SKF neutral 260 → 250 kronor -5.9%"
+          "upsidePercent": -4.1,
+          "raw": "04 feb BNP Paribas Exane sänker SKF neutral 260 → 250 kronor -4.1%"
         },
         {
           "date": "Jan 26",
@@ -3599,21 +4008,11 @@
           "rating": "Underperform",
           "previousTargetPrice": null,
           "targetPrice": 205.0,
-          "upsidePercent": -22.8,
-          "raw": "26 jan Jefferies sänker SKF behåll → underperform 205 kronor -22.8%"
-        },
-        {
-          "date": "Jan 21",
-          "analyst": "Rothschild & Co Redburn",
-          "action": "Decreasing",
-          "rating": "Neutral",
-          "previousTargetPrice": null,
-          "targetPrice": 270.0,
-          "upsidePercent": 1.7,
-          "raw": "21 jan Rothschild & Co Redburn sänker SKF köp → neutral 270 kronor 1.7%"
+          "upsidePercent": -21.4,
+          "raw": "26 jan Jefferies sänker SKF behåll → underperform 205 kronor -21.4%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:43.868449+00:00",
+      "dataUpdatedAt": "2026-12-07T17:12:16.062681+00:00",
       "errors": []
     },
     {
@@ -3624,11 +4023,31 @@
       "source": "Börskollen",
       "sourceUrl": "https://www.borskollen.se/aktie/swedbank/riktkurs",
       "slug": "swedbank",
-      "targetPrice": 424.94,
+      "targetPrice": 424.89,
       "upsidePercent": 4.0,
       "consensus": "Neutral",
       "targetCount": 22,
       "latest": [
+        {
+          "date": "Dec 4",
+          "analyst": "Barclays",
+          "action": "Decreasing",
+          "rating": "Overweight",
+          "previousTargetPrice": 467.0,
+          "targetPrice": 466.0,
+          "upsidePercent": 14.0,
+          "raw": "04 dec Barclays sänker Swedbank övervikt 467 → 466 kronor 14.0%"
+        },
+        {
+          "date": "Dec 2",
+          "analyst": "Goldman Sachs",
+          "action": "Increasing",
+          "rating": "Neutral",
+          "previousTargetPrice": 400.0,
+          "targetPrice": 430.0,
+          "upsidePercent": 5.2,
+          "raw": "02 dec Goldman Sachs höjer Swedbank neutral 400 → 430 kronor 5.2%"
+        },
         {
           "date": "Nov 30",
           "analyst": "Keefe, Bruyette & Woods",
@@ -3636,8 +4055,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 395.0,
           "targetPrice": 390.0,
-          "upsidePercent": -5.0,
-          "raw": "30 nov Keefe, Bruyette & Woods sänker Swedbank underperform 395 → 390 kronor -5.0%"
+          "upsidePercent": -4.6,
+          "raw": "30 nov Keefe, Bruyette & Woods sänker Swedbank underperform 395 → 390 kronor -4.6%"
         },
         {
           "date": "Nov 24",
@@ -3646,8 +4065,8 @@
           "rating": "Buy",
           "previousTargetPrice": 430.0,
           "targetPrice": 435.0,
-          "upsidePercent": 6.0,
-          "raw": "24 nov ABG Sundal Collier höjer Swedbank köp 430 → 435 kronor 6.0%"
+          "upsidePercent": 6.5,
+          "raw": "24 nov ABG Sundal Collier höjer Swedbank köp 430 → 435 kronor 6.5%"
         },
         {
           "date": "Nov 23",
@@ -3656,8 +4075,8 @@
           "rating": "Equal Weight",
           "previousTargetPrice": 402.0,
           "targetPrice": 433.0,
-          "upsidePercent": 5.5,
-          "raw": "23 nov Morgan Stanley höjer Swedbank jämvikt 402 → 433 kronor 5.5%"
+          "upsidePercent": 6.0,
+          "raw": "23 nov Morgan Stanley höjer Swedbank jämvikt 402 → 433 kronor 6.0%"
         },
         {
           "date": "Nov 10",
@@ -3666,8 +4085,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 387.0,
           "targetPrice": 406.0,
-          "upsidePercent": -1.1,
-          "raw": "10 nov Bank of America höjer Swedbank underperform 387 → 406 kronor -1.1%"
+          "upsidePercent": -0.6,
+          "raw": "10 nov Bank of America höjer Swedbank underperform 387 → 406 kronor -0.6%"
         },
         {
           "date": "Nov 9",
@@ -3676,8 +4095,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 324.0,
           "targetPrice": 401.0,
-          "upsidePercent": -2.3,
-          "raw": "09 nov JP Morgan höjer Swedbank neutral 324 → 401 kronor -2.3%"
+          "upsidePercent": -1.9,
+          "raw": "09 nov JP Morgan höjer Swedbank neutral 324 → 401 kronor -1.9%"
         },
         {
           "date": "Oct 27",
@@ -3686,8 +4105,8 @@
           "rating": "Underperform",
           "previousTargetPrice": 373.0,
           "targetPrice": 380.0,
-          "upsidePercent": -7.4,
-          "raw": "27 okt Mediobanca höjer Swedbank underperform 373 → 380 kronor -7.4%"
+          "upsidePercent": -7.0,
+          "raw": "27 okt Mediobanca höjer Swedbank underperform 373 → 380 kronor -7.0%"
         },
         {
           "date": "Oct 23",
@@ -3696,8 +4115,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 430.0,
           "targetPrice": 405.0,
-          "upsidePercent": -1.3,
-          "raw": "23 okt UBS sänker Swedbank neutral 430 → 405 kronor -1.3%"
+          "upsidePercent": -0.9,
+          "raw": "23 okt UBS sänker Swedbank neutral 430 → 405 kronor -0.9%"
         },
         {
           "date": "Oct 13",
@@ -3706,8 +4125,8 @@
           "rating": "Buy",
           "previousTargetPrice": 413.0,
           "targetPrice": 452.0,
-          "upsidePercent": 10.1,
-          "raw": "13 okt Handelsbanken höjer Swedbank köp 413 → 452 kronor 10.1%"
+          "upsidePercent": 10.6,
+          "raw": "13 okt Handelsbanken höjer Swedbank köp 413 → 452 kronor 10.6%"
         },
         {
           "date": "Oct 13",
@@ -3716,8 +4135,8 @@
           "rating": "Outperform",
           "previousTargetPrice": 500.0,
           "targetPrice": 510.0,
-          "upsidePercent": 24.3,
-          "raw": "13 okt BNP Paribas höjer Swedbank outperform 500 → 510 kronor 24.3%"
+          "upsidePercent": 24.8,
+          "raw": "13 okt BNP Paribas höjer Swedbank outperform 500 → 510 kronor 24.8%"
         },
         {
           "date": "Oct 12",
@@ -3726,8 +4145,8 @@
           "rating": "Hold",
           "previousTargetPrice": 360.0,
           "targetPrice": 375.0,
-          "upsidePercent": -8.6,
-          "raw": "12 okt Arctic höjer Swedbank behåll 360 → 375 kronor -8.6%"
+          "upsidePercent": -8.2,
+          "raw": "12 okt Arctic höjer Swedbank behåll 360 → 375 kronor -8.2%"
         },
         {
           "date": "Oct 9",
@@ -3736,18 +4155,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 346.0,
           "targetPrice": 415.0,
-          "upsidePercent": 1.1,
-          "raw": "09 okt Citigroup höjer Swedbank neutral 346 → 415 kronor 1.1%"
-        },
-        {
-          "date": "Oct 9",
-          "analyst": "Barclays",
-          "action": "Increasing",
-          "rating": "Overweight",
-          "previousTargetPrice": 347.0,
-          "targetPrice": 467.0,
-          "upsidePercent": 13.8,
-          "raw": "09 okt Barclays höjer Swedbank jämvikt → övervikt 347 → 467 kronor 13.8%"
+          "upsidePercent": 1.6,
+          "raw": "09 okt Citigroup höjer Swedbank neutral 346 → 415 kronor 1.6%"
         },
         {
           "date": "Oct 8",
@@ -3756,8 +4165,8 @@
           "rating": "Buy",
           "previousTargetPrice": 419.0,
           "targetPrice": 430.0,
-          "upsidePercent": 4.8,
-          "raw": "08 okt Deutsche Bank höjer Swedbank köp 419 → 430 kronor 4.8%"
+          "upsidePercent": 5.2,
+          "raw": "08 okt Deutsche Bank höjer Swedbank köp 419 → 430 kronor 5.2%"
         },
         {
           "date": "Oct 7",
@@ -3766,8 +4175,8 @@
           "rating": "Hold",
           "previousTargetPrice": 360.0,
           "targetPrice": 395.0,
-          "upsidePercent": -3.8,
-          "raw": "07 okt Jefferies höjer Swedbank behåll 360 → 395 kronor -3.8%"
+          "upsidePercent": -3.3,
+          "raw": "07 okt Jefferies höjer Swedbank behåll 360 → 395 kronor -3.3%"
         },
         {
           "date": "Oct 7",
@@ -3776,8 +4185,8 @@
           "rating": "Hold",
           "previousTargetPrice": 393.0,
           "targetPrice": 405.0,
-          "upsidePercent": -1.3,
-          "raw": "07 okt DNB Carnegie höjer Swedbank behåll 393 → 405 kronor -1.3%"
+          "upsidePercent": -0.9,
+          "raw": "07 okt DNB Carnegie höjer Swedbank behåll 393 → 405 kronor -0.9%"
         },
         {
           "date": "Oct 1",
@@ -3786,8 +4195,8 @@
           "rating": "Buy",
           "previousTargetPrice": 420.0,
           "targetPrice": 470.0,
-          "upsidePercent": 14.5,
-          "raw": "01 okt SEB höjer Swedbank köp 420 → 470 kronor 14.5%"
+          "upsidePercent": 15.0,
+          "raw": "01 okt SEB höjer Swedbank köp 420 → 470 kronor 15.0%"
         },
         {
           "date": "Sep 17",
@@ -3796,8 +4205,8 @@
           "rating": "Buy",
           "previousTargetPrice": 427.0,
           "targetPrice": 450.0,
-          "upsidePercent": 9.6,
-          "raw": "17 sep Nordea höjer Swedbank köp 427 → 450 kronor 9.6%"
+          "upsidePercent": 10.1,
+          "raw": "17 sep Nordea höjer Swedbank köp 427 → 450 kronor 10.1%"
         },
         {
           "date": "Jul 3",
@@ -3806,8 +4215,8 @@
           "rating": "Buy",
           "previousTargetPrice": 380.0,
           "targetPrice": 400.0,
-          "upsidePercent": -2.5,
-          "raw": "03 jul Danske Bank höjer Swedbank köp 380 → 400 kronor -2.5%"
+          "upsidePercent": -2.1,
+          "raw": "03 jul Danske Bank höjer Swedbank köp 380 → 400 kronor -2.1%"
         },
         {
           "date": "Jan 23",
@@ -3816,21 +4225,11 @@
           "rating": "Underperform",
           "previousTargetPrice": 290.0,
           "targetPrice": 315.0,
-          "upsidePercent": -23.2,
-          "raw": "23 jan KBW höjer Swedbank underperform 290 → 315 kronor -23.2%"
-        },
-        {
-          "date": "Dec 29",
-          "analyst": "2025 SB1 Markets",
-          "action": "Initiates",
-          "rating": "Neutral",
-          "previousTargetPrice": null,
-          "targetPrice": 330.0,
-          "upsidePercent": -19.6,
-          "raw": "29 dec 2025 SB1 Markets inleder Swedbank neutral 330 kronor -19.6%"
+          "upsidePercent": -22.9,
+          "raw": "23 jan KBW höjer Swedbank underperform 290 → 315 kronor -22.9%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:44.793575+00:00",
+      "dataUpdatedAt": "2026-12-07T17:12:17.978296+00:00",
       "errors": []
     },
     {
@@ -3842,9 +4241,9 @@
       "sourceUrl": "https://www.borskollen.se/aktie/tele2/riktkurs",
       "slug": "tele2",
       "targetPrice": 172.08,
-      "upsidePercent": 8.0,
+      "upsidePercent": 6.0,
       "consensus": "Neutral",
-      "targetCount": 20,
+      "targetCount": 19,
       "latest": [
         {
           "date": "Nov 23",
@@ -3853,8 +4252,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 215.0,
           "targetPrice": 168.0,
-          "upsidePercent": 5.2,
-          "raw": "23 nov UBS sänker Tele2 köp → neutral 215 → 168 kronor 5.2%"
+          "upsidePercent": 3.8,
+          "raw": "23 nov UBS sänker Tele2 köp → neutral 215 → 168 kronor 3.8%"
         },
         {
           "date": "Oct 30",
@@ -3863,8 +4262,8 @@
           "rating": "Overweight",
           "previousTargetPrice": 204.0,
           "targetPrice": 194.0,
-          "upsidePercent": 21.4,
-          "raw": "30 okt JP Morgan sänker Tele2 övervikt 204 → 194 kronor 21.4%"
+          "upsidePercent": 19.9,
+          "raw": "30 okt JP Morgan sänker Tele2 övervikt 204 → 194 kronor 19.9%"
         },
         {
           "date": "Oct 21",
@@ -3873,8 +4272,8 @@
           "rating": "Buy",
           "previousTargetPrice": 178.0,
           "targetPrice": 180.0,
-          "upsidePercent": 12.7,
-          "raw": "21 okt Danske Bank höjer Tele2 köp 178 → 180 kronor 12.7%"
+          "upsidePercent": 11.2,
+          "raw": "21 okt Danske Bank höjer Tele2 köp 178 → 180 kronor 11.2%"
         },
         {
           "date": "Oct 21",
@@ -3883,8 +4282,8 @@
           "rating": "Buy",
           "previousTargetPrice": 195.0,
           "targetPrice": 183.0,
-          "upsidePercent": 14.6,
-          "raw": "21 okt Kepler Cheuvreux sänker Tele2 köp 195 → 183 kronor 14.6%"
+          "upsidePercent": 13.1,
+          "raw": "21 okt Kepler Cheuvreux sänker Tele2 köp 195 → 183 kronor 13.1%"
         },
         {
           "date": "Oct 21",
@@ -3893,8 +4292,8 @@
           "rating": "Sell",
           "previousTargetPrice": 148.0,
           "targetPrice": 144.0,
-          "upsidePercent": -9.9,
-          "raw": "21 okt Handelsbanken sänker Tele2 sälj 148 → 144 kronor -9.9%"
+          "upsidePercent": -11.0,
+          "raw": "21 okt Handelsbanken sänker Tele2 sälj 148 → 144 kronor -11.0%"
         },
         {
           "date": "Oct 21",
@@ -3903,8 +4302,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 180.0,
           "targetPrice": 177.0,
-          "upsidePercent": 10.8,
-          "raw": "21 okt BNP Paribas sänker Tele2 neutral 180 → 177 kronor 10.8%"
+          "upsidePercent": 9.4,
+          "raw": "21 okt BNP Paribas sänker Tele2 neutral 180 → 177 kronor 9.4%"
         },
         {
           "date": "Oct 21",
@@ -3913,8 +4312,8 @@
           "rating": "Buy",
           "previousTargetPrice": 215.0,
           "targetPrice": 210.0,
-          "upsidePercent": 31.5,
-          "raw": "21 okt Goldman Sachs sänker Tele2 köp 215 → 210 kronor 31.5%"
+          "upsidePercent": 29.7,
+          "raw": "21 okt Goldman Sachs sänker Tele2 köp 215 → 210 kronor 29.7%"
         },
         {
           "date": "Oct 20",
@@ -3923,8 +4322,8 @@
           "rating": "Overweight",
           "previousTargetPrice": 200.0,
           "targetPrice": 185.0,
-          "upsidePercent": 15.8,
-          "raw": "20 okt Barclays sänker Tele2 övervikt 200 → 185 kronor 15.8%"
+          "upsidePercent": 14.3,
+          "raw": "20 okt Barclays sänker Tele2 övervikt 200 → 185 kronor 14.3%"
         },
         {
           "date": "Oct 15",
@@ -3933,8 +4332,8 @@
           "rating": "Hold",
           "previousTargetPrice": 144.0,
           "targetPrice": 148.0,
-          "upsidePercent": -7.4,
-          "raw": "15 okt Deutsche Bank höjer Tele2 behåll 144 → 148 kronor -7.4%"
+          "upsidePercent": -8.6,
+          "raw": "15 okt Deutsche Bank höjer Tele2 behåll 144 → 148 kronor -8.6%"
         },
         {
           "date": "Oct 1",
@@ -3943,8 +4342,8 @@
           "rating": "Hold",
           "previousTargetPrice": 146.0,
           "targetPrice": 140.0,
-          "upsidePercent": -12.4,
-          "raw": "01 okt Berenberg sänker Tele2 behåll → sälj 146 → 140 kronor -12.4%"
+          "upsidePercent": -13.5,
+          "raw": "01 okt Berenberg sänker Tele2 behåll → sälj 146 → 140 kronor -13.5%"
         },
         {
           "date": "Sep 25",
@@ -3953,8 +4352,8 @@
           "rating": "Market Perform",
           "previousTargetPrice": null,
           "targetPrice": 166.0,
-          "upsidePercent": 3.9,
-          "raw": "25 sep Bernstein sänker Tele2 outperform → market perform 166 kronor 3.9%"
+          "upsidePercent": 2.6,
+          "raw": "25 sep Bernstein sänker Tele2 outperform → market perform 166 kronor 2.6%"
         },
         {
           "date": "Aug 19",
@@ -3963,8 +4362,8 @@
           "rating": "Neutral",
           "previousTargetPrice": 185.0,
           "targetPrice": 170.0,
-          "upsidePercent": 6.4,
-          "raw": "19 aug Citigroup sänker Tele2 neutral 185 → 170 kronor 6.4%"
+          "upsidePercent": 5.0,
+          "raw": "19 aug Citigroup sänker Tele2 neutral 185 → 170 kronor 5.0%"
         },
         {
           "date": "Jul 17",
@@ -3973,8 +4372,8 @@
           "rating": "Hold",
           "previousTargetPrice": 173.0,
           "targetPrice": 159.0,
-          "upsidePercent": -0.5,
-          "raw": "17 jul SEB sänker Tele2 behåll 173 → 159 kronor -0.5%"
+          "upsidePercent": -1.8,
+          "raw": "17 jul SEB sänker Tele2 behåll 173 → 159 kronor -1.8%"
         },
         {
           "date": "Jul 6",
@@ -3983,8 +4382,8 @@
           "rating": "Hold",
           "previousTargetPrice": 182.0,
           "targetPrice": 180.0,
-          "upsidePercent": 12.7,
-          "raw": "06 jul DNB Carnegie sänker Tele2 behåll 182 → 180 kronor 12.7%"
+          "upsidePercent": 11.2,
+          "raw": "06 jul DNB Carnegie sänker Tele2 behåll 182 → 180 kronor 11.2%"
         },
         {
           "date": "Apr 23",
@@ -3993,8 +4392,8 @@
           "rating": "Equal Weight",
           "previousTargetPrice": 155.0,
           "targetPrice": 165.0,
-          "upsidePercent": 3.3,
-          "raw": "23 apr Morgan Stanley höjer Tele2 jämvikt 155 → 165 kronor 3.3%"
+          "upsidePercent": 1.9,
+          "raw": "23 apr Morgan Stanley höjer Tele2 jämvikt 155 → 165 kronor 1.9%"
         },
         {
           "date": "Apr 16",
@@ -4003,11 +4402,11 @@
           "rating": "Hold",
           "previousTargetPrice": 180.0,
           "targetPrice": 195.0,
-          "upsidePercent": 22.1,
-          "raw": "16 apr ABG Sundal Collier sänker Tele2 köp → behåll 180 → 195 kronor 22.1%"
+          "upsidePercent": 20.5,
+          "raw": "16 apr ABG Sundal Collier sänker Tele2 köp → behåll 180 → 195 kronor 20.5%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:45.721494+00:00",
+      "dataUpdatedAt": "2026-12-07T17:12:19.315680+00:00",
       "errors": []
     },
     {
@@ -4019,19 +4418,19 @@
       "sourceUrl": "https://www.borskollen.se/aktie/telia-company/riktkurs",
       "slug": "telia-company",
       "targetPrice": 53.04,
-      "upsidePercent": 5.0,
+      "upsidePercent": 4.0,
       "consensus": "Buy",
       "targetCount": 22,
       "latest": [
         {
-          "date": "Yesterday",
+          "date": "Dec 3",
           "analyst": "Barclays",
           "action": "Increasing",
           "rating": "Overweight",
           "previousTargetPrice": 53.0,
           "targetPrice": 55.0,
-          "upsidePercent": 9.1,
-          "raw": "Igår Barclays höjer Telia Company övervikt 53 → 55 kronor 9.1%"
+          "upsidePercent": 7.6,
+          "raw": "03 dec Barclays höjer Telia Company övervikt 53 → 55 kronor 7.6%"
         },
         {
           "date": "Dec 1",
@@ -4040,8 +4439,8 @@
           "rating": "Buy",
           "previousTargetPrice": null,
           "targetPrice": 59.0,
-          "upsidePercent": 17.0,
-          "raw": "01 dec SB1 Markets inleder Telia Company köp 59 kronor 17.0%"
+          "upsidePercent": 15.4,
+          "raw": "01 dec SB1 Markets inleder Telia Company köp 59 kronor 15.4%"
         },
         {
           "date": "Nov 27",
@@ -4050,8 +4449,8 @@
           "rating": "Equal Weight",
           "previousTargetPrice": 45.0,
           "targetPrice": 50.0,
-          "upsidePercent": -0.8,
-          "raw": "27 nov Morgan Stanley höjer Telia Company jämvikt 45 → 50 kronor -0.8%"
+          "upsidePercent": -2.2,
+          "raw": "27 nov Morgan Stanley höjer Telia Company jämvikt 45 → 50 kronor -2.2%"
         },
         {
           "date": "Nov 26",
@@ -4060,8 +4459,8 @@
           "rating": "Buy",
           "previousTargetPrice": 50.0,
           "targetPrice": 55.5,
-          "upsidePercent": 10.1,
-          "raw": "26 nov Deutsche Bank höjer Telia Company köp 50 → 55.5 kronor 10.1%"
+          "upsidePercent": 8.6,
+          "raw": "26 nov Deutsche Bank höjer Telia Company köp 50 → 55.5 kronor 8.6%"
         },
         {
           "date": "Nov 26",
@@ -4070,8 +4469,8 @@
           "rating": "Overweight",
           "previousTargetPrice": 54.0,
           "targetPrice": 58.0,
-          "upsidePercent": 15.0,
-          "raw": "26 nov JP Morgan höjer Telia Company övervikt 54 → 58 kronor 15.0%"
+          "upsidePercent": 13.5,
+          "raw": "26 nov JP Morgan höjer Telia Company övervikt 54 → 58 kronor 13.5%"
         },
         {
           "date": "Nov 23",
@@ -4080,11 +4479,11 @@
           "rating": "Neutral",
           "previousTargetPrice": 51.0,
           "targetPrice": 56.0,
-          "upsidePercent": 11.1,
-          "raw": "23 nov UBS höjer Telia Company neutral → köp 51 → 56 kronor 11.1%"
+          "upsidePercent": 9.5,
+          "raw": "23 nov UBS höjer Telia Company neutral → köp 51 → 56 kronor 9.5%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:46.657487+00:00",
+      "dataUpdatedAt": "2026-12-07T17:12:21.905954+00:00",
       "errors": []
     },
     {
@@ -4095,213 +4494,33 @@
       "source": "Börskollen",
       "sourceUrl": "https://www.borskollen.se/aktie/volvo/riktkurs",
       "slug": "volvo",
-      "targetPrice": 351.4,
-      "upsidePercent": 2.0,
-      "consensus": "Neutral",
+      "targetPrice": 361.73,
+      "upsidePercent": 5.0,
+      "consensus": "Buy",
       "targetCount": 25,
       "latest": [
         {
-          "date": "Dec 1",
-          "analyst": "Bank of America",
-          "action": "Decreasing",
-          "rating": "Neutral",
-          "previousTargetPrice": 380.0,
-          "targetPrice": 349.0,
-          "upsidePercent": 1.6,
-          "raw": "01 dec Bank of America sänker Volvo köp → neutral 04 nov Goldman Sachs sänker Volvo köp 380 → 349 kronor 1.6%"
-        },
-        {
-          "date": "Nov 2",
-          "analyst": "Citigroup",
-          "action": "Decreasing",
-          "rating": "Neutral",
-          "previousTargetPrice": 376.0,
-          "targetPrice": 318.0,
-          "upsidePercent": -7.4,
-          "raw": "02 nov Citigroup sänker Volvo köp → neutral 376 → 318 kronor -7.4%"
-        },
-        {
-          "date": "Oct 26",
-          "analyst": "BNP Paribas",
-          "action": "Decreasing",
-          "rating": "Neutral",
-          "previousTargetPrice": 302.0,
-          "targetPrice": 296.0,
-          "upsidePercent": -13.8,
-          "raw": "26 okt BNP Paribas sänker Volvo neutral 302 → 296 kronor -13.8%"
-        },
-        {
-          "date": "Oct 26",
-          "analyst": "Kepler Cheuvreux",
-          "action": "Decreasing",
-          "rating": "Hold",
-          "previousTargetPrice": 365.0,
-          "targetPrice": 330.0,
-          "upsidePercent": -3.9,
-          "raw": "26 okt Kepler Cheuvreux sänker Volvo behåll 365 → 330 kronor -3.9%"
-        },
-        {
-          "date": "Oct 26",
-          "analyst": "Oddo",
-          "action": "Increasing",
-          "rating": "Neutral",
-          "previousTargetPrice": 300.0,
-          "targetPrice": 310.0,
-          "upsidePercent": -9.8,
-          "raw": "26 okt Oddo höjer Volvo neutral 300 → 310 kronor -9.8%"
-        },
-        {
-          "date": "Oct 26",
-          "analyst": "DNB Carnegie",
-          "action": "Decreasing",
-          "rating": "Sell",
-          "previousTargetPrice": 290.0,
-          "targetPrice": 285.0,
-          "upsidePercent": -17.0,
-          "raw": "26 okt DNB Carnegie sänker Volvo sälj 290 → 285 kronor -17.0%"
-        },
-        {
-          "date": "Oct 26",
+          "date": "Today",
           "analyst": "Deutsche Bank",
-          "action": "Decreasing",
+          "action": "Increasing",
           "rating": "Hold",
-          "previousTargetPrice": 337.0,
-          "targetPrice": 336.0,
-          "upsidePercent": -2.2,
-          "raw": "26 okt Deutsche Bank sänker Volvo behåll 337 → 336 kronor -2.2%"
+          "previousTargetPrice": 336.0,
+          "targetPrice": 380.0,
+          "upsidePercent": 10.0,
+          "raw": "Idag Deutsche Bank höjer Volvo behåll 336 → 380 kronor 10.0%"
         },
         {
-          "date": "Oct 26",
-          "analyst": "Pareto Securities",
-          "action": "Decreasing",
-          "rating": "Buy",
-          "previousTargetPrice": 400.0,
-          "targetPrice": 385.0,
-          "upsidePercent": 12.1,
-          "raw": "26 okt Pareto Securities sänker Volvo köp 400 → 385 kronor 12.1%"
-        },
-        {
-          "date": "Oct 8",
-          "analyst": "Nordea",
-          "action": "Decreasing",
-          "rating": "Buy",
-          "previousTargetPrice": 395.0,
-          "targetPrice": 385.0,
-          "upsidePercent": 12.1,
-          "raw": "08 okt Nordea sänker Volvo köp 395 → 385 kronor 12.1%"
-        },
-        {
-          "date": "Oct 8",
-          "analyst": "UBS",
+          "date": "Dec 4",
+          "analyst": "BNP Paribas",
           "action": "Increasing",
-          "rating": "Buy",
-          "previousTargetPrice": 395.0,
-          "targetPrice": 398.0,
-          "upsidePercent": 15.9,
-          "raw": "08 okt UBS höjer Volvo köp 395 → 398 kronor 15.9%"
-        },
-        {
-          "date": "Oct 5",
-          "analyst": "Oxcap",
-          "action": "Initiates",
-          "rating": "Equal Weight",
+          "rating": "Outperform",
           "previousTargetPrice": null,
-          "targetPrice": 350.0,
-          "upsidePercent": 1.9,
-          "raw": "05 okt Oxcap inleder Volvo jämvikt 350 kronor 1.9%"
-        },
-        {
-          "date": "Sep 29",
-          "analyst": "Danske Bank",
-          "action": "Increasing",
-          "rating": "Buy",
-          "previousTargetPrice": 388.5,
-          "targetPrice": 404.0,
-          "upsidePercent": 17.6,
-          "raw": "29 sep Danske Bank höjer Volvo köp 388.5 → 404 kronor 17.6%"
-        },
-        {
-          "date": "Sep 15",
-          "analyst": "Jefferies",
-          "action": "Increasing",
-          "rating": "Buy",
-          "previousTargetPrice": 365.0,
-          "targetPrice": 370.0,
-          "upsidePercent": 7.7,
-          "raw": "15 sep Jefferies höjer Volvo köp 365 → 370 kronor 7.7%"
-        },
-        {
-          "date": "Sep 4",
-          "analyst": "Morgan Stanley",
-          "action": "Increasing",
-          "rating": "Equal Weight",
-          "previousTargetPrice": 342.0,
-          "targetPrice": 355.0,
-          "upsidePercent": 3.3,
-          "raw": "04 sep Morgan Stanley höjer Volvo jämvikt 342 → 355 kronor 3.3%"
-        },
-        {
-          "date": "Aug 28",
-          "analyst": "SEB",
-          "action": "Increasing",
-          "rating": "Buy",
-          "previousTargetPrice": 365.0,
-          "targetPrice": 400.0,
-          "upsidePercent": 16.4,
-          "raw": "28 aug SEB höjer Volvo köp 365 → 400 kronor 16.4%"
-        },
-        {
-          "date": "Jul 29",
-          "analyst": "Barclays",
-          "action": "Increasing",
-          "rating": "Underweight",
-          "previousTargetPrice": 290.0,
-          "targetPrice": 300.0,
-          "upsidePercent": -12.7,
-          "raw": "29 jul Barclays höjer Volvo undervikt 290 → 300 kronor -12.7%"
-        },
-        {
-          "date": "Jul 28",
-          "analyst": "Intesa Sanpaolo",
-          "action": "Initiates",
-          "rating": "Buy",
-          "previousTargetPrice": null,
-          "targetPrice": 450.0,
-          "upsidePercent": 31.0,
-          "raw": "28 jul Intesa Sanpaolo inleder Volvo köp 450 kronor 31.0%"
-        },
-        {
-          "date": "Jul 20",
-          "analyst": "SB1 Markets",
-          "action": "Increasing",
-          "rating": "Buy",
-          "previousTargetPrice": 385.0,
-          "targetPrice": 390.0,
-          "upsidePercent": 13.5,
-          "raw": "20 jul SB1 Markets höjer Volvo köp 385 → 390 kronor 13.5%"
-        },
-        {
-          "date": "Jul 20",
-          "analyst": "Handelsbanken",
-          "action": "Increasing",
-          "rating": "Buy",
-          "previousTargetPrice": 380.0,
-          "targetPrice": 390.0,
-          "upsidePercent": 13.5,
-          "raw": "20 jul Handelsbanken höjer Volvo köp 380 → 390 kronor 13.5%"
-        },
-        {
-          "date": "Jun 25",
-          "analyst": "Bernstein",
-          "action": "Increasing",
-          "rating": "Market Perform",
-          "previousTargetPrice": 290.0,
-          "targetPrice": 320.0,
-          "upsidePercent": -6.8,
-          "raw": "25 jun Bernstein höjer Volvo market perform 290 → 320 kronor -6.8%"
+          "targetPrice": 407.0,
+          "upsidePercent": 17.9,
+          "raw": "04 dec BNP Paribas höjer Volvo neutral → outperform 407 kronor 17.9%"
         }
       ],
-      "dataUpdatedAt": "2026-12-04T06:01:47.624456+00:00",
+      "dataUpdatedAt": "2026-12-07T17:12:23.871768+00:00",
       "errors": []
     }
   ]
