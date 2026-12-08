@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:27:04.613971+00:00",
+  "updatedAt": "2026-12-08T05:19:54.820554+00:00",
   "baseCurrency": "SEK",
   "sourceName": "Sveriges Riksbank",
   "sourceUrl": "https://www.riksbank.se/en-gb/statistics/interest-rates-and-exchange-rates/",
@@ -7,14 +7,14 @@
   "usage": "Indicative reference rates for dashboard translation, not transaction pricing",
   "rates": {
     "USD": {
-      "rateToSek": 10.40274,
-      "date": "2026-12-04",
+      "rateToSek": 10.32121,
+      "date": "2026-12-07",
       "seriesId": "sekusdpmi",
       "apiUrl": "https://api.riksbank.se/swea/v1/Observations/Latest/sekusdpmi"
     },
     "EUR": {
-      "rateToSek": 11.236,
-      "date": "2026-12-04",
+      "rateToSek": 11.214,
+      "date": "2026-12-07",
       "seriesId": "sekeurpmi",
       "apiUrl": "https://api.riksbank.se/swea/v1/Observations/Latest/sekeurpmi"
     }
