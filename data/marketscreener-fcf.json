@@ -1,11 +1,15 @@
 {
-  "updatedAt": "2026-12-14T21:24:06.878247+00:00",
+  "updatedAt": "2026-12-21T12:13:42.177925+00:00",
   "source": "MarketScreener (financials page) via Firecrawl",
   "currencyPolicy": "FCF and EPS values stay in the company's official reporting currency; the dashboard converts SEK display equivalents with a dated Sveriges Riksbank rate",
   "consensusFcfCagrPolicy": "CAGR from the first forecast FCF to the third forecast FCF over two fiscal-year intervals",
   "consensusEpsPolicy": "Three published annual EPS estimates in official reporting currency per share; their CAGR may extend years four and five in the P/E model",
-  "count": 29,
+  "count": 28,
   "failures": [
+    {
+      "ticker": "EPI-A.ST",
+      "error": "no markdown in response: {'success': True, 'data': {'markdown': '', 'metadata': {'scrapeId': '01a2987f-e1ce-743d-8ce4-00e4614b76d6', 'sourceURL': 'https://www.marketscreener.com/quote/stock/EPIROC-AB-44292455/finances/', 'url"
+    },
     {
       "ticker": "INDU-C.ST",
       "error": "neither free cash flow nor EPS row was found"
@@ -16,7 +20,7 @@
       "ticker": "ABB.ST",
       "id": "abb-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/ABB-LTD-8943400/finances/",
-      "retrievedAt": "2026-12-14T21:17:57.543567+00:00",
+      "retrievedAt": "2026-12-21T12:05:29.359825+00:00",
       "currency": "USD",
       "reportedCurrency": "USD",
       "displayCurrency": "SEK",
@@ -53,15 +57,15 @@
       "fcfForecast": [
         {
           "year": 2026,
-          "fcf": 4831.0
+          "fcf": 4874.0
         },
         {
           "year": 2027,
-          "fcf": 5677.0
+          "fcf": 5626.0
         },
         {
           "year": 2028,
-          "fcf": 6702.0
+          "fcf": 6591.0
         }
       ],
       "historyYoy": [
@@ -89,23 +93,23 @@
       "forecastYoy": [
         {
           "year": 2026,
-          "fcf": 4831.0,
-          "growth": 0.058038
+          "fcf": 4874.0,
+          "growth": 0.067455
         },
         {
           "year": 2027,
-          "fcf": 5677.0,
-          "growth": 0.175119
+          "fcf": 5626.0,
+          "growth": 0.154288
         },
         {
           "year": 2028,
-          "fcf": 6702.0,
-          "growth": 0.180553
+          "fcf": 6591.0,
+          "growth": 0.171525
         }
       ],
       "historicalFcfCagr": 0.161356,
       "historicalFcfCagrYears": 4,
-      "consensusFcfCagr": 0.177833,
+      "consensusFcfCagr": 0.162875,
       "consensusYears": [
         2026,
         2027,
@@ -136,18 +140,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 3.567
+          "eps": 3.527
         },
         {
           "year": 2027,
-          "eps": 3.712
+          "eps": 3.695
         },
         {
           "year": 2028,
-          "eps": 4.131
+          "eps": 4.104
         }
       ],
-      "consensusEpsCagr": 0.076158,
+      "consensusEpsCagr": 0.078701,
       "consensusEpsYears": [
         2026,
         2027,
@@ -158,7 +162,7 @@
       "ticker": "ADDT-B.ST",
       "id": "addt-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/ADDTECH-AB-15223809/finances/",
-      "retrievedAt": "2026-12-14T21:18:08.125241+00:00",
+      "retrievedAt": "2026-12-21T12:05:45.893905+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -300,7 +304,7 @@
       "ticker": "ALFA.ST",
       "id": "alfa-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/ALFA-LAVAL-AB-6494532/finances/",
-      "retrievedAt": "2026-12-14T21:18:20.820470+00:00",
+      "retrievedAt": "2026-12-21T12:06:00.382374+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -420,18 +424,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 21.38
+          "eps": 21.4
         },
         {
           "year": 2027,
-          "eps": 25.57
+          "eps": 25.62
         },
         {
           "year": 2028,
-          "eps": 28.48
+          "eps": 28.59
         }
       ],
-      "consensusEpsCagr": 0.15416,
+      "consensusEpsCagr": 0.155847,
       "consensusEpsYears": [
         2026,
         2027,
@@ -442,7 +446,7 @@
       "ticker": "ASSA-B.ST",
       "id": "assa-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/ASSA-ABLOY-AB-22363198/finances/",
-      "retrievedAt": "2026-12-14T21:18:35.433993+00:00",
+      "retrievedAt": "2026-12-21T12:06:17.793352+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -479,15 +483,15 @@
       "fcfForecast": [
         {
           "year": 2026,
-          "fcf": 20543.0
+          "fcf": 20386.0
         },
         {
           "year": 2027,
-          "fcf": 20459.0
+          "fcf": 20153.0
         },
         {
           "year": 2028,
-          "fcf": 23271.0
+          "fcf": 23561.0
         }
       ],
       "historyYoy": [
@@ -515,23 +519,23 @@
       "forecastYoy": [
         {
           "year": 2026,
-          "fcf": 20543.0,
-          "growth": 0.0919
+          "fcf": 20386.0,
+          "growth": 0.083555
         },
         {
           "year": 2027,
-          "fcf": 20459.0,
-          "growth": -0.004089
+          "fcf": 20153.0,
+          "growth": -0.011429
         },
         {
           "year": 2028,
-          "fcf": 23271.0,
-          "growth": 0.137446
+          "fcf": 23561.0,
+          "growth": 0.169106
         }
       ],
       "historicalFcfCagr": 0.148136,
       "historicalFcfCagrYears": 4,
-      "consensusFcfCagr": 0.064328,
+      "consensusFcfCagr": 0.075055,
       "consensusYears": [
         2026,
         2027,
@@ -562,18 +566,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 15.62
+          "eps": 15.47
         },
         {
           "year": 2027,
-          "eps": 18.08
+          "eps": 18.2
         },
         {
           "year": 2028,
-          "eps": 19.7
+          "eps": 19.91
         }
       ],
-      "consensusEpsCagr": 0.123033,
+      "consensusEpsCagr": 0.134463,
       "consensusEpsYears": [
         2026,
         2027,
@@ -584,7 +588,7 @@
       "ticker": "AZN.ST",
       "id": "azn-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/ASTRAZENECA-PLC-9065830/finances/",
-      "retrievedAt": "2026-12-14T21:18:48.054685+00:00",
+      "retrievedAt": "2026-12-21T12:06:42.884795+00:00",
       "currency": "USD",
       "reportedCurrency": "USD",
       "displayCurrency": "SEK",
@@ -726,7 +730,7 @@
       "ticker": "ATCO-A.ST",
       "id": "atco-a-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/ATLAS-COPCO-AB-43306890/finances/",
-      "retrievedAt": "2026-12-14T21:19:00.526629+00:00",
+      "retrievedAt": "2026-12-21T12:06:56.392502+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -868,7 +872,7 @@
       "ticker": "BOL.ST",
       "id": "bol-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/BOLIDEN-AB-58808448/finances/",
-      "retrievedAt": "2026-12-14T21:19:12.905106+00:00",
+      "retrievedAt": "2026-12-21T12:07:20.330202+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -988,160 +992,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 45.53
+          "eps": 44.56
         },
         {
           "year": 2027,
-          "eps": 51.08
+          "eps": 49.58
         },
         {
           "year": 2028,
-          "eps": 60.53
+          "eps": 60.16
         }
       ],
-      "consensusEpsCagr": 0.153019,
-      "consensusEpsYears": [
-        2026,
-        2027,
-        2028
-      ]
-    },
-    "epi-a-st": {
-      "ticker": "EPI-A.ST",
-      "id": "epi-a-st",
-      "sourceUrl": "https://www.marketscreener.com/quote/stock/EPIROC-AB-44292455/finances/",
-      "retrievedAt": "2026-12-14T21:19:24.469143+00:00",
-      "currency": "SEK",
-      "reportedCurrency": "SEK",
-      "displayCurrency": "SEK",
-      "currencyEvidence": {
-        "method": "Official company report currency cross-check",
-        "sourceName": "Epiroc Q2 2026 interim report",
-        "sourceUrl": "https://www.epirocgroup.com/content/dam/epiroc/corporate/documents/quarterly-results-presentations-/2026-q2/Epiroc%20Interim%20Report%20Q2%202026.pdf",
-        "marketScreenerDetectedCurrency": null,
-        "marketScreenerDetectedEpsCurrency": null
-      },
-      "unit": "million",
-      "fcfHistory": [
-        {
-          "year": 2021,
-          "fcf": 6681.0
-        },
-        {
-          "year": 2022,
-          "fcf": 4544.0
-        },
-        {
-          "year": 2023,
-          "fcf": 5456.0
-        },
-        {
-          "year": 2024,
-          "fcf": 8604.0
-        },
-        {
-          "year": 2025,
-          "fcf": 8680.0
-        }
-      ],
-      "fcfForecast": [
-        {
-          "year": 2026,
-          "fcf": 7028.0
-        },
-        {
-          "year": 2027,
-          "fcf": 11174.0
-        },
-        {
-          "year": 2028,
-          "fcf": 12183.0
-        }
-      ],
-      "historyYoy": [
-        {
-          "year": 2022,
-          "fcf": 4544.0,
-          "growth": -0.319862
-        },
-        {
-          "year": 2023,
-          "fcf": 5456.0,
-          "growth": 0.200704
-        },
-        {
-          "year": 2024,
-          "fcf": 8604.0,
-          "growth": 0.576979
-        },
-        {
-          "year": 2025,
-          "fcf": 8680.0,
-          "growth": 0.008833
-        }
-      ],
-      "forecastYoy": [
-        {
-          "year": 2026,
-          "fcf": 7028.0,
-          "growth": -0.190323
-        },
-        {
-          "year": 2027,
-          "fcf": 11174.0,
-          "growth": 0.589926
-        },
-        {
-          "year": 2028,
-          "fcf": 12183.0,
-          "growth": 0.090299
-        }
-      ],
-      "historicalFcfCagr": 0.067627,
-      "historicalFcfCagrYears": 4,
-      "consensusFcfCagr": 0.316622,
-      "consensusYears": [
-        2026,
-        2027,
-        2028
-      ],
-      "epsHistory": [
-        {
-          "year": 2021,
-          "eps": 5.84
-        },
-        {
-          "year": 2022,
-          "eps": 6.95
-        },
-        {
-          "year": 2023,
-          "eps": 7.81
-        },
-        {
-          "year": 2024,
-          "eps": 7.23
-        },
-        {
-          "year": 2025,
-          "eps": 7.11
-        }
-      ],
-      "epsForecast": [
-        {
-          "year": 2026,
-          "eps": 8.137
-        },
-        {
-          "year": 2027,
-          "eps": 9.994
-        },
-        {
-          "year": 2028,
-          "eps": 11.06
-        }
-      ],
-      "consensusEpsCagr": 0.165857,
+      "consensusEpsCagr": 0.161934,
       "consensusEpsYears": [
         2026,
         2027,
@@ -1152,7 +1014,7 @@
       "ticker": "EQT.ST",
       "id": "eqt-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/EQT-AB-66480635/finances/",
-      "retrievedAt": "2026-12-14T21:19:35.632006+00:00",
+      "retrievedAt": "2026-12-21T12:07:35.667547+00:00",
       "currency": "EUR",
       "reportedCurrency": "EUR",
       "displayCurrency": "SEK",
@@ -1294,7 +1156,7 @@
       "ticker": "ERIC-B.ST",
       "id": "eric-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/ERICSSON-6494918/finances/",
-      "retrievedAt": "2026-12-14T21:19:46.992535+00:00",
+      "retrievedAt": "2026-12-21T12:07:51.458975+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -1436,7 +1298,7 @@
       "ticker": "ESSITY-B.ST",
       "id": "essity-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/ESSITY-AB-35897701/finances/",
-      "retrievedAt": "2026-12-14T21:19:58.041583+00:00",
+      "retrievedAt": "2026-12-21T12:08:04.829256+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -1473,15 +1335,15 @@
       "fcfForecast": [
         {
           "year": 2026,
-          "fcf": 9717.0
+          "fcf": 9969.0
         },
         {
           "year": 2027,
-          "fcf": 10721.0
+          "fcf": 10746.0
         },
         {
           "year": 2028,
-          "fcf": 11582.0
+          "fcf": 11934.0
         }
       ],
       "historyYoy": [
@@ -1509,23 +1371,23 @@
       "forecastYoy": [
         {
           "year": 2026,
-          "fcf": 9717.0,
-          "growth": 0.161071
+          "fcf": 9969.0,
+          "growth": 0.191182
         },
         {
           "year": 2027,
-          "fcf": 10721.0,
-          "growth": 0.103324
+          "fcf": 10746.0,
+          "growth": 0.077942
         },
         {
           "year": 2028,
-          "fcf": 11582.0,
-          "growth": 0.08031
+          "fcf": 11934.0,
+          "growth": 0.110553
         }
       ],
       "historicalFcfCagr": 0.034437,
       "historicalFcfCagrYears": 4,
-      "consensusFcfCagr": 0.091756,
+      "consensusFcfCagr": 0.094126,
       "consensusYears": [
         2026,
         2027,
@@ -1556,18 +1418,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 16.35
+          "eps": 16.25
         },
         {
           "year": 2027,
-          "eps": 19.06
+          "eps": 19.12
         },
         {
           "year": 2028,
-          "eps": 20.92
+          "eps": 21.0
         }
       ],
-      "consensusEpsCagr": 0.131155,
+      "consensusEpsCagr": 0.136797,
       "consensusEpsYears": [
         2026,
         2027,
@@ -1578,7 +1440,7 @@
       "ticker": "EVO.ST",
       "id": "evo-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/EVOLUTION-AB-58808466/finances/",
-      "retrievedAt": "2026-12-14T21:20:08.725328+00:00",
+      "retrievedAt": "2026-12-21T12:08:16.699066+00:00",
       "currency": "EUR",
       "reportedCurrency": "EUR",
       "displayCurrency": "SEK",
@@ -1698,18 +1560,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 5.312
+          "eps": 5.319
         },
         {
           "year": 2027,
-          "eps": 6.022
+          "eps": 6.052
         },
         {
           "year": 2028,
-          "eps": 6.6
+          "eps": 6.625
         }
       ],
-      "consensusEpsCagr": 0.114661,
+      "consensusEpsCagr": 0.116035,
       "consensusEpsYears": [
         2026,
         2027,
@@ -1720,7 +1582,7 @@
       "ticker": "SHB-A.ST",
       "id": "shb-a-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/SVENSKA-HANDELSBANKEN-AB-22252916/finances/",
-      "retrievedAt": "2026-12-14T21:20:24.942726+00:00",
+      "retrievedAt": "2026-12-21T12:08:27.487638+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -1765,18 +1627,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 11.56
+          "eps": 11.57
         },
         {
           "year": 2027,
-          "eps": 12.4
+          "eps": 12.36
         },
         {
           "year": 2028,
-          "eps": 12.93
+          "eps": 12.87
         }
       ],
-      "consensusEpsCagr": 0.057597,
+      "consensusEpsCagr": 0.054685,
       "consensusEpsYears": [
         2026,
         2027,
@@ -1787,7 +1649,7 @@
       "ticker": "HM-B.ST",
       "id": "hm-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/HENNES-MAURITZ-AB-6491104/finances/",
-      "retrievedAt": "2026-12-14T21:20:54.485716+00:00",
+      "retrievedAt": "2026-12-21T12:08:43.762418+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -1929,7 +1791,7 @@
       "ticker": "HEXA-B.ST",
       "id": "hexa-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/HEXAGON-AB-6491358/finances/",
-      "retrievedAt": "2026-12-14T21:21:11.637555+00:00",
+      "retrievedAt": "2026-12-21T12:09:01.133262+00:00",
       "currency": "EUR",
       "reportedCurrency": "EUR",
       "displayCurrency": "SEK",
@@ -1966,7 +1828,7 @@
       "fcfForecast": [
         {
           "year": 2026,
-          "fcf": 669.0
+          "fcf": 669.3
         },
         {
           "year": 2027,
@@ -1974,7 +1836,7 @@
         },
         {
           "year": 2028,
-          "fcf": 921.8
+          "fcf": 921.0
         }
       ],
       "historyYoy": [
@@ -2002,23 +1864,23 @@
       "forecastYoy": [
         {
           "year": 2026,
-          "fcf": 669.0,
-          "growth": -0.350485
+          "fcf": 669.3,
+          "growth": -0.350194
         },
         {
           "year": 2027,
           "fcf": 779.9,
-          "growth": 0.16577
+          "growth": 0.165247
         },
         {
           "year": 2028,
-          "fcf": 921.8,
-          "growth": 0.181946
+          "fcf": 921.0,
+          "growth": 0.180921
         }
       ],
       "historicalFcfCagr": 0.02531,
       "historicalFcfCagrYears": 4,
-      "consensusFcfCagr": 0.17383,
+      "consensusFcfCagr": 0.173058,
       "consensusYears": [
         2026,
         2027,
@@ -2053,14 +1915,14 @@
         },
         {
           "year": 2027,
-          "eps": 0.328
+          "eps": 0.326
         },
         {
           "year": 2028,
-          "eps": 0.3659
+          "eps": 0.365
         }
       ],
-      "consensusEpsCagr": -0.355873,
+      "consensusEpsCagr": -0.356666,
       "consensusEpsYears": [
         2026,
         2027,
@@ -2071,7 +1933,7 @@
       "ticker": "INVE-B.ST",
       "id": "inve-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/INVESTOR-AB-6491105/finances/",
-      "retrievedAt": "2026-12-14T21:21:38.096999+00:00",
+      "retrievedAt": "2026-12-21T12:09:36.689173+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -2166,7 +2028,7 @@
       "ticker": "LIFCO-B.ST",
       "id": "lifco-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/LIFCO-AB-20957320/finances/",
-      "retrievedAt": "2026-12-14T21:21:50.736153+00:00",
+      "retrievedAt": "2026-12-21T12:09:52.562707+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -2207,11 +2069,11 @@
         },
         {
           "year": 2027,
-          "fcf": 5466.0
+          "fcf": 5485.0
         },
         {
           "year": 2028,
-          "fcf": 5925.0
+          "fcf": 6002.0
         }
       ],
       "historyYoy": [
@@ -2244,18 +2106,18 @@
         },
         {
           "year": 2027,
-          "fcf": 5466.0,
-          "growth": 0.098473
+          "fcf": 5485.0,
+          "growth": 0.102291
         },
         {
           "year": 2028,
-          "fcf": 5925.0,
-          "growth": 0.083974
+          "fcf": 6002.0,
+          "growth": 0.094257
         }
       ],
       "historicalFcfCagr": 0.148685,
       "historicalFcfCagrYears": 4,
-      "consensusFcfCagr": 0.091199,
+      "consensusFcfCagr": 0.098267,
       "consensusYears": [
         2026,
         2027,
@@ -2286,18 +2148,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 8.877
+          "eps": 8.878
         },
         {
           "year": 2027,
-          "eps": 9.601
+          "eps": 9.666
         },
         {
           "year": 2028,
-          "eps": 10.33
+          "eps": 10.42
         }
       ],
-      "consensusEpsCagr": 0.078741,
+      "consensusEpsCagr": 0.083369,
       "consensusEpsYears": [
         2026,
         2027,
@@ -2308,7 +2170,7 @@
       "ticker": "NIBE-B.ST",
       "id": "nibe-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/NIBE-INDUSTRIER-AB-27811937/finances/",
-      "retrievedAt": "2026-12-14T21:22:03.341041+00:00",
+      "retrievedAt": "2026-12-21T12:10:10.422057+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -2450,7 +2312,7 @@
       "ticker": "NDA-SE.ST",
       "id": "nda-se-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/NORDEA-BANK-ABP-46475558/finances/",
-      "retrievedAt": "2026-12-14T21:22:14.687303+00:00",
+      "retrievedAt": "2026-12-21T12:10:29.002425+00:00",
       "currency": "EUR",
       "reportedCurrency": "EUR",
       "displayCurrency": "SEK",
@@ -2513,7 +2375,7 @@
       "ticker": "SAAB-B.ST",
       "id": "saab-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/SAAB-AB-6491624/finances/",
-      "retrievedAt": "2026-12-14T21:22:25.883026+00:00",
+      "retrievedAt": "2026-12-21T12:10:44.323649+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -2655,7 +2517,7 @@
       "ticker": "SAND.ST",
       "id": "sand-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/SANDVIK-AB-6491091/finances/",
-      "retrievedAt": "2026-12-14T21:22:36.816862+00:00",
+      "retrievedAt": "2026-12-21T12:11:02.584143+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -2692,15 +2554,15 @@
       "fcfForecast": [
         {
           "year": 2026,
-          "fcf": 17586.0
+          "fcf": 17576.0
         },
         {
           "year": 2027,
-          "fcf": 23505.0
+          "fcf": 23533.0
         },
         {
           "year": 2028,
-          "fcf": 25846.0
+          "fcf": 25894.0
         }
       ],
       "historyYoy": [
@@ -2728,23 +2590,23 @@
       "forecastYoy": [
         {
           "year": 2026,
-          "fcf": 17586.0,
-          "growth": 0.143284
+          "fcf": 17576.0,
+          "growth": 0.142634
         },
         {
           "year": 2027,
-          "fcf": 23505.0,
-          "growth": 0.336575
+          "fcf": 23533.0,
+          "growth": 0.338928
         },
         {
           "year": 2028,
-          "fcf": 25846.0,
-          "growth": 0.099596
+          "fcf": 25894.0,
+          "growth": 0.100327
         }
       ],
       "historicalFcfCagr": 0.123945,
       "historicalFcfCagrYears": 4,
-      "consensusFcfCagr": 0.212308,
+      "consensusFcfCagr": 0.213779,
       "consensusYears": [
         2026,
         2027,
@@ -2775,18 +2637,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 17.11
+          "eps": 17.1
         },
         {
           "year": 2027,
-          "eps": 19.96
+          "eps": 19.97
         },
         {
           "year": 2028,
-          "eps": 21.5
+          "eps": 21.53
         }
       ],
-      "consensusEpsCagr": 0.120971,
+      "consensusEpsCagr": 0.12208,
       "consensusEpsYears": [
         2026,
         2027,
@@ -2797,7 +2659,7 @@
       "ticker": "SCA-B.ST",
       "id": "sca-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/SVENSKA-CELLULOSA-AKTIEBO-6491109/finances/",
-      "retrievedAt": "2026-12-14T21:22:49.575600+00:00",
+      "retrievedAt": "2026-12-21T12:11:17.210044+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -2917,18 +2779,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 3.496
+          "eps": 3.486
         },
         {
           "year": 2027,
-          "eps": 4.963
+          "eps": 4.956
         },
         {
           "year": 2028,
-          "eps": 5.472
+          "eps": 5.492
         }
       ],
-      "consensusEpsCagr": 0.251086,
+      "consensusEpsCagr": 0.255167,
       "consensusEpsYears": [
         2026,
         2027,
@@ -2939,7 +2801,7 @@
       "ticker": "SEB-A.ST",
       "id": "seb-a-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/ENSKILDA-BANKEN-6491107/finances/",
-      "retrievedAt": "2026-12-14T21:23:00.848917+00:00",
+      "retrievedAt": "2026-12-21T12:11:36.086197+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -2988,14 +2850,14 @@
         },
         {
           "year": 2027,
-          "eps": 18.59
+          "eps": 18.6
         },
         {
           "year": 2028,
-          "eps": 20.0
+          "eps": 20.11
         }
       ],
-      "consensusEpsCagr": 0.116987,
+      "consensusEpsCagr": 0.120055,
       "consensusEpsYears": [
         2026,
         2027,
@@ -3006,7 +2868,7 @@
       "ticker": "SKA-B.ST",
       "id": "ska-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/SKANSKA-AB-6491108/finances/",
-      "retrievedAt": "2026-12-14T21:23:11.379646+00:00",
+      "retrievedAt": "2026-12-21T12:11:54.790733+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -3117,18 +2979,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 16.52
+          "eps": 16.85
         },
         {
           "year": 2027,
-          "eps": 19.2
+          "eps": 19.16
         },
         {
           "year": 2028,
-          "eps": 20.81
+          "eps": 20.64
         }
       ],
-      "consensusEpsCagr": 0.122357,
+      "consensusEpsCagr": 0.106764,
       "consensusEpsYears": [
         2026,
         2027,
@@ -3139,7 +3001,7 @@
       "ticker": "SKF-B.ST",
       "id": "skf-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/SKF-AB-6493347/finances/",
-      "retrievedAt": "2026-12-14T21:23:21.802605+00:00",
+      "retrievedAt": "2026-12-21T12:12:24.573878+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -3176,15 +3038,15 @@
       "fcfForecast": [
         {
           "year": 2026,
-          "fcf": 6502.0
+          "fcf": 6465.0
         },
         {
           "year": 2027,
-          "fcf": 7943.0
+          "fcf": 7896.0
         },
         {
           "year": 2028,
-          "fcf": 8226.0
+          "fcf": 8255.0
         }
       ],
       "historyYoy": [
@@ -3212,23 +3074,23 @@
       "forecastYoy": [
         {
           "year": 2026,
-          "fcf": 6502.0,
-          "growth": 0.426503
+          "fcf": 6465.0,
+          "growth": 0.418385
         },
         {
           "year": 2027,
-          "fcf": 7943.0,
-          "growth": 0.221624
+          "fcf": 7896.0,
+          "growth": 0.221346
         },
         {
           "year": 2028,
-          "fcf": 8226.0,
-          "growth": 0.035629
+          "fcf": 8255.0,
+          "growth": 0.045466
         }
       ],
       "historicalFcfCagr": 0.213777,
       "historicalFcfCagrYears": 4,
-      "consensusFcfCagr": 0.124789,
+      "consensusFcfCagr": 0.129989,
       "consensusYears": [
         2026,
         2027,
@@ -3259,18 +3121,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 13.17
+          "eps": 13.01
         },
         {
           "year": 2027,
-          "eps": 16.11
+          "eps": 16.19
         },
         {
           "year": 2028,
-          "eps": 18.16
+          "eps": 18.24
         }
       ],
-      "consensusEpsCagr": 0.174262,
+      "consensusEpsCagr": 0.18406,
       "consensusEpsYears": [
         2026,
         2027,
@@ -3281,7 +3143,7 @@
       "ticker": "SWED-A.ST",
       "id": "swed-a-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/SWEDBANK-AB-6496651/finances/",
-      "retrievedAt": "2026-12-14T21:23:34.051091+00:00",
+      "retrievedAt": "2026-12-21T12:12:42.827948+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -3326,18 +3188,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 27.47
+          "eps": 27.37
         },
         {
           "year": 2027,
-          "eps": 31.6
+          "eps": 31.49
         },
         {
           "year": 2028,
-          "eps": 33.87
+          "eps": 33.72
         }
       ],
-      "consensusEpsCagr": 0.110397,
+      "consensusEpsCagr": 0.109958,
       "consensusEpsYears": [
         2026,
         2027,
@@ -3348,7 +3210,7 @@
       "ticker": "TEL2-B.ST",
       "id": "tel2-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/TELE2-AB-13247047/finances/",
-      "retrievedAt": "2026-12-14T21:23:41.523173+00:00",
+      "retrievedAt": "2026-12-21T12:12:59.658524+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -3468,7 +3330,7 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 14.87
+          "eps": 14.9
         },
         {
           "year": 2027,
@@ -3476,10 +3338,10 @@
         },
         {
           "year": 2028,
-          "eps": 8.943
+          "eps": 8.942
         }
       ],
-      "consensusEpsCagr": -0.224492,
+      "consensusEpsCagr": -0.225317,
       "consensusEpsYears": [
         2026,
         2027,
@@ -3490,7 +3352,7 @@
       "ticker": "TELIA.ST",
       "id": "telia-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/TELIA-COMPANY-AB-6491092/finances/",
-      "retrievedAt": "2026-12-14T21:23:48.912106+00:00",
+      "retrievedAt": "2026-12-21T12:13:18.674707+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -3527,15 +3389,15 @@
       "fcfForecast": [
         {
           "year": 2026,
-          "fcf": 10463.0
+          "fcf": 10451.0
         },
         {
           "year": 2027,
-          "fcf": 11718.0
+          "fcf": 11740.0
         },
         {
           "year": 2028,
-          "fcf": 12530.0
+          "fcf": 12600.0
         }
       ],
       "historyYoy": [
@@ -3563,23 +3425,23 @@
       "forecastYoy": [
         {
           "year": 2026,
-          "fcf": 10463.0,
-          "growth": 0.127236
+          "fcf": 10451.0,
+          "growth": 0.125943
         },
         {
           "year": 2027,
-          "fcf": 11718.0,
-          "growth": 0.119946
+          "fcf": 11740.0,
+          "growth": 0.123337
         },
         {
           "year": 2028,
-          "fcf": 12530.0,
-          "growth": 0.069295
+          "fcf": 12600.0,
+          "growth": 0.073254
         }
       ],
       "historicalFcfCagr": -0.056819,
       "historicalFcfCagrYears": 4,
-      "consensusFcfCagr": 0.094328,
+      "consensusFcfCagr": 0.09801,
       "consensusYears": [
         2026,
         2027,
@@ -3610,18 +3472,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 2.141
+          "eps": 2.138
         },
         {
           "year": 2027,
-          "eps": 2.498
+          "eps": 2.491
         },
         {
           "year": 2028,
-          "eps": 2.723
+          "eps": 2.719
         }
       ],
-      "consensusEpsCagr": 0.127757,
+      "consensusEpsCagr": 0.127719,
       "consensusEpsYears": [
         2026,
         2027,
@@ -3632,7 +3494,7 @@
       "ticker": "VOLV-B.ST",
       "id": "volv-b-st",
       "sourceUrl": "https://www.marketscreener.com/quote/stock/AB-VOLVO-6492152/finances/",
-      "retrievedAt": "2026-12-14T21:23:59.878090+00:00",
+      "retrievedAt": "2026-12-21T12:13:35.177787+00:00",
       "currency": "SEK",
       "reportedCurrency": "SEK",
       "displayCurrency": "SEK",
@@ -3752,18 +3614,18 @@
       "epsForecast": [
         {
           "year": 2026,
-          "eps": 20.76
+          "eps": 20.78
         },
         {
           "year": 2027,
-          "eps": 25.3
+          "eps": 25.29
         },
         {
           "year": 2028,
-          "eps": 27.7
+          "eps": 27.78
         }
       ],
-      "consensusEpsCagr": 0.155118,
+      "consensusEpsCagr": 0.156228,
       "consensusEpsYears": [
         2026,
         2027,
