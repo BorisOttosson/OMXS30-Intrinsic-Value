@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:58:57.319473+00:00",
+  "updatedAt": "2026-12-28T14:16:40.902205+00:00",
   "source": "Yahoo Finance via yfinance (growth estimates + cash-flow statement)",
   "count": 29,
   "failures": [
@@ -13,10 +13,10 @@
       "symbol": "ABB.ST",
       "growth5y": null,
       "growthPast5y": null,
-      "growthCurrentYear": 0.306,
-      "growthNextYear": 0.19,
+      "growthCurrentYear": 0.3051,
+      "growthNextYear": 0.1903,
       "historicalFcfCagr": 1.0416656419608379,
-      "growth5yUsed": 0.246652,
+      "growth5yUsed": 0.246379,
       "growth5ySource": "yahoo-derived-from-0y-1y"
     },
     {
@@ -33,10 +33,10 @@
       "symbol": "ASSA-B.ST",
       "growth5y": null,
       "growthPast5y": null,
-      "growthCurrentYear": 0.1354,
-      "growthNextYear": 0.1527,
+      "growthCurrentYear": 0.135,
+      "growthNextYear": 0.1538,
       "historicalFcfCagr": 0.1466348731700602,
-      "growth5yUsed": 0.144017,
+      "growth5yUsed": 0.144361,
       "growth5ySource": "yahoo-derived-from-0y-1y"
     },
     {
@@ -73,10 +73,10 @@
       "symbol": "BOL.ST",
       "growth5y": null,
       "growthPast5y": null,
-      "growthCurrentYear": 0.32939997,
-      "growthNextYear": 0.1097,
+      "growthCurrentYear": 0.33080003,
+      "growthNextYear": 0.0805,
       "historicalFcfCagr": -0.06594912378356166,
-      "growth5yUsed": 0.214593,
+      "growth5yUsed": 0.199137,
       "growth5ySource": "yahoo-derived-from-0y-1y"
     },
     {
@@ -133,10 +133,10 @@
       "symbol": "HM-B.ST",
       "growth5y": null,
       "growthPast5y": null,
-      "growthCurrentYear": 0.066700004,
-      "growthNextYear": 0.0184,
+      "growthCurrentYear": 0.0675,
+      "growthNextYear": 0.0162,
       "historicalFcfCagr": 0.02949412863197809,
-      "growth5yUsed": 0.04227,
+      "growth5yUsed": 0.041534,
       "growth5ySource": "yahoo-derived-from-0y-1y"
     },
     {
@@ -193,10 +193,10 @@
       "symbol": "SAND.ST",
       "growth5y": null,
       "growthPast5y": null,
-      "growthCurrentYear": 0.4701,
-      "growthNextYear": 0.1392,
+      "growthCurrentYear": 0.4657,
+      "growthNextYear": 0.1412,
       "historicalFcfCagr": 0.37361184724571017,
-      "growth5yUsed": 0.294117,
+      "growth5yUsed": 0.293312,
       "growth5ySource": "yahoo-derived-from-0y-1y"
     },
     {
@@ -213,20 +213,20 @@
       "symbol": "SEB-A.ST",
       "growth5y": null,
       "growthPast5y": null,
-      "growthCurrentYear": 0.027,
-      "growthNextYear": 0.16479999,
+      "growthCurrentYear": 0.026199998,
+      "growthNextYear": 0.1665,
       "historicalFcfCagr": null,
-      "growth5yUsed": 0.093732,
+      "growth5yUsed": 0.094103,
       "growth5ySource": "yahoo-derived-from-0y-1y"
     },
     {
       "symbol": "SHB-A.ST",
       "growth5y": null,
       "growthPast5y": null,
-      "growthCurrentYear": -0.081499994,
-      "growthNextYear": 0.0743,
+      "growthCurrentYear": -0.082200006,
+      "growthNextYear": 0.0759,
       "historicalFcfCagr": null,
-      "growth5yUsed": -0.00665,
+      "growth5yUsed": -0.006289,
       "growth5ySource": "yahoo-derived-from-0y-1y"
     },
     {
@@ -253,10 +253,10 @@
       "symbol": "SWED-A.ST",
       "growth5y": null,
       "growthPast5y": null,
-      "growthCurrentYear": -0.0349,
-      "growthNextYear": 0.1273,
+      "growthCurrentYear": -0.0342,
+      "growthNextYear": 0.1277,
       "historicalFcfCagr": null,
-      "growth5yUsed": 0.043052,
+      "growth5yUsed": 0.043615,
       "growth5ySource": "yahoo-derived-from-0y-1y"
     },
     {
